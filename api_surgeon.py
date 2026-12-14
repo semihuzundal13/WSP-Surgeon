@@ -15,10 +15,14 @@ ap.add_argument("--run")
 ap.add_argument("--model")
 ap.add_argument("--list", action="store_true")
 ap.add_argument("--yes", action="store_true", help="run the returned program without asking")
+ap.add_argument("--timeout", type=int, default=600, help="seconds to wait for one answer (default 600)")
+ap.add_argument("--retries", type=int, default=2, help="tries before giving up (default 2)")
 args = ap.parse_args()
 
+import threading, time
 from google import genai
-client = genai.Client()  # reads GEMINI_API_KEY
+from google.genai import types
+client = genai.Client(http_options=types.HttpOptions(timeout=args.timeout * 1000))  # reads GEMINI_API_KEY
 
 if args.list:
     for m in client.models.list():
@@ -49,8 +53,32 @@ Return EXACTLY two blocks and nothing else outside them:
 ## weights.txt
 {weights}
 """
-print(f"sending ~{len(prompt)//4} tokens to {args.model} ...")
-resp = client.models.generate_content(model=args.model, contents=prompt)
+def ask():
+    done = threading.Event()
+    t0 = time.time()
+    def ticker():
+        while not done.wait(30):
+            print(f"  ... still waiting ({int(time.time()-t0)} s)", flush=True)
+    threading.Thread(target=ticker, daemon=True).start()
+    try:
+        return client.models.generate_content(model=args.model, contents=prompt)
+    finally:
+        done.set()
+        print(f"  answer after {int(time.time()-t0)} s")
+
+print(f"sending ~{len(prompt)//4} tokens to {args.model} (timeout {args.timeout} s) ...")
+resp = None
+for attempt in range(1, args.retries + 1):
+    try:
+        resp = ask()
+        break
+    except Exception as e:
+        print(f"  attempt {attempt} failed: {type(e).__name__}: {str(e)[:200]}")
+        if attempt < args.retries:
+            print("  retrying in 20 s ...")
+            time.sleep(20)
+if resp is None:
+    sys.exit("no answer from the model. Try again later or with another model.")
 text = resp.text or ""
 open(f"{run}/response_raw.txt", "w", encoding="utf-8").write(text)
 

@@ -1,0 +1,20 @@
+run: runs/gemma-4-31b/seed0   surgeon: gemma-4-31b   seed: 0
+
+ class  original   edited   change
+     0     1.000    1.000   +0.000
+     1     0.946    0.757   -0.189
+     2     1.000    0.000   -1.000
+     3     0.703    1.000   +0.297  <- target
+     4     0.944    0.944   +0.000
+     5     0.946    0.784   -0.162
+     6     1.000    0.972   -0.028
+     7     1.000    0.472   -0.528
+     8     0.943    0.229   -0.714
+     9     0.944    0.667   -0.278
+
+overall test acc: 0.942 -> 0.686
+mean change on other digits: -0.322
+
+changed weights:
+  W2: 1 of 160 | hidden units touched: [6]
+  total: 1 of 1210 (0.1%)

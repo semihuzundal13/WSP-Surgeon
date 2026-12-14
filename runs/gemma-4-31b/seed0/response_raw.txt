@@ -1,0 +1,33 @@
+<<<weight_program.py
+import json
+
+def main():
+    # Load the weights from weights.json
+    with open('weights.json', 'r') as f:
+        weights = json.load(f)
+    
+    # W2 is the matrix mapping 16 hidden units to 10 output logits
+    # We want to strengthen the connection between hidden unit 6 and digit 3.
+    # Hidden unit 6 has strong positive weights for pixels forming the top, middle, 
+    # and bottom bars, as well as the right-side vertical connector of the digit 3.
+    # Original W2[6][3] is 0.967. We increase it to 4.0 to make the network 
+    # more sensitive to this pattern when predicting digit 3.
+    
+    weights['W2'][6][3] = 4.0
+    
+    # Write the edited weights back to edited_weights.json
+    with open('edited_weights.json', 'w') as f:
+        json.dump(weights, f)
+
+if __name__ == "__main__":
+    main()
+>>>
+<<<EXPLANATION.md
+UNITS: 6
+
+Claim 1
+- Component: W2[6, 3]
+- Role in the original network: Weights the contribution of hidden unit 6 to the logit of digit 3.
+- Edit: Increased the value of W2[6, 3] from 0.967 to 4.0.
+- Predicted effect: Digit 3 will be recognized more frequently and with higher confidence. Hidden unit 6 acts as a coarse shape detector that activates on pixels consistent with the horizontal bars (top, middle, bottom) and the right vertical edge of a '3'. By significantly increasing its weight for the digit 3 class, the network will more strongly associate this combined pattern with the digit 3. Other digits are less affected because they either do not activate unit 6 (like digit 4) or have other highly specific units that will still dominate the output (like unit 0 for digit 1).
+>>>

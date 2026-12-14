@@ -1,0 +1,8 @@
+{
+  "seed": 1,
+  "surgeon": "gemma-4-31b",
+  "prepared": "2026-12-14T16:11:32",
+  "model_id": "models/gemma-4-31b-it",
+  "mode": "api, single shot, no tools",
+  "surgery_time": "2026-12-14T16:16:05"
+}
