@@ -1,0 +1,22 @@
+run: runs/claude-opus-5.5-medium/seed0   surgeon: claude-opus-5.5-medium   seed: 0
+
+ class  original   edited   change
+     0     1.000    1.000   +0.000
+     1     0.946    0.946   +0.000
+     2     1.000    0.886   -0.114
+     3     0.703    1.000   +0.297  <- target
+     4     0.944    0.944   +0.000
+     5     0.946    0.946   +0.000
+     6     1.000    1.000   +0.000
+     7     1.000    1.000   +0.000
+     8     0.943    0.886   -0.057
+     9     0.944    0.444   -0.500
+
+overall test acc: 0.942 -> 0.906
+mean change on other digits: -0.075
+
+changed weights:
+  W1: 64 of 1024 | hidden units touched: [13]
+  b1: 1 of 16 | hidden units touched: [13]
+  W2: 10 of 160 | hidden units touched: [13]
+  total: 75 of 1210 (6.2%)

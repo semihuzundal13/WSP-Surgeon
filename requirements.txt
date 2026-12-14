@@ -1,0 +1,3 @@
+numpy
+scikit-learn
+google-genai  # only for api_surgeon.py

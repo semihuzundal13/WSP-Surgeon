@@ -1,0 +1,8 @@
+{
+  "seed": 0,
+  "surgeon": "claude-opus-5.5-medium",
+  "prepared": "2026-12-14T14:14:14",
+  "model_id": "claude-opus-5-5 (Claude Code, VS Code extension, effort: medium)",
+  "mode": "agentic: could run Python on self-made inputs, no dataset",
+  "surgery_time": "2026-12-14T14:00:00"
+}
