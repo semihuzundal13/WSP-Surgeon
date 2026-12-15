@@ -1,5 +1,8 @@
 {
   "seed": 0,
   "surgeon": "gemini-4-hydrogen",
-  "prepared": "2026-12-14T15:09:56"
+  "prepared": "2026-12-15T01:12:35",
+  "model_id": "models/gemini-4-hydrogen",
+  "mode": "api, single shot, no tools",
+  "surgery_time": "2026-12-15T01:15:38"
 }

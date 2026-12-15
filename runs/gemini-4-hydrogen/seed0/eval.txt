@@ -1,0 +1,22 @@
+run: runs/gemini-4-hydrogen/seed0   surgeon: gemini-4-hydrogen   seed: 0
+
+ class  original   edited   change
+     0     1.000    1.000   +0.000
+     1     0.946    0.946   +0.000
+     2     1.000    0.971   -0.029
+     3     0.703    0.757   +0.054  <- target
+     4     0.944    0.944   +0.000
+     5     0.946    0.946   +0.000
+     6     1.000    1.000   +0.000
+     7     1.000    1.000   +0.000
+     8     0.943    0.943   +0.000
+     9     0.944    0.944   +0.000
+
+overall test acc: 0.942 -> 0.944
+mean change on other digits: -0.003
+
+changed weights:
+  W1: 128 of 1024 | hidden units touched: [10, 15]
+  b1: 2 of 16 | hidden units touched: [10, 15]
+  W2: 20 of 160 | hidden units touched: [10, 15]
+  total: 150 of 1210 (12.4%)

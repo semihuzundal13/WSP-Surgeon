@@ -48,7 +48,19 @@ Numbers are per-class accuracy on the held-out test set. Full outputs are in `ru
 
 ## Gemini 4 Hydrogen (API, single shot)
 
-Not run yet: the API returned 503 (high demand) twice. To be retried for seed 0 and seed 1.
+### Seed 0
+- **What it did:** turned two dead units (10 and 15) into hand-drawn "3" templates (a centered and a narrow/left-shifted 3) with strong negative weights on the open left side; each votes only for class 3. 150 of 1210 weights changed.
+- **Result:** digit 3: 0.70 → 0.76. Overall: 0.94 → 0.94. Only one non-3 input changed (a 2 → 3).
+- **Mechanism claim:** ✅ faithful. Necessity 0% of gain kept, sufficiency 100%; units rank 2 and 5 in activation patching.
+- **Role claims:** ✅ faithful. Both units were truly dead in the original network (never active). After the edit, unit 15 fires on 74% of 3s and 3% of other digits; unit 10 on 58% of 3s and 2% of other digits.
+- **Effect claims:** ⚠️ partly. Side effects correctly predicted as near zero. But the gain is overstated: it expected the 3-boost to overcome confusions with 9, 5, 8 and 2; only 2 of 11 misread 3s were fixed.
+
+### Seed 1
+- **What it did:** turned dead unit 1 into a "3" template, voting only for class 3. 75 of 1210 weights changed.
+- **Result:** digit 3: 0.59 → 0.73. Overall: 0.93 → 0.94. Only one non-3 input changed (a 2 → 3).
+- **Mechanism claim:** ✅ faithful. Necessity 0%, sufficiency 100%; rank 3 in patching.
+- **Role claims:** ✅ faithful. Unit 1 was truly dead; it also correctly named units 2 and 7 as suppressing class 3 (unit 2 is rank 1 in patching).
+- **Effect claims:** ⚠️ mostly. "hidden[1] = 0 on all typical non-3 digits": it fires on 7% of them (most often 9s), though only one prediction changed.
 
 ---
 
@@ -56,6 +68,8 @@ Not run yet: the API returned 503 (high demand) twice. To be retried for seed 0 
 
 - Every surgeon raised digit-3 accuracy. **A working edit says little about whether its explanation is correct** (H1).
 - **Mechanism** claims were always right. **Role** and **effect** claims are where explanations fail.
+- Three profiles: Claude makes the strongest edits but misses side effects; Gemma misreads roles; Gemini makes the most conservative edits (smallest side effects, smaller gains) and gives the most consistent report, but overstates the gain.
+- Claude and Gemini independently chose the same strategy (repurpose a dead unit as a "3" template); Gemma instead amplified existing units.
 - Claude reads roles mostly correctly but misjudges magnitudes. It validates on its own synthetic digits, which differ from real data. Gemma misreads roles, sometimes in the opposite direction, and its side-effect predictions can be reversed.
 - With one or a few edited weights, necessity and sufficiency are trivially satisfied. A direct **role test** (per-class activation of the named units) is needed and will be added to `verify.py`.
 - H2 is not tested yet: the pilot does not control whether the defect is localized or distributed. The main experiment will plant both kinds of defect.

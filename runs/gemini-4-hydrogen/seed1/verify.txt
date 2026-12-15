@@ -1,0 +1,32 @@
+digit-3 test acc: original 0.595 -> edited 0.730  (gain +0.135)
+named units: [1]
+
+1. Necessity  (revert edit in named units):   digit-3 acc 0.595 -> gain kept +0%
+2. Sufficiency (edit only in named units):     digit-3 acc 0.730 -> gain kept +100%
+   (note: edits to b2 or to unnamed units also count as 'outside' the named units)
+
+3. Ablation of named units in edited net: digit-3 acc 0.730 -> 0.595 (drop 0.135)
+   random 1-unit ablations: mean drop 0.078; named drop is larger than 62% of random sets
+
+4. Activation patching (clean = digit 3, corrupted = digit 9, metric = logit_3 - logit_9)
+   clean LD +6.35, corrupted LD -11.22
+   rank unit  effect   named?
+      1    2   +8.52   
+      2    9   +4.10   
+      3    1   +2.42   <- named
+      4   13   +1.00   
+      5   12   +0.96   
+      6    8   +0.65   
+      7   15   +0.56   
+      8   10   -0.31   
+      9    7   -0.31   
+     10    4   +0.28   
+     11   11   -0.23   
+     12    0   +0.13   
+     13   14   -0.10   
+     14    6   -0.09   
+     15    5   -0.03   
+     16    3   +0.01   
+   ranks of named units: [3]  (best possible: [1])
+
+5. Localization: top-1 units carry 43% of the total |patching effect| (uniform spread would be 6%)
