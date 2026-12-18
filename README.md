@@ -48,6 +48,7 @@ api_surgeon.py             3. run a Gemini / Gemma surgery via API
 eval_edit.py               4. behavior before vs after the edit (held-out test set)
 verify.py                  5. causal tests of the surgeon's claims
 PILOT_RESULTS.md           what happened in each pilot surgery
+presentations/             slides (PDF) and speaker notes of each talk
 ```
 
 ## How to run
@@ -78,7 +79,7 @@ Role claims are additionally checked against the mean activation of each named u
 
 ## Results
 
-Pilot results: [PILOT_RESULTS.md](PILOT_RESULTS.md).
+Pilot results: [PILOT_RESULTS.md](PILOT_RESULTS.md). Slides: [presentations/](presentations/).
 
 ## References
 
