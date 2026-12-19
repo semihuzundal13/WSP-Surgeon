@@ -1,0 +1,7 @@
+# Install PyTorch with CUDA first (see main/README.md), then:
+transformers
+datasets
+accelerate
+numpy
+scikit-learn
+tqdm

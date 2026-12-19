@@ -1,3 +1,18 @@
 __pycache__/
 *.pyc
 .vscode/
+
+# Main experiment: model files and datasets are too large for GitHub.
+# We commit the surgeon's weight_program.py instead; it re-creates the edit.
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.ckpt
+*.onnx
+main/models/
+main/data/
+main/**/checkpoints/
+hf_cache/
+.venv/
+venv/

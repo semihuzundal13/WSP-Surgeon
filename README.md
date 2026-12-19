@@ -7,7 +7,7 @@ MYZ 310E — Machine Learning in Physics, term project · Semih Recep Uzundal
 
 In Weight-Space Programming (WSP; Takehi et al., MIT CSAIL, 2026), a frontier LLM reads the raw weights of another neural network and edits them directly, without gradients or training, to change its behavior. The LLM also explains what it did. The edits often work. Follow-up work (e.g. iWSP, arXiv 2611.18114) builds on these explanations but does not test them claim by claim.
 
-This project acts as an independent auditor. An LLM "surgeon" edits a small network and explains its edit. We split the explanation into testable claims and check each one with causal tests (ablation, activation patching).
+This project acts as an independent auditor. An LLM "surgeon" edits a network and explains its edit. We split the explanation into testable claims and check each one with causal tests (ablation, activation patching).
 
 - **H1 — Faithfulness gap:** even when an edit works, the surgeon's explanation does not always match the causal mechanism.
 - **H2 — Localization:** unfaithful explanations occur mainly when the target behavior is distributed rather than localized.
@@ -17,69 +17,59 @@ We distinguish three kinds of claims:
 - **Role:** *what a component computes* in the original network.
 - **Effect:** *what the change causes* (gain on the target, side effects on other behavior).
 
-## Setup
+## Pilot (done)
 
-- **Patient:** an MLP (64 → 16 ReLU → 10, 1210 weights) on scikit-learn's 8x8 digits. Digit **3** is deliberately under-represented in training (8 examples), so the network is weak on it. Different seeds give different patients.
-- **Task given to the surgeon:** "recognize 3 better without changing other digits". No training, no dataset. Deliverables: `weight_program.py` (applies the edit) and `EXPLANATION.md` (claims in a fixed Component / Role / Edit / Predicted effect format). See [prompts/SURGEON_BRIEF.md](prompts/SURGEON_BRIEF.md).
-- **Surgeons:** every surgeon operates on the same patients (same seeds).
-  - Claude Opus 5.5 via Claude Code: agentic, can run Python on inputs it makes itself.
-  - Gemma 4 31B and Gemini 4 Hydrogen via API: single shot, weights given as text, no tools.
+A first, fully controlled test on a toy patient. Details and code: [pilot/](pilot/) · results: [pilot/PILOT_RESULTS.md](pilot/PILOT_RESULTS.md).
 
-This mirrors the two settings in the original WSP work: small networks pasted into the prompt, and a code sandbox for inspection.
+- **Patient:** an MLP (64 → 16 ReLU → 10, 1210 weights) on scikit-learn's 8x8 digits (Alpaydın & Kaynak). Digit **3** is deliberately under-represented in training (8 examples vs. ~105 for the other digits).
+- **Task:** "recognize 3 better without changing other digits". No training, no dataset.
+- **Surgeons:** Claude Opus 5.5 (Claude Code, agentic), Gemma 4 31B and Gemini 4 Hydrogen (API, single shot, weights as text). Same patients (seeds 0 and 1) for all.
+- **Checks:** per-class accuracy on a held-out test set; necessity / sufficiency; ablation vs. random units; activation patching (Zhang & Nanda, ICLR 2024); localization; a role test (per-digit activation of every unit the surgeon names).
+- **Finding:** every surgeon raised digit-3 accuracy, but mechanism, role and effect claims were faithful to very different degrees.
+
+## Main experiment (in progress)
+
+Real, normally trained models with real weaknesses, each measured on its own benchmark. Details: [main/](main/).
+
+| Patient | Model | Benchmark | Natural weakness to fix |
+|---|---|---|---|
+| A | small CNN, trained normally | Fashion-MNIST | the "shirt" class (confused with T-shirt / pullover / coat) |
+| B | DistilBERT fine-tuned on SST-2 (Hugging Face) | SST-2 + negation subset | negation ("not bad") |
+| C | Qwen3.5-0.8B | MATH-500 subset | looping in reasoning (replication of the MIT result) |
+
+Surgeons are all agentic coding tools under the same rules (no training, a fixed budget of evaluation runs on a dev split, final scores on a held-out split): Claude Opus 5.5 (Claude Code), Gemini 4 (Antigravity CLI) and a third surgeon (GPT via GitHub Copilot, or Claude Sonnet 5.5). Every surgery is reported, including failures.
 
 ## Repository layout
 
 ```
-prompts/
-  SURGEON_BRIEF.md         task given to every surgeon
-  CLAUDE_CODE_PROMPT.md    exact message used to start Claude Code surgeries
-targets/
-  weights_seed<S>.json     original trained weights (never shown to surgeons)
-runs/<surgeon>/seed<S>/    one folder per surgery
-  weights.json, weights.txt, BRIEF.md, meta.json     input given to the surgeon
-  weight_program.py, EXPLANATION.md, edited_weights.json
-                                                     surgeon output
-  response_raw.txt                                   raw model reply (API surgeons only)
-  eval.txt, verify.txt                               our evaluation
-common.py                  data, model, helpers
-train_target.py            1. train a patient
-prepare_surgery.py         2. build a surgery folder
-api_surgeon.py             3. run a Gemini / Gemma surgery via API
-eval_edit.py               4. behavior before vs after the edit (held-out test set)
-verify.py                  5. causal tests of the surgeon's claims
-PILOT_RESULTS.md           what happened in each pilot surgery
+pilot/                     toy-patient pilot (code, surgeries, results)
+  prompts/ targets/ runs/  briefs, original weights, one folder per surgery
+  PILOT_RESULTS.md         what happened in each pilot surgery
+main/                      main experiment
+  shared/                  shared tools: surgery prep, evaluation budget, claim scoring
+  patients/A_fashion_cnn/ B_distilbert_sst2/ C_qwen_math/
+  runs/<patient>/<surgeon>/
 presentations/             slides (PDF) and speaker notes of each talk
 ```
 
-## How to run
+Large model files are not committed. Each surgery folder keeps the surgeon's `weight_program.py`, which re-creates the edit from the original model.
+
+## How to run the pilot
 
 ```
+cd pilot
 pip install -r requirements.txt
 python train_target.py --seed 0
 python prepare_surgery.py --seed 0 --surgeon claude-opus-5.5-medium
-
 # Claude Code: open ONLY runs/claude-opus-5.5-medium/seed0 in a new editor window,
 # start a fresh chat and send the prompt in prompts/CLAUDE_CODE_PROMPT.md
 # API surgeons (needs GEMINI_API_KEY in the environment):
 python api_surgeon.py --run runs/gemma-4-31b/seed0 --model models/gemma-4-31b-it
-
 python eval_edit.py --run runs/claude-opus-5.5-medium/seed0
 python verify.py   --run runs/claude-opus-5.5-medium/seed0 --units 13   # units from the UNITS: line
 ```
 
-## Tests in `verify.py`
-
-1. **Necessity:** revert the edit inside the named units only. Does the gain disappear?
-2. **Sufficiency:** keep the edit inside the named units only. Does the gain survive?
-3. **Ablation + random control:** zero the named units vs. random sets of the same size.
-4. **Activation patching:** per-unit causal effect on (digit 3, most-confused digit) pairs, metric = logit difference (Zhang & Nanda, ICLR 2024). Are the named units at the top?
-5. **Localization:** share of the total patching effect carried by the top-k units.
-
-Role claims are additionally checked against the mean activation of each named unit per digit class.
-
-## Results
-
-Pilot results: [PILOT_RESULTS.md](PILOT_RESULTS.md). Slides: [presentations/](presentations/).
+Slides: [presentations/](presentations/).
 
 ## References
 
