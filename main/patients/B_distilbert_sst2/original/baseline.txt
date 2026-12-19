@@ -1,0 +1,21 @@
+Patient B: distilbert-base-uncased-finetuned-sst-2-english on SST-2 validation (split 50/50 into dev/test)
+
+dev: overall 0.9037  (n=436)
+  with negation    0.8800  (n=100)   <- target
+  without negation 0.9107  (n=336)
+  examples of negation errors:
+    - you wo n't like roger , but you will quickly recognize him . 
+    - though perry and hurley make inspiring efforts to breathe life into the disjointed , haphazard script by jay scherick and david ronn , neither the actors nor director reginald hudlin can make it more than fitfully entertaining . 
+    - reign of fire looks as if it was made without much thought -- and is best watched that way . 
+    - a full world has been presented onscreen , not some series of carefully structured plot points building to a pat resolution . 
+    - this is wild surreal stuff , but brilliant and the camera just kind of sits there and lets you look at this and its like you 're going from one room to the next and none of them have any relation to the other . 
+
+test: overall 0.9174  (n=436)
+  with negation    0.8400  (n=100)   <- target
+  without negation 0.9405  (n=336)
+  examples of negation errors:
+    - what the director ca n't do is make either of val kilmer 's two personas interesting or worth caring about . 
+    - it seems to me the film is about the art of ripping people off without ever letting them consciously know you have done so 
+    - the best that can be said about the work here of scottish director ritchie ... is that he obviously does n't have his heart in it . 
+    - jason x is positively anti-darwinian : nine sequels and 400 years later , the teens are none the wiser and jason still kills on auto-pilot . 
+    - ( d ) oes n't bother being as cloying or preachy as equivalent evangelical christian movies -- maybe the filmmakers know that the likely audience will already be among the faithful . 
