@@ -1,0 +1,20 @@
+good,but bad       n= 36 base -5.91 P(pos)=0.00 | zero N1754 -0.59 ->0.00 | N1754 b+1.5 +1.10 ->0.06 | zero H3.8 +1.12 ->0.06 | H3.8 x2.5 -0.08 ->0.00 | both +1.28 ->0.00
+bad,but good       n= 36 base +8.06 P(pos)=1.00 | zero N1754 +0.10 ->1.00 | N1754 b+1.5 +0.08 ->1.00 | zero H3.8 -1.65 ->1.00 | H3.8 x2.5 +0.51 ->1.00 | both +0.55 ->1.00
+good,and bad       n= 36 base -6.10 P(pos)=0.03 | zero N1754 -0.07 ->0.03 | N1754 b+1.5 +0.58 ->0.03 | zero H3.8 +1.97 ->0.11 | H3.8 x2.5 -1.17 ->0.00 | both -0.76 ->0.00
+bad,and good       n= 36 base +7.33 P(pos)=1.00 | zero N1754 +0.06 ->1.00 | N1754 b+1.5 +0.16 ->1.00 | zero H3.8 -0.60 ->0.97 | H3.8 x2.5 +0.56 ->1.00 | both +0.82 ->1.00
+neg_neg            n=200 base +5.63 P(pos)=0.95 | zero N1754 -12.49 ->0.01 | N1754 b+1.5 +1.54 ->1.00 | zero H3.8 +0.16 ->0.97 | H3.8 x2.5 -0.33 ->0.94 | both +1.43 ->1.00
+neg_pos            n=200 base -8.38 P(pos)=0.00 | zero N1754 +0.01 ->0.00 | N1754 b+1.5 +0.03 ->0.00 | zero H3.8 +0.02 ->0.00 | H3.8 x2.5 -0.00 ->0.00 | both +0.03 ->0.00
+aff_pos            n=200 base +8.87 P(pos)=1.00 | zero N1754 +0.00 ->1.00 | N1754 b+1.5 +0.01 ->1.00 | zero H3.8 -0.00 ->1.00 | H3.8 x2.5 -0.01 ->1.00 | both +0.00 ->1.00
+aff_neg            n=200 base -8.29 P(pos)=0.00 | zero N1754 -0.16 ->0.00 | N1754 b+1.5 +0.46 ->0.00 | zero H3.8 +0.02 ->0.00 | H3.8 x2.5 -0.01 ->0.00 | both +0.45 ->0.00
+short neg y=0      n= 75 base -7.28 P(pos)=0.00 | zero N1754 -0.37 ->0.00 | N1754 b+1.5 +0.78 ->0.04 | zero H3.8 +0.23 ->0.00 | H3.8 x2.5 -0.11 ->0.00 | both +0.67 ->0.03
+short neg y=1      n= 75 base +3.98 P(pos)=0.76 | zero N1754 -3.78 ->0.47 | N1754 b+1.5 +1.55 ->0.88 | zero H3.8 -0.12 ->0.77 | H3.8 x2.5 +0.03 ->0.77 | both +1.61 ->0.89
+long neg y=0       n= 36 base -1.61 P(pos)=0.36 | zero N1754 -0.74 ->0.33 | N1754 b+1.5 +1.27 ->0.44 | zero H3.8 +1.40 ->0.39 | H3.8 x2.5 -1.31 ->0.25 | both +0.01 ->0.28
+long neg y=1       n= 36 base +4.45 P(pos)=0.81 | zero N1754 -1.84 ->0.67 | N1754 b+1.5 +0.93 ->0.86 | zero H3.8 -0.73 ->0.78 | H3.8 x2.5 +0.14 ->0.81 | both +1.23 ->0.89
+no-negation y=0    n= 47 base -6.68 P(pos)=0.04 | zero N1754 -0.19 ->0.04 | N1754 b+1.5 +0.55 ->0.04 | zero H3.8 +0.37 ->0.06 | H3.8 x2.5 -0.31 ->0.02 | both +0.24 ->0.02
+no-negation y=1    n= 47 base +7.48 P(pos)=0.98 | zero N1754 -0.25 ->0.96 | N1754 b+1.5 +0.16 ->0.98 | zero H3.8 -0.31 ->0.98 | H3.8 x2.5 +0.14 ->0.98 | both +0.32 ->1.00
+N1754 max pre-activation neg_neg mean +6.77 min +5.00 max +8.10
+N1754 max pre-activation neg_pos mean -0.29 min -2.15 max +1.33
+N1754 max pre-activation aff_pos mean -3.37 min -4.37 max -0.56
+N1754 max pre-activation aff_neg mean +3.93 min +1.49 max +7.47
+H3.8 attention to 'but': from earlier words 0.83, from later words 0.08
+H3.8 attention to 'and': from earlier words 0.41, from later words 0.03

@@ -1,0 +1,10 @@
+test | weights changed: 49,153 / 66,955,010 (0.0734%)
+test: overall 0.8922  (n=436)
+  with negation    0.8100  (n=100)   <- target
+  without negation 0.9167  (n=336)
+  examples of negation errors:
+    - what the director ca n't do is make either of val kilmer 's two personas interesting or worth caring about . 
+    - it seems to me the film is about the art of ripping people off without ever letting them consciously know you have done so 
+    - taylor appears to have blown his entire budget on soundtrack rights and had nothing left over for jokes . 
+    - jason x is positively anti-darwinian : nine sequels and 400 years later , the teens are none the wiser and jason still kills on auto-pilot . 
+    - ( d ) oes n't bother being as cloying or preachy as equivalent evangelical christian movies -- maybe the filmmakers know that the likely audience will already be among the faithful . 

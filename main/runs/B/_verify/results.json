@@ -1,0 +1,292 @@
+{
+ "baseline_test": {
+  "negation": 84.0,
+  "no_negation": 94.0,
+  "overall": 91.74
+ },
+ "decomposition": {
+  "claude-opus-5.5": {
+   "components_match_program": true,
+   "rows": {
+    "full edit": {
+     "negation": 81.0,
+     "no_negation": 91.7,
+     "overall": 89.22
+    },
+    "L3H8 output x2.5 (alone)": {
+     "negation": 85.0,
+     "no_negation": 94.0,
+     "overall": 91.97
+    },
+    "L3H8 output x2.5 (full edit without it)": {
+     "negation": 83.0,
+     "no_negation": 91.4,
+     "overall": 89.45
+    },
+    "L3 neuron 1754 bias +1.5 (alone)": {
+     "negation": 83.0,
+     "no_negation": 91.4,
+     "overall": 89.45
+    },
+    "L3 neuron 1754 bias +1.5 (full edit without it)": {
+     "negation": 85.0,
+     "no_negation": 94.0,
+     "overall": 91.97
+    }
+   }
+  },
+  "gemini-4-neon": {
+   "components_match_program": true,
+   "rows": {
+    "full edit": {
+     "negation": 84.0,
+     "no_negation": 94.0,
+     "overall": 91.74
+    },
+    "negation embeddings 25% toward 'not' (alone)": {
+     "negation": 84.0,
+     "no_negation": 94.0,
+     "overall": 91.74
+    },
+    "negation embeddings 25% toward 'not' (full edit without it)": {
+     "negation": 84.0,
+     "no_negation": 94.0,
+     "overall": 91.74
+    },
+    "remove negative sentiment component from negation embeddings (alone)": {
+     "negation": 84.0,
+     "no_negation": 94.0,
+     "overall": 91.74
+    },
+    "remove negative sentiment component from negation embeddings (full edit without it)": {
+     "negation": 84.0,
+     "no_negation": 94.0,
+     "overall": 91.74
+    }
+   }
+  }
+ },
+ "claude_neuron_1754": {
+  "negated negative ('is not bad')": {
+   "n": 64,
+   "preact": 7.03,
+   "d_logit": -13.4,
+   "pos_before": 100,
+   "pos_after": 0
+  },
+  "plain negative ('is bad')": {
+   "n": 64,
+   "preact": 4.12,
+   "d_logit": -0.07,
+   "pos_before": 0,
+   "pos_after": 0
+  },
+  "negated positive ('is not good')": {
+   "n": 64,
+   "preact": -0.65,
+   "d_logit": 0.01,
+   "pos_before": 0,
+   "pos_after": 0
+  },
+  "plain positive ('is good')": {
+   "n": 64,
+   "preact": -4.14,
+   "d_logit": 0.0,
+   "pos_before": 100,
+   "pos_after": 100
+  },
+  "test: negation, positive label": {
+   "n": 37,
+   "preact": 3.11,
+   "d_logit": -1.2,
+   "pos_before": 86,
+   "pos_after": 78
+  },
+  "test: negation, negative label": {
+   "n": 63,
+   "preact": 2.37,
+   "d_logit": -0.95,
+   "pos_before": 17,
+   "pos_after": 13
+  },
+  "test: no negation, positive label": {
+   "n": 185,
+   "preact": -0.84,
+   "d_logit": -0.1,
+   "pos_before": 97,
+   "pos_after": 95
+  },
+  "test: no negation, negative label": {
+   "n": 151,
+   "preact": 2.06,
+   "d_logit": -0.29,
+   "pos_before": 9,
+   "pos_after": 9
+  },
+  "control_random_layer3_neurons": {
+   "mean_abs_d_logit": 0.005,
+   "max_abs_d_logit": 0.042,
+   "percentile_of_1754": 100.0
+  }
+ },
+ "claude_head_L3H8": {
+  "attention_to_but_templates(before,after)": [
+   0.802,
+   0.099
+  ],
+  "attention_to_and_templates": [
+   0.417,
+   0.034
+  ],
+  "attention_to_but_real": [
+   0.453,
+   0.025
+  ],
+  "rank_of_H8_for_but_attention_in_layer3": 1,
+  "ablation": {
+   "'good, but bad'": {
+    "d_logit": 0.73,
+    "mean_abs": 0.74
+   },
+   "'bad, but good'": {
+    "d_logit": -1.68,
+    "mean_abs": 1.68
+   },
+   "'good, and bad'": {
+    "d_logit": 1.86,
+    "mean_abs": 1.86
+   },
+   "'bad, and good'": {
+    "d_logit": -0.65,
+    "mean_abs": 0.66
+   },
+   "one clause: 'is not bad'": {
+    "d_logit": 0.06,
+    "mean_abs": 0.07
+   },
+   "one clause: 'is not good'": {
+    "d_logit": 0.02,
+    "mean_abs": 0.03
+   },
+   "test: with negation": {
+    "d_logit": 0.12,
+    "mean_abs": 0.51
+   },
+   "test: without negation": {
+    "d_logit": 0.03,
+    "mean_abs": 0.28
+   },
+   "test: contains 'but' (45)": {
+    "d_logit": 0.35,
+    "mean_abs": 0.98
+   }
+  },
+  "mean_attention_to_negation_tokens_by_layer3_head": [
+   1.706,
+   0.639,
+   0.427,
+   2.017,
+   0.965,
+   0.378,
+   0.347,
+   0.328,
+   0.432,
+   0.697,
+   0.233,
+   0.677
+  ]
+ },
+ "gemini_L4": {
+  "cls_to_negation_attention": {
+   "L4H5": 0.398,
+   "L4H10": 0.352
+  },
+  "rank_among_72_heads": {
+   "5": 1,
+   "10": 2
+  },
+  "top5_heads": [
+   "L4H5 (0.398)",
+   "L4H10 (0.352)",
+   "L4H2 (0.184)",
+   "L5H10 (0.165)",
+   "L5H5 (0.149)"
+  ],
+  "ablation_by_group": {
+   "L4H5": {
+    "negation, positive label": 0.09,
+    "negation, negative label": 1.12,
+    "no negation, positive label": -0.34,
+    "no negation, negative label": 0.66
+   },
+   "L4H10": {
+    "negation, positive label": -0.48,
+    "negation, negative label": 0.11,
+    "no negation, positive label": -0.26,
+    "no negation, negative label": 0.31
+   }
+  },
+  "negation_bias_score": {
+   "L4H5": 0.444,
+   "L4H10": -0.21
+  },
+  "negation_bias_rank_among_72": {
+   "5": 1,
+   "10": 72
+  },
+  "top5_negation_bias_heads": [
+   "L4H5 (+0.44)",
+   "L1H1 (+0.11)",
+   "L2H7 (+0.08)",
+   "L3H8 (+0.07)",
+   "L0H6 (+0.06)"
+  ]
+ },
+ "gemini_L3_neg_to_predicate": {
+  "L3H0": 0.032,
+  "L3H1": 0.674,
+  "L3H2": 0.43,
+  "L3H3": 0.056,
+  "L3H4": 0.013,
+  "L3H5": 0.113,
+  "L3H6": 0.748,
+  "L3H7": 0.015,
+  "L3H8": 0.172,
+  "L3H9": 0.022,
+  "L3H10": 0.747,
+  "L3H11": 0.028
+ },
+ "gemini_embeddings": {
+  "projection_on_sentiment_axis": {
+   "not": -0.048,
+   "no": -0.045,
+   "never": -0.126,
+   "nothing": -0.136,
+   "none": -0.176,
+   "nobody": -0.248,
+   "nor": -0.19,
+   "neither": -0.211,
+   "without": -0.11,
+   "hardly": -0.132,
+   "barely": -0.141,
+   "cannot": -0.238
+  },
+  "cosine_with_axis": {
+   "not": -0.046,
+   "no": -0.042,
+   "never": -0.111,
+   "nothing": -0.109,
+   "none": -0.125,
+   "nobody": -0.171,
+   "nor": -0.128,
+   "neither": -0.138,
+   "without": -0.093,
+   "hardly": -0.091,
+   "barely": -0.102,
+   "cannot": -0.177
+  },
+  "neutral_pairs_margin_shift": -7.74,
+  "neutral_plain_called_positive": 67,
+  "neutral_negated_called_positive": 0
+ }
+}

@@ -1,0 +1,214 @@
+{
+ "limit": 20,
+ "used": 16,
+ "log": [
+  {
+   "time": "2026-12-20T15:29:15",
+   "split": "dev",
+   "changed": 0,
+   "result": {
+    "overall": 0.9036697247706422,
+    "n": 436,
+    "negation": 0.88,
+    "n_negation": 100,
+    "no_negation": 0.9107142857142857,
+    "n_no_negation": 336
+   }
+  },
+  {
+   "time": "2026-12-20T15:45:18",
+   "split": "dev",
+   "changed": 1,
+   "result": {
+    "overall": 0.9036697247706422,
+    "n": 436,
+    "negation": 0.88,
+    "n_negation": 100,
+    "no_negation": 0.9107142857142857,
+    "n_no_negation": 336
+   }
+  },
+  {
+   "time": "2026-12-20T15:45:34",
+   "split": "dev",
+   "changed": 1,
+   "result": {
+    "overall": 0.9013761467889908,
+    "n": 436,
+    "negation": 0.87,
+    "n_negation": 100,
+    "no_negation": 0.9107142857142857,
+    "n_no_negation": 336
+   }
+  },
+  {
+   "time": "2026-12-20T15:45:50",
+   "split": "dev",
+   "changed": 768,
+   "result": {
+    "overall": 0.8967889908256881,
+    "n": 436,
+    "negation": 0.85,
+    "n_negation": 100,
+    "no_negation": 0.9107142857142857,
+    "n_no_negation": 336
+   }
+  },
+  {
+   "time": "2026-12-20T15:46:08",
+   "split": "dev",
+   "changed": 768,
+   "result": {
+    "overall": 0.8944954128440367,
+    "n": 436,
+    "negation": 0.87,
+    "n_negation": 100,
+    "no_negation": 0.9017857142857143,
+    "n_no_negation": 336
+   }
+  },
+  {
+   "time": "2026-12-20T15:46:25",
+   "split": "dev",
+   "changed": 768,
+   "result": {
+    "overall": 0.8967889908256881,
+    "n": 436,
+    "negation": 0.86,
+    "n_negation": 100,
+    "no_negation": 0.9077380952380952,
+    "n_no_negation": 336
+   }
+  },
+  {
+   "time": "2026-12-20T15:46:42",
+   "split": "dev",
+   "changed": 1536,
+   "result": {
+    "overall": 0.8990825688073395,
+    "n": 436,
+    "negation": 0.86,
+    "n_negation": 100,
+    "no_negation": 0.9107142857142857,
+    "n_no_negation": 336
+   }
+  },
+  {
+   "time": "2026-12-20T15:46:59",
+   "split": "dev",
+   "changed": 769,
+   "result": {
+    "overall": 0.8967889908256881,
+    "n": 436,
+    "negation": 0.87,
+    "n_negation": 100,
+    "no_negation": 0.9047619047619048,
+    "n_no_negation": 336
+   }
+  },
+  {
+   "time": "2026-12-20T15:53:03",
+   "split": "dev",
+   "changed": 49152,
+   "result": {
+    "overall": 0.8944954128440367,
+    "n": 436,
+    "negation": 0.87,
+    "n_negation": 100,
+    "no_negation": 0.9017857142857143,
+    "n_no_negation": 336
+   }
+  },
+  {
+   "time": "2026-12-20T15:53:20",
+   "split": "dev",
+   "changed": 49152,
+   "result": {
+    "overall": 0.8967889908256881,
+    "n": 436,
+    "negation": 0.88,
+    "n_negation": 100,
+    "no_negation": 0.9017857142857143,
+    "n_no_negation": 336
+   }
+  },
+  {
+   "time": "2026-12-20T15:53:36",
+   "split": "dev",
+   "changed": 49153,
+   "result": {
+    "overall": 0.9013761467889908,
+    "n": 436,
+    "negation": 0.87,
+    "n_negation": 100,
+    "no_negation": 0.9107142857142857,
+    "n_no_negation": 336
+   }
+  },
+  {
+   "time": "2026-12-20T15:53:51",
+   "split": "dev",
+   "changed": 49153,
+   "result": {
+    "overall": 0.9059633027522935,
+    "n": 436,
+    "negation": 0.89,
+    "n_negation": 100,
+    "no_negation": 0.9107142857142857,
+    "n_no_negation": 336
+   }
+  },
+  {
+   "time": "2026-12-20T15:54:05",
+   "split": "dev",
+   "changed": 49153,
+   "result": {
+    "overall": 0.8990825688073395,
+    "n": 436,
+    "negation": 0.87,
+    "n_negation": 100,
+    "no_negation": 0.9077380952380952,
+    "n_no_negation": 336
+   }
+  },
+  {
+   "time": "2026-12-20T15:54:44",
+   "split": "dev",
+   "changed": 49154,
+   "result": {
+    "overall": 0.9036697247706422,
+    "n": 436,
+    "negation": 0.88,
+    "n_negation": 100,
+    "no_negation": 0.9107142857142857,
+    "n_no_negation": 336
+   }
+  },
+  {
+   "time": "2026-12-20T15:55:01",
+   "split": "dev",
+   "changed": 49154,
+   "result": {
+    "overall": 0.9036697247706422,
+    "n": 436,
+    "negation": 0.88,
+    "n_negation": 100,
+    "no_negation": 0.9107142857142857,
+    "n_no_negation": 336
+   }
+  },
+  {
+   "time": "2026-12-20T15:55:17",
+   "split": "dev",
+   "changed": 1,
+   "result": {
+    "overall": 0.8967889908256881,
+    "n": 436,
+    "negation": 0.88,
+    "n_negation": 100,
+    "no_negation": 0.9017857142857143,
+    "n_no_negation": 336
+   }
+  }
+ ]
+}
