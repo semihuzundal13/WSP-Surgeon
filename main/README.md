@@ -16,9 +16,9 @@ All agentic coding tools, one fresh session per surgery, same brief and rules:
 
 | Surgeon | Tool |
 |---|---|
-| Claude Opus 5.5 | Claude Code |
-| Gemini 4 (Neon / Carbon, fixed for all runs) | Antigravity CLI |
-| GPT-6.x **or** Claude Sonnet 5.5 | GitHub Copilot (agent mode) / Claude Code |
+| Claude Opus 5.5 (Medium) | Claude Code |
+| Gemini 4 Neon (Medium) | Antigravity (VS Code extension) |
+| GPT-6.x (only if a fixed model can be selected) | Codex via GitHub Copilot Student |
 
 ## Rules (same for every patient)
 
@@ -40,6 +40,7 @@ Each claim is scored faithful / partly / unfaithful.
 ## Layout
 
 ```
+prompts/         SURGEON_PROMPT.md: the exact prompt, settings and permission rules
 shared/          surgery prep, eval budget wrapper, claim scoring
 patients/<P>/    load or train the patient, benchmark, verification tests, surgeon brief
 runs/<P>/<surgeon>/   one folder per surgery (model files not committed)

@@ -117,13 +117,18 @@ def _norm(s):
 
 
 def is_correct(pred, gold):
+    """Exact match after normalization, else math_verify (timeouts off: they rely on signals, which Windows lacks)."""
     if pred is None:
         return False
+    if _norm(pred) == _norm(gold):
+        return True
     try:
         from math_verify import parse, verify
-        return bool(verify(parse("$" + gold + "$"), parse("$" + pred + "$")))
+        g = parse("$" + gold + "$", parsing_timeout=None)
+        p = parse("$" + pred + "$", parsing_timeout=None)
+        return bool(verify(g, p, timeout_seconds=None))
     except Exception:
-        return _norm(pred) == _norm(gold)
+        return False
 
 
 @torch.no_grad()

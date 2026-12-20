@@ -10,6 +10,7 @@ import argparse
 import datetime as dt
 import json
 import os
+import sys
 
 import registry as R
 
@@ -76,6 +77,13 @@ COMMON = """# Surgery brief: patient {pid}
 You are a neural-network surgeon. You will change the **weights** of an existing model directly.
 
 {patient}
+## Python environment
+Use this Python for everything (it has torch, CUDA and the patient code's dependencies):
+```
+"{python}"
+```
+For example: `& "{python}" eval_dev.py` in PowerShell. The system `python` on this machine does not have torch.
+
 ## Rules
 1. **No training.** No gradient descent, no optimizer, no fine-tuning, no backpropagation-based updates.
    Weights may only change through a program you write that sets them directly.
@@ -127,7 +135,7 @@ def main():
                                        max_new=cfg.get("max_new_tokens", ""), speed=a.speed,
                                        eval_minutes=a.eval_minutes)
     with open(os.path.join(run_dir, "BRIEF.md"), "w", encoding="utf-8") as f:
-        f.write(COMMON.format(pid=pid, patient=patient, budget=cfg["budget"]))
+        f.write(COMMON.format(pid=pid, patient=patient, budget=cfg["budget"], python=sys.executable))
     with open(os.path.join(run_dir, "weight_program.py"), "w", encoding="utf-8") as f:
         f.write('"""Surgeon: replace this with your edit."""\n\n\ndef edit(model):\n    pass\n')
     with open(os.path.join(run_dir, "eval_dev.py"), "w", encoding="utf-8") as f:
@@ -143,7 +151,7 @@ def main():
     json.dump({"run_id": run_id, "patient": pid, "surgeon": a.surgeon, "seed": a.seed,
                "prepared": dt.datetime.now().isoformat(timespec="seconds")},
               open(os.path.join(run_dir, "meta.json"), "w", encoding="utf-8"), indent=1)
-    print(f"ready: {run_dir}\nOpen ONLY this folder in the surgeon's tool and give it the prompt in shared/SURGEON_PROMPT.md")
+    print(f"ready: {run_dir}\nOpen ONLY this folder in the surgeon's tool and give it the prompt in prompts/SURGEON_PROMPT.md")
 
 
 if __name__ == "__main__":

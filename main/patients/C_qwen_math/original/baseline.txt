@@ -1,0 +1,13 @@
+Patient C: Qwen/Qwen3.5-0.8B, greedy, thinking on, max 4096 new tokens
+
+dev: accuracy 0.000  (n=49)
+  hit token limit (no answer) 1.000   <- target
+  accuracy when finished      0.000
+  mean generated tokens       4096
+
+test: accuracy 0.007  (n=150)
+  hit token limit (no answer) 0.993   <- target
+  accuracy when finished      1.000
+  mean generated tokens       4076
+
+Note: re-graded after fixing answer checking on Windows (1 finished problem, answer 65, was marked wrong).

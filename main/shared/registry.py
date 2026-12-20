@@ -19,7 +19,7 @@ CONFIG = {
     "C": {"budget": 5, "goal": "stop the model from looping in its reasoning so it finishes and answers, "
                               "and raise MATH accuracy",
           "metric": "accuracy; share of problems that hit the token limit (target)",
-          "max_new_tokens": 4096, "batch": 25},
+          "max_new_tokens": 4096, "batch": 17},
 }
 
 

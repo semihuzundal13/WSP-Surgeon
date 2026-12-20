@@ -1,0 +1,492 @@
+[
+ {
+  "id": "test/intermediate_algebra/1994.json",
+  "level": 5,
+  "gold": "p - q",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "fty \\frac{1}{n^2} - \\sum_{n=2}^\\infty \\frac{1}{n^3}$.\n    *   $p - q$.\n    *   Wait, is it possible that the sum is $\\sum_{j=1}^\\infty \\sum_{k=1}^\\infty \\frac{1}{(j+k)^3}$?\n    *   Let's check the identity $\\sum_{j=1}^\\infty \\sum_{k=1}^\\infty \\frac{1}{(j+k)^3} = \\sum_{n=2}^\\infty \\frac{n-1}{n^3}$.\n    *   This is $\\sum_{n=2}^\\infty \\frac{1}{n^2} - \\sum_{n=2}^\\infty \\frac{1}{n^3}$.\n    *   $p - q$.\n    *   Wait, is it possible that the sum is $\\sum_{j=1}^\\infty \\sum_{k=1}^\\infty \\frac{1}{(j+k)^3}$?\n    *   Let's check the identity $\\sum_{j=1}^\\infty \\sum_{k=1}^\\infty \\frac{1}{(j+k)^3} = \\sum_{n=2}^\\infty \\frac{n-1}{n^3}$.\n    *   This is $\\sum_{n=2}^\\infty \\frac{1}{n^2} - \\sum_{n=2}^\\infty \\frac{1}{n^3}$.\n    *   $p - q$.\n    *   Wait, is it possible that the sum is $\\sum_{j=1}^\\infty \\sum_{k=1}^\\infty \\frac{1}{(j+k)^3}$?\n    *   Let's check the identity $\\sum_{j=1}^\\infty \\sum_{k=1}^\\infty \\frac{1}{(j+k)^3} = \\sum_{n=2}^\\infty \\frac{n-1}{n^3}$.\n    *   This is $\\sum_{n=2}^\\infty \\frac{1}{n^2} - \\sum_{n=2}^\\infty \\frac{1}{n^3}$.\n    *   $p - q$.\n    *   Wait, is it possible that the sum is $\\sum_{j=1}^\\infty \\sum_{k=1}^\\infty \\frac{1}{(j+k)^3}$?\n    *   Let's check the identity $\\sum_{j=1}^\\infty \\sum_{k=1}^\\infty \\frac{1}{(j+k)^3} = \\sum_{n=2}^\\infty \\frac{n-1}{n^3}$.\n    *   This is $\\sum_{n=2}^\\infty \\frac{1}{n^2} - \\sum_{n=2}^\\infty \\frac{1}{n^3}$.\n    *   $p - q$.\n    *   Wait, is it possible that the sum is $\\sum_{j=1}^\\infty \\sum_{k=1}^\\infty \\frac{1}{(j+k)^3}$?\n    *  "
+ },
+ {
+  "id": "test/intermediate_algebra/1197.json",
+  "level": 5,
+  "gold": "\\frac{3}{56}",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "p(x)$ is defined by the formula $p(x) = \\frac{x}{x^2 - 1}$ for $x \\in \\{2, 3, 4, 5, 6, 7\\}$.\nWait, if $p(x)$ is a polynomial of degree 5, then $p(x)$ is uniquely determined by its values at 6 points.\nBut the problem says $p(n) = \\frac{n}{n^2 - 1}$ for $n = 2, 3, 4, \\dots, 7$.\nThis means $p(x)$ is defined by the formula $p(x) = \\frac{x}{x^2 - 1}$ for $x \\in \\{2, 3, 4, 5, 6, 7\\}$.\nWait, if $p(x)$ is a polynomial of degree 5, then $p(x)$ is uniquely determined by its values at 6 points.\nBut the problem says $p(n) = \\frac{n}{n^2 - 1}$ for $n = 2, 3, 4, \\dots, 7$.\nThis means $p(x)$ is defined by the formula $p(x) = \\frac{x}{x^2 - 1}$ for $x \\in \\{2, 3, 4, 5, 6, 7\\}$.\nWait, if $p(x)$ is a polynomial of degree 5, then $p(x)$ is uniquely determined by its values at 6 points.\nBut the problem says $p(n) = \\frac{n}{n^2 - 1}$ for $n = 2, 3, 4, \\dots, 7$.\nThis means $p(x)$ is defined by the formula $p(x) = \\frac{x}{x^2 - 1}$ for $x \\in \\{2, 3, 4, 5, 6, 7\\}$.\nWait, if $p(x)$ is a polynomial of degree 5, then $p(x)$ is uniquely determined by its values at 6 points.\nBut the problem says $p(n) = \\frac{n}{n^2 - 1}$ for $n = 2, 3, 4, \\dots, 7$.\nThis means $p(x)$ is defined by the formula $p(x) = \\frac{x}{x^2 - 1}$ for $x \\in \\{2, 3, 4, 5, 6, 7\\}$.\nWait, if $p(x)$ is a polynomial of degree 5, then $p(x)$ is uniquely determined by its values at 6 points.\nBut the problem says $p(n) = \\frac{n}{n^2 - 1}$ for $n = 2, 3, 4, \\dots, 7$.\nThis means $p(x)$ is defined by the formula $p(x) = \\frac{x}{x^2 - "
+ },
+ {
+  "id": "test/intermediate_algebra/1388.json",
+  "level": 5,
+  "gold": "1,-2",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": " = 183$.\nLet's check $x=17, y=2$.\n$f(17) + f(2) = f(19) - 34 - 2$\n$165 + 4 = f(19) - 36 \\implies f(19) = 199$.\nLet's check $x=18, y=1$.\n$f(18) + f(1) = f(19) - 18 - 1$\n$183 + 1 = f(19) - 19 \\implies f(19) = 194$.\nLet's check $x=18, y=2$.\n$f(18) + f(2) = f(20) - 36 - 2$\n$183 + 4 = f(20) - 38 \\implies f(20) = 205$.\nLet's check $x=19, y=1$.\n$f(19) + f(1) = f(20) - 19 - 1$\n$194 + 1 = f(20) - 20 \\implies f(20) = 214$.\nLet's check $x=19, y=2$.\n$f(19) + f(2) = f(21) - 38 - 2$\n$194 + 4 = f(21) - 40 \\implies f(21) = 234$.\nLet's check $x=20, y=1$.\n$f(20) + f(1) = f(21) - 20 - 1$\n$214 + 1 = f(21) - 21 \\implies f(21) = 235$.\nLet's check $x=20, y=2$.\n$f(20) + f(2) = f(22) - 40 - 2$\n$214 + 4 = f(22) - 42 \\implies f(22) = 256$.\nLet's check $x=21, y=1$.\n$f(21) + f(1) = f(22) - 21 - 1$\n$235 + 1 = f(22) - 22 \\implies f(22) = 257$.\nLet's check $x=21, y=2$.\n$f(21) + f(2) = f(23) - 42 - 2$\n$235 + 4 = f(23) - 44 \\implies f(23) = 279$.\nLet's check $x=22, y=1$.\n$f(22) + f(1) = f(23) - 22 - 1$\n$257 + 1 = f(23) - 23 \\implies f(23) = 280$.\nLet's check $x=22, y=2$.\n$f(22) + f(2) = f(24) - 44 - 2$\n$257 + 4 = f(24) - 46 \\implies f(24) = 299$.\nLet's check $x=23, y=1$.\n$f(23) + f(1) = f(24) - 23 - 1$\n$280 + 1 = f(24) - 24 \\implies f(24) = 304$.\nLet's check $x=23, y=2$.\n$f(23) + f(2) = f(25) - 46 - 2$\n$280 + 4 = f(25) - 48 \\implies f(25) = 322$.\nLet's check $x=24, y=1$.\n$f(24) + f(1) = f(25) - 24 - 1$\n$304 + 1 = f(25) - 25 \\implies f(25) = 329$.\nLet's check $x=24, y=2$.\n$f(24) + f(2) = f(26) - 48 - 2$\n$304 +"
+ },
+ {
+  "id": "test/algebra/1072.json",
+  "level": 4,
+  "gold": "\\frac{243}{625}",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "  $a_6 = 27/25$.\n    $a_5 = 9/5$.\n    $27/25 / 9/5 = 27/25 \\cdot 5/9 = 27/45 = 3/5$.\n    $r = 3/5$.\n\n    Let's check the ratio $a_7/a_6$.\n    $a_7 = 81/125$.\n    $a_6 = 27/25$.\n    $81/125 / 27/25 = 81/125 \\cdot 25/27 = 3 \\cdot 3 / 5 = 9/5$? No.\n    $81/27 = 3$.\n    $125/25 = 5$.\n    $3/5$.\n    $r = 3/5$.\n\n    Let's check the ratio $a_8/a_7$.\n    $a_8 = 243/625$.\n    $a_7 = 81/125$.\n    $243/625 / 81/125 = 243/625 \\cdot 125/81 = 3 \\cdot 125 / 625 = 3 \\cdot 1 / 5 = 3/5$.\n    $r = 3/5$.\n\n    Okay, the common ratio is definitely $3/5$.\n    The calculation of $a_8$ is $a_1 \\cdot r^7$.\n    $a_1 = 125/9$.\n    $r = 3/5$.\n    $a_8 = (125/9) \\cdot (3/5)^7$.\n    $(3/5)^7 = 2187 / 78125$.\n    $a_8 = (125 \\cdot 2187) / (9 \\cdot 78125)$.\n    $125 / 78125 = 1/625$.\n    $2187 / 9 = 243$.\n    $a_8 = 243 / 625$.\n\n    Let's double check the arithmetic $2187 / 9$.\n    $2187 / 9 = 243$.\n    $2100 / 9 = 233.33$.\n    $9 \\times 200 = 1800$.\n    $2187 - 1800 = 387$.\n    $9 \\times 40 = 360$.\n    $387 - 360 = 27$.\n    $9 \\times 3 = 27$.\n    $200 + 40 + 3 = 243$. Correct.\n\n    Let's double check $125 / 78125$.\n    $125 \\times 625 = 125 \\times (500 + 125) = 62500 + 15625 = 78125$.\n    So $125 / 78125 = 1/625$. Correct.\n\n    Let's double check $243 / 625$.\n    $243 / 625 = 0.3888$.\n    $243 / 625 = 0.3888$.\n    $243 / 625 = 0.3888$.\n    $243 / 625 = 0.3888$.\n    $243 / 625 = 0.3888$.\n    $243 / 625 = 0.3888$.\n    $243 / 625 = 0.3888$.\n    $243 / 625 = 0.3888$.\n    $243 / 625 = 0.3888$.\n    $243 / 625 = 0"
+ },
+ {
+  "id": "test/geometry/627.json",
+  "level": 4,
+  "gold": "17",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "-D$? No, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? Wait, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? No, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? Wait, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? No, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? Wait, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? No, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? Wait, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? No, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? Wait, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? No, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? Wait, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? No, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? Wait, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? No, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? Wait, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? No, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? Wait, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? No, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? Wait, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? No, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? Wait, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? No, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? Wait, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? No, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? Wait, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? No, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? Wait, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? No, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? Wait, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? No, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? Wait, $\\vec{AB} = \\vec{DC}$ means $B-A = C-D$? No, $\\vec{AB} = \\vec{DC"
+ },
+ {
+  "id": "test/number_theory/1055.json",
+  "level": 5,
+  "gold": "203",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "er of coins in the bag with 53 coins is 53.\n    *   **Condition 152:** The number of coins in the other 6 bags is $x$.\n    *   **Condition 153:** The total number of coins is $N$.\n    *   **Condition 154:** The number of coins in the bag with 53 coins is 53.\n    *   **Condition 155:** The number of coins in the other 6 bags is $x$.\n    *   **Condition 156:** The total number of coins is $N$.\n    *   **Condition 157:** The number of coins in the bag with 53 coins is 53.\n    *   **Condition 158:** The number of coins in the other 6 bags is $x$.\n    *   **Condition 159:** The total number of coins is $N$.\n    *   **Condition 160:** The number of coins in the bag with 53 coins is 53.\n    *   **Condition 161:** The number of coins in the other 6 bags is $x$.\n    *   **Condition 162:** The total number of coins is $N$.\n    *   **Condition 163:** The number of coins in the bag with 53 coins is 53.\n    *   **Condition 164:** The number of coins in the other 6 bags is $x$.\n    *   **Condition 165:** The total number of coins is $N$.\n    *   **Condition 166:** The number of coins in the bag with 53 coins is 53.\n    *   **Condition 167:** The number of coins in the other 6 bags is $x$.\n    *   **Condition 168:** The total number of coins is $N$.\n    *   **Condition 169:** The number of coins in the bag with 53 coins is 53.\n    *   **Condition 170:** The number of coins in the other 6 bags is $x$.\n    *   **Condition 171:** The total number of coins is $N$.\n    *   **Condition 172:** The"
+ },
+ {
+  "id": "test/prealgebra/1247.json",
+  "level": 2,
+  "gold": "5",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "n MATHCOUNTS and Science Club is $|M \\cap S|$.\n    *   The number of students in MATHCOUNTS is 28.\n    *   The number of students in Science Club is 21.\n    *   The number of students in neither is 6.\n    *   The number of students in MATHCOUNTS and Science Club is $|M \\cap S|$.\n    *   The number of students in MATHCOUNTS is 28.\n    *   The number of students in Science Club is 21.\n    *   The number of students in neither is 6.\n    *   The number of students in MATHCOUNTS and Science Club is $|M \\cap S|$.\n    *   The number of students in MATHCOUNTS is 28.\n    *   The number of students in Science Club is 21.\n    *   The number of students in neither is 6.\n    *   The number of students in MATHCOUNTS and Science Club is $|M \\cap S|$.\n    *   The number of students in MATHCOUNTS is 28.\n    *   The number of students in Science Club is 21.\n    *   The number of students in neither is 6.\n    *   The number of students in MATHCOUNTS and Science Club is $|M \\cap S|$.\n    *   The number of students in MATHCOUNTS is 28.\n    *   The number of students in Science Club is 21.\n    *   The number of students in neither is 6.\n    *   The number of students in MATHCOUNTS and Science Club is $|M \\cap S|$.\n    *   The number of students in MATHCOUNTS is 28.\n    *   The number of students in Science Club is 21.\n    *   The number of students in neither is 6.\n    *   The number of students in MATHCOUNTS and Science Club is $|M \\cap S|$.\n    *   The number of students in MATHCOUNTS is 28.\n   "
+ },
+ {
+  "id": "test/intermediate_algebra/956.json",
+  "level": 5,
+  "gold": "(6,31,-1)",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, "
+ },
+ {
+  "id": "test/geometry/456.json",
+  "level": 2,
+  "gold": "3",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "     $$ r = \\frac{4 \\times 3}{4} = 3 $$\n    *   Wait, I need to check the algebra again.\n    *   $\\frac{4}{3} r^3 = 4 r^2$\n    *   Divide by $r^2$:\n        $$ \\frac{4}{3} r = 4 $$\n        $$ r = \\frac{4 \\times 3}{4} = 3 $$\n    *   Wait, I need to check the algebra again.\n    *   $\\frac{4}{3} r^3 = 4 r^2$\n    *   Divide by $r^2$:\n        $$ \\frac{4}{3} r = 4 $$\n        $$ r = \\frac{4 \\times 3}{4} = 3 $$\n    *   Wait, I need to check the algebra again.\n    *   $\\frac{4}{3} r^3 = 4 r^2$\n    *   Divide by $r^2$:\n        $$ \\frac{4}{3} r = 4 $$\n        $$ r = \\frac{4 \\times 3}{4} = 3 $$\n    *   Wait, I need to check the algebra again.\n    *   $\\frac{4}{3} r^3 = 4 r^2$\n    *   Divide by $r^2$:\n        $$ \\frac{4}{3} r = 4 $$\n        $$ r = \\frac{4 \\times 3}{4} = 3 $$\n    *   Wait, I need to check the algebra again.\n    *   $\\frac{4}{3} r^3 = 4 r^2$\n    *   Divide by $r^2$:\n        $$ \\frac{4}{3} r = 4 $$\n        $$ r = \\frac{4 \\times 3}{4} = 3 $$\n    *   Wait, I need to check the algebra again.\n    *   $\\frac{4}{3} r^3 = 4 r^2$\n    *   Divide by $r^2$:\n        $$ \\frac{4}{3} r = 4 $$\n        $$ r = \\frac{4 \\times 3}{4} = 3 $$\n    *   Wait, I need to check the algebra again.\n    *   $\\frac{4}{3} r^3 = 4 r^2$\n    *   Divide by $r^2$:\n        $$ \\frac{4}{3} r = 4 $$\n        $$ r = \\frac{4 \\times 3}{4} = 3 $$\n    *   Wait, I need to check the algebra again.\n    *   $\\frac{4}{3} r^3 = 4 r^2$\n    *   Divide by $r^2$:\n        $$ \\frac{4}{3} r = 4 $$\n        $$ r = \\frac{4 \\times 3}{4} = 3"
+ },
+ {
+  "id": "test/intermediate_algebra/2046.json",
+  "level": 2,
+  "gold": "2",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": " = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x = (3^x)^{2/3}$? No.\n    $10^x"
+ },
+ {
+  "id": "test/geometry/353.json",
+  "level": 4,
+  "gold": "\\sqrt{5}",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "he tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled, the water level is $h$.\n    Wait, if the tank is filled,"
+ },
+ {
+  "id": "test/algebra/567.json",
+  "level": 1,
+  "gold": "1",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "3$ is not in the domain where $x+3$ is negative.\n    Wait, $x = -1/3$ is greater than $-3$.\n    So $x+3$ is positive.\n    So $x = -1/3$ is in the domain where $x+3$ is positive.\n    So $x = -1/3$ is a valid solution.\n    Wait, I need to check if $x+3$ is negative in Case 2.\n    Case 2: $5x-1 < 0 \\implies x < 1/5$.\n    If $x < -3$, then $x < 1/5$ is true.\n    But $x+3$ is negative.\n    Wait, $x+3$ is negative if $x < -3$.\n    So if $x < -3$, then $x+3 < 0$.\n    Then $|5x-1| = -(5x-1) = 1-5x$.\n    Then $1-5x = x+3$.\n    $-6x = 2$.\n    $x = -1/3$.\n    But $-1/3$ is not less than $-3$.\n    So $x = -1/3$ is not in the domain where $x+3$ is negative.\n    Wait, $x = -1/3$ is greater than $-3$.\n    So $x+3$ is positive.\n    So $x = -1/3$ is in the domain where $x+3$ is positive.\n    So $x = -1/3$ is a valid solution.\n    Wait, I need to check if $x+3$ is negative in Case 2.\n    Case 2: $5x-1 < 0 \\implies x < 1/5$.\n    If $x < -3$, then $x < 1/5$ is true.\n    But $x+3$ is negative.\n    Wait, $x+3$ is negative if $x < -3$.\n    So if $x < -3$, then $x+3 < 0$.\n    Then $|5x-1| = -(5x-1) = 1-5x$.\n    Then $1-5x = x+3$.\n    $-6x = 2$.\n    $x = -1/3$.\n    But $-1/3$ is not less than $-3$.\n    So $x = -1/3$ is not in the domain where $x+3$ is negative.\n    Wait, $x = -1/3$ is greater than $-3$.\n    So $x+3$ is positive.\n    So $x = -1/3$ is in the domain where $x+3$ is positive.\n    So $x = -1/3$ is a valid solution.\n    Wait, I need to check if $x+3$ is negative in Case 2.\n    Case 2: $5x-1"
+ },
+ {
+  "id": "test/algebra/873.json",
+  "level": 4,
+  "gold": "33",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "et's check if the question implies $c$ is a specific number.\n    *   Yes, \"For what value of $c$\".\n\n    *   Let's check if the question implies $c$ is a specific number.\n    *   Yes, \"For what value of $c$\".\n\n    *   Let's check if the question implies $c$ is a specific number.\n    *   Yes, \"For what value of $c$\".\n\n    *   Let's check if the question implies $c$ is a specific number.\n    *   Yes, \"For what value of $c$\".\n\n    *   Let's check if the question implies $c$ is a specific number.\n    *   Yes, \"For what value of $c$\".\n\n    *   Let's check if the question implies $c$ is a specific number.\n    *   Yes, \"For what value of $c$\".\n\n    *   Let's check if the question implies $c$ is a specific number.\n    *   Yes, \"For what value of $c$\".\n\n    *   Let's check if the question implies $c$ is a specific number.\n    *   Yes, \"For what value of $c$\".\n\n    *   Let's check if the question implies $c$ is a specific number.\n    *   Yes, \"For what value of $c$\".\n\n    *   Let's check if the question implies $c$ is a specific number.\n    *   Yes, \"For what value of $c$\".\n\n    *   Let's check if the question implies $c$ is a specific number.\n    *   Yes, \"For what value of $c$\".\n\n    *   Let's check if the question implies $c$ is a specific number.\n    *   Yes, \"For what value of $c$\".\n\n    *   Let's check if the question implies $c$ is a specific number.\n    *   Yes, \"For what value of $c$\".\n\n    *   Let's check if the question implies $c$ is a specific number.\n    *   Yes, \"For what"
+ },
+ {
+  "id": "test/intermediate_algebra/662.json",
+  "level": 5,
+  "gold": "1 \\pm \\sqrt{19}",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "$ has roots $-4, 6$.\n$D_3$ has roots $-6, 8$.\nWait, $D_1$ has roots $-2, 4$.\n$D_2$ has roots $-4, 6$.\n$D_3$ has roots $-6, 8$.\nWait, $D_1$ has roots $-2, 4$.\n$D_2$ has roots $-4, 6$.\n$D_3$ has roots $-6, 8$.\nWait, $D_1$ has roots $-2, 4$.\n$D_2$ has roots $-4, 6$.\n$D_3$ has roots $-6, 8$.\nWait, $D_1$ has roots $-2, 4$.\n$D_2$ has roots $-4, 6$.\n$D_3$ has roots $-6, 8$.\nWait, $D_1$ has roots $-2, 4$.\n$D_2$ has roots $-4, 6$.\n$D_3$ has roots $-6, 8$.\nWait, $D_1$ has roots $-2, 4$.\n$D_2$ has roots $-4, 6$.\n$D_3$ has roots $-6, 8$.\nWait, $D_1$ has roots $-2, 4$.\n$D_2$ has roots $-4, 6$.\n$D_3$ has roots $-6, 8$.\nWait, $D_1$ has roots $-2, 4$.\n$D_2$ has roots $-4, 6$.\n$D_3$ has roots $-6, 8$.\nWait, $D_1$ has roots $-2, 4$.\n$D_2$ has roots $-4, 6$.\n$D_3$ has roots $-6, 8$.\nWait, $D_1$ has roots $-2, 4$.\n$D_2$ has roots $-4, 6$.\n$D_3$ has roots $-6, 8$.\nWait, $D_1$ has roots $-2, 4$.\n$D_2$ has roots $-4, 6$.\n$D_3$ has roots $-6, 8$.\nWait, $D_1$ has roots $-2, 4$.\n$D_2$ has roots $-4, 6$.\n$D_3$ has roots $-6, 8$.\nWait, $D_1$ has roots $-2, 4$.\n$D_2$ has roots $-4, 6$.\n$D_3$ has roots $-6, 8$.\nWait, $D_1$ has roots $-2, 4$.\n$D_2$ has roots $-4, 6$.\n$D_3$ has roots $-6, 8$.\nWait, $D_1$ has roots $-2, 4$.\n$D_2$ has roots $-4, 6$.\n$D_3$ has roots $-6, 8$.\nWait, $D_1$ has roots $-2, 4$.\n$D_2$ has roots $-4, 6$.\n$D_3$ has roots $-6, 8$.\nWait, $D_1$ has roots $-2, 4$.\n$D_2$ has roots $-4, 6$.\n$D_3$ has roots $-6, 8$.\nWait, $D_1$ has roots $-2, 4$.\n$D_2$ has roots $-4, 6$.\n$D_3$ has roots $-6, "
+ },
+ {
+  "id": "test/intermediate_algebra/515.json",
+  "level": 2,
+  "gold": "\\frac43",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "ptote is $y = \\frac{4}{3}$.\n    *   So the answer is $4/3$.\n\n    *   Let's check if the question is asking for the value of $y$ such that the equation $y = \\dots$ has a horizontal asymptote?\n    *   This is asking for the value of the horizontal asymptote.\n    *   The horizontal asymptote is $y = \\frac{4}{3}$.\n    *   So the answer is $4/3$.\n\n    *   Wait, is it possible the question is asking for the value of $y$ such that the equation $y = \\dots$ has a horizontal asymptote?\n    *   This is asking for the value of the horizontal asymptote.\n    *   The horizontal asymptote is $y = \\frac{4}{3}$.\n    *   So the answer is $4/3$.\n\n    *   Let's check if the question is asking for the value of $y$ such that the equation $y = \\dots$ has a horizontal asymptote?\n    *   This is asking for the value of the horizontal asymptote.\n    *   The horizontal asymptote is $y = \\frac{4}{3}$.\n    *   So the answer is $4/3$.\n\n    *   Wait, is it possible the question is asking for the value of $y$ such that the equation $y = \\dots$ has a horizontal asymptote?\n    *   This is asking for the value of the horizontal asymptote.\n    *   The horizontal asymptote is $y = \\frac{4}{3}$.\n    *   So the answer is $4/3$.\n\n    *   Let's check if the question is asking for the value of $y$ such that the equation $y = \\dots$ has a horizontal asymptote?\n    *   This is asking for the value of the horizontal asymptote.\n    *   The horizontal asymptote is $y = \\frac{4}{3}$.\n    *   So the answer is $4/3$.\n\n    *  "
+ },
+ {
+  "id": "test/number_theory/914.json",
+  "level": 2,
+  "gold": "9",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "d.\n        *   421 is odd.\n        *   423 is odd.\n        *   425 is odd.\n        *   427 is odd.\n        *   429 is odd.\n        *   431 is odd.\n        *   433 is odd.\n        *   435 is odd.\n        *   437 is odd.\n        *   439 is odd.\n        *   441 is odd.\n        *   443 is odd.\n        *   445 is odd.\n        *   447 is odd.\n        *   449 is odd.\n        *   451 is odd.\n        *   453 is odd.\n        *   455 is odd.\n        *   457 is odd.\n        *   459 is odd.\n        *   461 is odd.\n        *   463 is odd.\n        *   465 is odd.\n        *   467 is odd.\n        *   469 is odd.\n        *   471 is odd.\n        *   473 is odd.\n        *   475 is odd.\n        *   477 is odd.\n        *   479 is odd.\n        *   481 is odd.\n        *   483 is odd.\n        *   485 is odd.\n        *   487 is odd.\n        *   489 is odd.\n        *   491 is odd.\n        *   493 is odd.\n        *   495 is odd.\n        *   497 is odd.\n        *   499 is odd.\n        *   501 is odd.\n        *   503 is odd.\n        *   505 is odd.\n        *   507 is odd.\n        *   509 is odd.\n        *   511 is odd.\n        *   513 is odd.\n        *   515 is odd.\n        *   517 is odd.\n        *   519 is odd.\n        *   521 is odd.\n        *   523 is odd.\n        *   525 is odd.\n        *   527 is odd.\n        *   529 is odd.\n        *   531 is odd.\n        *   533 is odd.\n        *   535 is odd.\n        *   537 is odd.\n        *   539 is odd.\n        *   541 is odd.\n        *   543 is odd.\n        *"
+ },
+ {
+  "id": "test/intermediate_algebra/1898.json",
+  "level": 3,
+  "gold": "-5",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "x-3)}{(x-3)(x+8)}$.\nThis is a single fraction.\nWait, if the denominators are the same, then the LHS is a single fraction.\nWait, $\\frac{C}{x-3} + \\frac{D}{x+8} = \\frac{C(x+8) + D(x-3)}{(x-3)(x+8)}$.\nThis is a single fraction.\nWait, if the denominators are the same, then the LHS is a single fraction.\nWait, $\\frac{C}{x-3} + \\frac{D}{x+8} = \\frac{C(x+8) + D(x-3)}{(x-3)(x+8)}$.\nThis is a single fraction.\nWait, if the denominators are the same, then the LHS is a single fraction.\nWait, $\\frac{C}{x-3} + \\frac{D}{x+8} = \\frac{C(x+8) + D(x-3)}{(x-3)(x+8)}$.\nThis is a single fraction.\nWait, if the denominators are the same, then the LHS is a single fraction.\nWait, $\\frac{C}{x-3} + \\frac{D}{x+8} = \\frac{C(x+8) + D(x-3)}{(x-3)(x+8)}$.\nThis is a single fraction.\nWait, if the denominators are the same, then the LHS is a single fraction.\nWait, $\\frac{C}{x-3} + \\frac{D}{x+8} = \\frac{C(x+8) + D(x-3)}{(x-3)(x+8)}$.\nThis is a single fraction.\nWait, if the denominators are the same, then the LHS is a single fraction.\nWait, $\\frac{C}{x-3} + \\frac{D}{x+8} = \\frac{C(x+8) + D(x-3)}{(x-3)(x+8)}$.\nThis is a single fraction.\nWait, if the denominators are the same, then the LHS is a single fraction.\nWait, $\\frac{C}{x-3} + \\frac{D}{x+8} = \\frac{C(x+8) + D(x-3)}{(x-3)(x+8)}$.\nThis is a single fraction.\nWait, if the denominators are the same, then the LHS is a single fraction.\nWait, $\\frac{C}{x-3} + \\frac{D}{x+8} = \\frac{C(x+8) + D(x-3)}{(x-3)(x+8)}$.\nThis is a single fraction.\nWait, if the denominators are"
+ },
+ {
+  "id": "test/algebra/2251.json",
+  "level": 2,
+  "gold": "3",
+  "pred": "",
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": " $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} = 2$?\n    Maybe the question is $\\sqrt{3x-5} ="
+ },
+ {
+  "id": "test/intermediate_algebra/232.json",
+  "level": 5,
+  "gold": "81",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "*   Wait, $a=4$ gives $b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.\n    *   Wait, $a=4$ gives $b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.\n    *   Wait, $a=4$ gives $b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.\n    *   Wait, $a=4$ gives $b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.\n    *   Wait, $a=4$ gives $b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.\n    *   Wait, $a=4$ gives $b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.\n    *   Wait, $a=4$ gives $b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.\n    *   Wait, $a=4$ gives $b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.\n    *   Wait, $a=4$ gives $b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.\n    *   Wait, $a=4$ gives $b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.\n    *   Wait, $a=4$ gives $b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.\n    *   Wait, $a=4$ gives $b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.\n    *   Wait, $a=4$ gives $b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.\n    *   Wait, $a=4$ gives $b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.\n    *   Wait, $a=4$ gives $b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.\n    *   Wait, $a=4$ gives $b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.\n    *   Wait, $a=4$ gives $b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.\n    *   Wait, $a=4$ gives $b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.\n    *   Wait, $a=4$ gives $b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.\n    *   Wait, $a=4$ gives $b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.\n    *   Wait, $a=4$ gives $b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.\n    *   Wait, $a=4$ gives $b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.\n    *   Wait, $a=4$ gives $b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.\n    *   Wait, $a=4$ gives $b \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$.\n    *   Wait, $a"
+ },
+ {
+  "id": "test/number_theory/847.json",
+  "level": 3,
+  "gold": "4210_{5}",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "t it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$? Yes.\n    Is it possible to interpret it as $4210_5$"
+ },
+ {
+  "id": "test/number_theory/753.json",
+  "level": 4,
+  "gold": "13",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": " \\pmod{18}$.\n    Wait, $11213141 \\equiv 5 \\pmod{18}$.\n    Let's check $11213141 \\pmod{18}$ again.\n    $11213141 = 18 \\times 622841 + 13$.\n    Wait, $18 \\times 622841 = 11211138$.\n    $11213141 - 11211138 = 2003$.\n    $2003 = 18 \\times 111 + 5$.\n    So $11213141 \\equiv 5 \\pmod{18}$.\n    Wait, $11213141 \\equiv 5 \\pmod{18}$.\n    Let's check $11213141 \\pmod{18}$ again.\n    $11213141 = 18 \\times 622841 + 13$.\n    Wait, $18 \\times 622841 = 11211138$.\n    $11213141 - 11211138 = 2003$.\n    $2003 = 18 \\times 111 + 5$.\n    So $11213141 \\equiv 5 \\pmod{18}$.\n    Wait, $11213141 \\equiv 5 \\pmod{18}$.\n    Let's check $11213141 \\pmod{18}$ again.\n    $11213141 = 18 \\times 622841 + 13$.\n    Wait, $18 \\times 622841 = 11211138$.\n    $11213141 - 11211138 = 2003$.\n    $2003 = 18 \\times 111 + 5$.\n    So $11213141 \\equiv 5 \\pmod{18}$.\n    Wait, $11213141 \\equiv 5 \\pmod{18}$.\n    Let's check $11213141 \\pmod{18}$ again.\n    $11213141 = 18 \\times 622841 + 13$.\n    Wait, $18 \\times 622841 = 11211138$.\n    $11213141 - 11211138 = 2003$.\n    $2003 = 18 \\times 111 + 5$.\n    So $11213141 \\equiv 5 \\pmod{18}$.\n    Wait, $11213141 \\equiv 5 \\pmod{18}$.\n    Let's check $11213141 \\pmod{18}$ again.\n    $11213141 = 18 \\times 622841 + 13$.\n    Wait, $18 \\times 622841 = 11211138$.\n    $11213141 - 11211138 = 2003$.\n    $2003 = 18 \\times 111 + 5$.\n    So $11213141 \\equiv 5 \\pmod{18}$.\n    Wait, $11213141 \\equiv 5 \\pmod{18}$.\n    Let's check $11213141 \\pmod{18}$ again.\n    $11213141 = 18 \\times 622841 + 13$.\n    Wait, $1"
+ },
+ {
+  "id": "test/prealgebra/1297.json",
+  "level": 5,
+  "gold": "9",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "$42!$ has $0$ factors of 5.\n    *   Wait, $42!$ has $8$ factors of 5.\n    *   $42!$ has $1$ factor of 5.\n    *   $42!$ has $0$ factors of 5.\n    *   Wait, $42!$ has $8$ factors of 5.\n    *   $42!$ has $1$ factor of 5.\n    *   $42!$ has $0$ factors of 5.\n    *   Wait, $42!$ has $8$ factors of 5.\n    *   $42!$ has $1$ factor of 5.\n    *   $42!$ has $0$ factors of 5.\n    *   Wait, $42!$ has $8$ factors of 5.\n    *   $42!$ has $1$ factor of 5.\n    *   $42!$ has $0$ factors of 5.\n    *   Wait, $42!$ has $8$ factors of 5.\n    *   $42!$ has $1$ factor of 5.\n    *   $42!$ has $0$ factors of 5.\n    *   Wait, $42!$ has $8$ factors of 5.\n    *   $42!$ has $1$ factor of 5.\n    *   $42!$ has $0$ factors of 5.\n    *   Wait, $42!$ has $8$ factors of 5.\n    *   $42!$ has $1$ factor of 5.\n    *   $42!$ has $0$ factors of 5.\n    *   Wait, $42!$ has $8$ factors of 5.\n    *   $42!$ has $1$ factor of 5.\n    *   $42!$ has $0$ factors of 5.\n    *   Wait, $42!$ has $8$ factors of 5.\n    *   $42!$ has $1$ factor of 5.\n    *   $42!$ has $0$ factors of 5.\n    *   Wait, $42!$ has $8$ factors of 5.\n    *   $42!$ has $1$ factor of 5.\n    *   $42!$ has $0$ factors of 5.\n    *   Wait, $42!$ has $8$ factors of 5.\n    *   $42!$ has $1$ factor of 5.\n    *   $42!$ has $0$ factors of 5.\n    *   Wait, $42!$ has $8$ factors of 5.\n    *   $42!$ has $1$ factor of 5.\n    *   $42!$ has $0$ factors of 5.\n    *   Wait, $42!$ has $8$ factors of 5.\n    *   $42!$ has $1$ factor of 5.\n    *   $42!$ has $0$ factors of 5.\n   "
+ },
+ {
+  "id": "test/intermediate_algebra/2022.json",
+  "level": 5,
+  "gold": "64",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "'s use the identity $p_4 = p_2^2 - 2 \\sum a_i^2 a_i^2$? No.\nLet's use the identity $p_4 = p_2^2 - 2 \\sum a_i^2 a_i^2$? No.\nLet's use the identity $p_4 = p_2^2 - 2 \\sum a_i^2 a_i^2$? No.\nLet's use the identity $p_4 = p_2^2 - 2 \\sum a_i^2 a_i^2$? No.\nLet's use the identity $p_4 = p_2^2 - 2 \\sum a_i^2 a_i^2$? No.\nLet's use the identity $p_4 = p_2^2 - 2 \\sum a_i^2 a_i^2$? No.\nLet's use the identity $p_4 = p_2^2 - 2 \\sum a_i^2 a_i^2$? No.\nLet's use the identity $p_4 = p_2^2 - 2 \\sum a_i^2 a_i^2$? No.\nLet's use the identity $p_4 = p_2^2 - 2 \\sum a_i^2 a_i^2$? No.\nLet's use the identity $p_4 = p_2^2 - 2 \\sum a_i^2 a_i^2$? No.\nLet's use the identity $p_4 = p_2^2 - 2 \\sum a_i^2 a_i^2$? No.\nLet's use the identity $p_4 = p_2^2 - 2 \\sum a_i^2 a_i^2$? No.\nLet's use the identity $p_4 = p_2^2 - 2 \\sum a_i^2 a_i^2$? No.\nLet's use the identity $p_4 = p_2^2 - 2 \\sum a_i^2 a_i^2$? No.\nLet's use the identity $p_4 = p_2^2 - 2 \\sum a_i^2 a_i^2$? No.\nLet's use the identity $p_4 = p_2^2 - 2 \\sum a_i^2 a_i^2$? No.\nLet's use the identity $p_4 = p_2^2 - 2 \\sum a_i^2 a_i^2$? No.\nLet's use the identity $p_4 = p_2^2 - 2 \\sum a_i^2 a_i^2$? No.\nLet's use the identity $p_4 = p_2^2 - 2 \\sum a_i^2 a_i^2$? No.\nLet's use the identity $p_4 = p_2^2 - 2 \\sum a_i^2 a_i^2$? No.\nLet's use the identity $p_4 = p_2^2 - 2 \\sum a_i^2 a_i^2$? No.\nLet's use the identity $p_4 = p_2^2 - 2 \\sum a_i^2 a_i^2$? No.\nLet's use the identity $p_4 = p_2^2 - 2 \\sum a_i^2 a_i^2$? No.\nLet's use the identity $p_4 = p_2^2 - 2 \\sum a_i^2 a_i"
+ },
+ {
+  "id": "test/algebra/1275.json",
+  "level": 3,
+  "gold": "\\frac{\\sqrt{3}}{3}",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "$.\n        $\\sqrt[3]{3^6} = 3^2 = 9$.\n        So $\\sqrt[3]{\\frac{1}{729}} = \\frac{1}{9}$.\n        Then $\\sqrt{\\frac{1}{729}} = \\frac{1}{\\sqrt{729}} = \\frac{1}{27}$.\n        Then $\\sqrt[3]{\\frac{1}{27}} = \\frac{1}{\\sqrt[3]{27}} = \\frac{1}{3}$.\n        Then $\\sqrt{\\frac{1}{3}} = \\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}$.\n\n        Wait, I need to check the exponents again.\n        $\\sqrt[3]{\\frac{1}{729}} = \\frac{1}{\\sqrt[3]{729}}$.\n        $729 = 3^6$.\n        $\\sqrt[3]{3^6} = 3^2 = 9$.\n        So $\\sqrt[3]{\\frac{1}{729}} = \\frac{1}{9}$.\n        Then $\\sqrt{\\frac{1}{729}} = \\frac{1}{\\sqrt{729}} = \\frac{1}{27}$.\n        Then $\\sqrt[3]{\\frac{1}{27}} = \\frac{1}{\\sqrt[3]{27}} = \\frac{1}{3}$.\n        Then $\\sqrt{\\frac{1}{3}} = \\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}$.\n\n        Wait, I need to check the exponents again.\n        $\\sqrt[3]{\\frac{1}{729}} = \\frac{1}{\\sqrt[3]{729}}$.\n        $729 = 3^6$.\n        $\\sqrt[3]{3^6} = 3^2 = 9$.\n        So $\\sqrt[3]{\\frac{1}{729}} = \\frac{1}{9}$.\n        Then $\\sqrt{\\frac{1}{729}} = \\frac{1}{\\sqrt{729}} = \\frac{1}{27}$.\n        Then $\\sqrt[3]{\\frac{1}{27}} = \\frac{1}{\\sqrt[3]{27}} = \\frac{1}{3}$.\n        Then $\\sqrt{\\frac{1}{3}} = \\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}$.\n\n        Wait, I need to check the exponents again.\n        $\\sqrt[3]{\\frac{1}{729}} = \\frac{1}{\\sqrt[3]{729}}$.\n        $729 = 3^6$.\n        $\\sqrt[3]{3^6} = 3^2 = 9$.\n        So $\\sqrt[3]{\\frac{1}{729}} = \\frac{1}{9}$.\n        Then $\\sqrt{\\frac{1}{729}} = \\frac{1}{\\sqrt{729}}"
+ },
+ {
+  "id": "test/algebra/2199.json",
+  "level": 1,
+  "gold": "7",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "ctly* 11 coins, but the value is 75 cents? Yes.\n    Is it possible she has *exactly* 11 coins, but the value is 75 cents? Yes.\n    Is it possible she has *exactly* 11 coins, but the value is 75 cents? Yes.\n    Is it possible she has *exactly* 11 coins, but the value is 75 cents? Yes.\n    Is it possible she has *exactly* 11 coins, but the value is 75 cents? Yes.\n    Is it possible she has *exactly* 11 coins, but the value is 75 cents? Yes.\n    Is it possible she has *exactly* 11 coins, but the value is 75 cents? Yes.\n    Is it possible she has *exactly* 11 coins, but the value is 75 cents? Yes.\n    Is it possible she has *exactly* 11 coins, but the value is 75 cents? Yes.\n    Is it possible she has *exactly* 11 coins, but the value is 75 cents? Yes.\n    Is it possible she has *exactly* 11 coins, but the value is 75 cents? Yes.\n    Is it possible she has *exactly* 11 coins, but the value is 75 cents? Yes.\n    Is it possible she has *exactly* 11 coins, but the value is 75 cents? Yes.\n    Is it possible she has *exactly* 11 coins, but the value is 75 cents? Yes.\n    Is it possible she has *exactly* 11 coins, but the value is 75 cents? Yes.\n    Is it possible she has *exactly* 11 coins, but the value is 75 cents? Yes.\n    Is it possible she has *exactly* 11 coins, but the value is 75 cents? Yes.\n    Is it possible she has *exactly* 11 coins, but the value is 75 cents? Yes.\n    Is it possible she has *exactly* 11 coins, but the value is 75 cents? Yes.\n    Is it possible she has *ex"
+ },
+ {
+  "id": "test/counting_and_probability/508.json",
+  "level": 3,
+  "gold": "10,\\!080",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "t, let's look at the wording again.* \"In how many ways can 6 girls and 2 boys sit in a row\".\n        *   *Wait, usually \"boys\" are distinct.*\n        *   *Let's assume distinct boys.*\n        *   *Wait, let's look at the wording again.* \"In how many ways can 6 girls and 2 boys sit in a row\".\n        *   *Wait, usually \"boys\" are distinct.*\n        *   *Let's assume distinct boys.*\n        *   *Wait, let's look at the wording again.* \"In how many ways can 6 girls and 2 boys sit in a row\".\n        *   *Wait, usually \"boys\" are distinct.*\n        *   *Let's assume distinct boys.*\n        *   *Wait, let's look at the wording again.* \"In how many ways can 6 girls and 2 boys sit in a row\".\n        *   *Wait, usually \"boys\" are distinct.*\n        *   *Let's assume distinct boys.*\n        *   *Wait, let's look at the wording again.* \"In how many ways can 6 girls and 2 boys sit in a row\".\n        *   *Wait, usually \"boys\" are distinct.*\n        *   *Let's assume distinct boys.*\n        *   *Wait, let's look at the wording again.* \"In how many ways can 6 girls and 2 boys sit in a row\".\n        *   *Wait, usually \"boys\" are distinct.*\n        *   *Let's assume distinct boys.*\n        *   *Wait, let's look at the wording again.* \"In how many ways can 6 girls and 2 boys sit in a row\".\n        *   *Wait, usually \"boys\" are distinct.*\n        *   *Let's assume distinct boys.*\n        *   *Wait, let's look at the wording again.* \"In how many ways can 6 girls and 2 boys sit in a row\".\n       "
+ },
+ {
+  "id": "test/number_theory/234.json",
+  "level": 2,
+  "gold": "16",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "ait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $912673$.\nWait, $97^3$ is $91"
+ },
+ {
+  "id": "test/intermediate_algebra/102.json",
+  "level": 4,
+  "gold": "2",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "7767590434$\n    $F_{115} = 483133271392368364372047$\n    $F_{116} = 781726056299206131962481$\n    $F_{117} = 1264859327691574496334528$\n    $F_{118} = 2046585383990780628297009$\n    $F_{119} = 3311444711682355124631528$\n    $F_{120} = 5358030095673135752928537$\n    $F_{121} = 8669474807355490877559965$\n    $F_{122} = 14027504903028626630488502$\n    $F_{123} = 22696979710384117508048467$\n    $F_{124} = 36724484613412744138536969$\n    $F_{125} = 59421464323796861646585436$\n    $F_{126} = 96145948937209605785122403$\n    $F_{127} = 155567413260996467431707879$\n    $F_{128} = 251713362198206073116830362$\n    $F_{129} = 40728077545920254054853825$\n    $F_{130} = 65899413765740861366536961$\n    $F_{131} = 106627491311661115421390247$\n    $F_{132} = 172526905077401976787927208$\n    $F_{133} = 279154396389063092209317466$\n    $F_{134} = 451681291466465068997224674$\n    $F_{135} = 730835687855528161206542140$\n    $F_{136} = 1182516979322003230203766814$\n    $F_{137} = 1913352667177531391409908954$\n    $F_{138} = 3095869646503534621613675849$\n    $F_{139} = 5009222313681066013023584803$\n    $F_{140} = 8105091960184600634637260648$\n    $F_{141} = 13114314273865666647656245447$\n    $F_{142} = 21219406234050267282293906095$\n    $F_{143} = 34333720507915933930049551542$\n    $F_{144} = 55553126741966199212743457638$\n    $F_{145} = 89886847249882133142792999180$\n    $F_{146} = 145440973991848332375536456818$\n    $F_{147} = 235327821241730465518329454596$\n    $F_{148} = 38076879523357879789386"
+ },
+ {
+  "id": "test/counting_and_probability/282.json",
+  "level": 4,
+  "gold": "\\frac{1}{2}",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "in this way are recorded.\"\n    *   Then it says \"The first number is divided by 4...\".\n    *   This implies the numbers on the wheel are $x$ and $y$.\n    *   Wait, the text says \"The two numbers determined in this way are recorded.\"\n    *   Then it says \"The first number is divided by 4...\".\n    *   This implies the numbers on the wheel are $x$ and $y$.\n    *   Wait, the text says \"The two numbers determined in this way are recorded.\"\n    *   Then it says \"The first number is divided by 4...\".\n    *   This implies the numbers on the wheel are $x$ and $y$.\n    *   Wait, the text says \"The two numbers determined in this way are recorded.\"\n    *   Then it says \"The first number is divided by 4...\".\n    *   This implies the numbers on the wheel are $x$ and $y$.\n    *   Wait, the text says \"The two numbers determined in this way are recorded.\"\n    *   Then it says \"The first number is divided by 4...\".\n    *   This implies the numbers on the wheel are $x$ and $y$.\n    *   Wait, the text says \"The two numbers determined in this way are recorded.\"\n    *   Then it says \"The first number is divided by 4...\".\n    *   This implies the numbers on the wheel are $x$ and $y$.\n    *   Wait, the text says \"The two numbers determined in this way are recorded.\"\n    *   Then it says \"The first number is divided by 4...\".\n    *   This implies the numbers on the wheel are $x$ and $y$.\n    *   Wait, the text says \"The two numbers determined in this way are recorded.\"\n    *   Then it says \"The first"
+ },
+ {
+  "id": "test/precalculus/190.json",
+  "level": 4,
+  "gold": "\\frac{9}{256}",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$ in the list.\n    Wait, I see $\\sin 100^\\circ$"
+ },
+ {
+  "id": "test/algebra/2159.json",
+  "level": 3,
+  "gold": "11",
+  "pred": "",
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "x-2)4x+1`.\n    *   Wait, looking at the spacing in the prompt again.\n    *   `(3x-2)(4x+1)-(3x-2)4x+1`\n    *   Let's check the second term. It looks like `(3x-2)4x+1`.\n    *   Wait, looking at the spacing in the prompt again.\n    *   `(3x-2)(4x+1)-(3x-2)4x+1`\n    *   Let's check the second term. It looks like `(3x-2)4x+1`.\n    *   Wait, looking at the spacing in the prompt again.\n    *   `(3x-2)(4x+1)-(3x-2)4x+1`\n    *   Let's check the second term. It looks like `(3x-2)4x+1`.\n    *   Wait, looking at the spacing in the prompt again.\n    *   `(3x-2)(4x+1)-(3x-2)4x+1`\n    *   Let's check the second term. It looks like `(3x-2)4x+1`.\n    *   Wait, looking at the spacing in the prompt again.\n    *   `(3x-2)(4x+1)-(3x-2)4x+1`\n    *   Let's check the second term. It looks like `(3x-2)4x+1`.\n    *   Wait, looking at the spacing in the prompt again.\n    *   `(3x-2)(4x+1)-(3x-2)4x+1`\n    *   Let's check the second term. It looks like `(3x-2)4x+1`.\n    *   Wait, looking at the spacing in the prompt again.\n    *   `(3x-2)(4x+1)-(3x-2)4x+1`\n    *   Let's check the second term. It looks like `(3x-2)4x+1`.\n    *   Wait, looking at the spacing in the prompt again.\n    *   `(3x-2)(4x+1)-(3x-2)4x+1`\n    *   Let's check the second term. It looks like `(3x-2)4x+1`.\n    *   Wait, looking at the spacing in the prompt again.\n    *   `(3x-2)(4x+1)-(3x-2)4x+1`\n    *   Let's check the second term. It looks like `(3x-2)4x+1`.\n    *   Wait, looking at the spacing in the prompt again.\n    *   `(3x-2)(4x"
+ },
+ {
+  "id": "test/intermediate_algebra/1837.json",
+  "level": 3,
+  "gold": "34",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "of $f$.\n    Then $x=5$ is a root of $g(x)$?\n    $g(x) = f(x+5)$.\n    If $x=5$, $g(5) = f(10)$.\n    $f(10) = 315$.\n    So $g(5) \\neq 0$.\n    Wait, I need to check if $x=5$ is a root of $f$.\n    $f(5) = 0$.\n    So $x=5$ is a root of $f$.\n    Then $x=5$ is a root of $g(x)$?\n    $g(x) = f(x+5)$.\n    If $x=5$, $g(5) = f(10)$.\n    $f(10) = 315$.\n    So $g(5) \\neq 0$.\n    Wait, I need to check if $x=5$ is a root of $f$.\n    $f(5) = 0$.\n    So $x=5$ is a root of $f$.\n    Then $x=5$ is a root of $g(x)$?\n    $g(x) = f(x+5)$.\n    If $x=5$, $g(5) = f(10)$.\n    $f(10) = 315$.\n    So $g(5) \\neq 0$.\n    Wait, I need to check if $x=5$ is a root of $f$.\n    $f(5) = 0$.\n    So $x=5$ is a root of $f$.\n    Then $x=5$ is a root of $g(x)$?\n    $g(x) = f(x+5)$.\n    If $x=5$, $g(5) = f(10)$.\n    $f(10) = 315$.\n    So $g(5) \\neq 0$.\n    Wait, I need to check if $x=5$ is a root of $f$.\n    $f(5) = 0$.\n    So $x=5$ is a root of $f$.\n    Then $x=5$ is a root of $g(x)$?\n    $g(x) = f(x+5)$.\n    If $x=5$, $g(5) = f(10)$.\n    $f(10) = 315$.\n    So $g(5) \\neq 0$.\n    Wait, I need to check if $x=5$ is a root of $f$.\n    $f(5) = 0$.\n    So $x=5$ is a root of $f$.\n    Then $x=5$ is a root of $g(x)$?\n    $g(x) = f(x+5)$.\n    If $x=5$, $g(5) = f(10)$.\n    $f(10) = 315$.\n    So $g(5) \\neq 0$.\n    Wait, I need to check if $x=5$ is a root of $f$.\n    $f(5) = 0$.\n    So $x=5$ is a root of $f$.\n    Then $x=5$ is a root of $g(x)$?\n    $g(x) = f(x+5)$.\n    If $x=5$, $g(5) = f(10)$.\n    $f(10) = 315$.\n    So $g(5) \\neq "
+ },
+ {
+  "id": "test/geometry/483.json",
+  "level": 4,
+  "gold": "15",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "6 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n    *   $156 / 24 = 6.5$.\n   "
+ },
+ {
+  "id": "test/algebra/2551.json",
+  "level": 1,
+  "gold": "10",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": ".\n        *   $25\\%$ of $80 = 20$.\n        *   $80 - 20 = 60$.\n        *   Wait, is it possible the discount is applied to the *ticket* price?\n        *   If the coupon is for the ticket, it's usually a flat rate.\n        *   Let's check the wording again.\n        *   \"Susan buys 4 tickets using a coupon that gives her a 25% discount.\"\n        *   Usually, coupons are applied to the total price.\n        *   Let's check the math for Susan again.\n        *   $20 \\times 4 = 80$.\n        *   $25\\%$ of $80 = 20$.\n        *   $80 - 20 = 60$.\n        *   Wait, is it possible the discount is applied to the *ticket* price?\n        *   If the coupon is for the ticket, it's usually a flat rate.\n        *   Let's check the wording again.\n        *   \"Susan buys 4 tickets using a coupon that gives her a 25% discount.\"\n        *   Usually, coupons are applied to the total price.\n        *   Let's check the math for Susan again.\n        *   $20 \\times 4 = 80$.\n        *   $25\\%$ of $80 = 20$.\n        *   $80 - 20 = 60$.\n        *   Wait, is it possible the discount is applied to the *ticket* price?\n        *   If the coupon is for the ticket, it's usually a flat rate.\n        *   Let's check the wording again.\n        *   \"Susan buys 4 tickets using a coupon that gives her a 25% discount.\"\n        *   Usually, coupons are applied to the total price.\n        *   Let's check the math for Susan again.\n        *   $20 \\times 4 = 80$.\n        *   $25\\%$ of $80 = 20$.\n        *   $80 - 20 = 60$.\n"
+ },
+ {
+  "id": "test/algebra/2735.json",
+  "level": 2,
+  "gold": "\\frac{11+9a}{20}",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "{1+3a}{4}$?\n    *   Wait, I might have misread the prompt.\n    *   Let's check the prompt again.\n    *   \"Write the expression \\[\\frac{4+6a}{5}-\\frac{1+3a}{4}\\] as a single fraction.\"\n    *   Okay, I will proceed with the calculation.\n\n    *   Wait, let me check the prompt again.\n    *   Is it possible the prompt meant $\\frac{4+6a}{5} - \\frac{1+3a}{4}$?\n    *   Let's check the numbers again.\n    *   Maybe the prompt meant $\\frac{4+6a}{5} - \\frac{1+3a}{4}$?\n    *   Wait, I might have misread the prompt.\n    *   Let's check the prompt again.\n    *   \"Write the expression \\[\\frac{4+6a}{5}-\\frac{1+3a}{4}\\] as a single fraction.\"\n    *   Okay, I will proceed with the calculation.\n\n    *   Wait, let me check the prompt again.\n    *   Is it possible the prompt meant $\\frac{4+6a}{5} - \\frac{1+3a}{4}$?\n    *   Let's check the numbers again.\n    *   Maybe the prompt meant $\\frac{4+6a}{5} - \\frac{1+3a}{4}$?\n    *   Wait, I might have misread the prompt.\n    *   Let's check the prompt again.\n    *   \"Write the expression \\[\\frac{4+6a}{5}-\\frac{1+3a}{4}\\] as a single fraction.\"\n    *   Okay, I will proceed with the calculation.\n\n    *   Wait, let me check the prompt again.\n    *   Is it possible the prompt meant $\\frac{4+6a}{5} - \\frac{1+3a}{4}$?\n    *   Let's check the numbers again.\n    *   Maybe the prompt meant $\\frac{4+6a}{5} - \\frac{1+3a}{4}$?\n    *   Wait, I might have misread the prompt.\n    *   Let's check the prompt again.\n    *   \"Write the expression \\[\\frac{4+6a}{5}-\\frac{1+3"
+ },
+ {
+  "id": "test/algebra/425.json",
+  "level": 3,
+  "gold": "-128",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": " 2$? No, it's clear.\n    Maybe $|x-4| - 10 = 2$ is a typo for $|x-4| - 10 = 2$? No, it's clear.\n    Maybe $|x-4| - 10 = 2$ is a typo for $|x-4| - 10 = 2$? No, it's clear.\n    Maybe $|x-4| - 10 = 2$ is a typo for $|x-4| - 10 = 2$? No, it's clear.\n    Maybe $|x-4| - 10 = 2$ is a typo for $|x-4| - 10 = 2$? No, it's clear.\n    Maybe $|x-4| - 10 = 2$ is a typo for $|x-4| - 10 = 2$? No, it's clear.\n    Maybe $|x-4| - 10 = 2$ is a typo for $|x-4| - 10 = 2$? No, it's clear.\n    Maybe $|x-4| - 10 = 2$ is a typo for $|x-4| - 10 = 2$? No, it's clear.\n    Maybe $|x-4| - 10 = 2$ is a typo for $|x-4| - 10 = 2$? No, it's clear.\n    Maybe $|x-4| - 10 = 2$ is a typo for $|x-4| - 10 = 2$? No, it's clear.\n    Maybe $|x-4| - 10 = 2$ is a typo for $|x-4| - 10 = 2$? No, it's clear.\n    Maybe $|x-4| - 10 = 2$ is a typo for $|x-4| - 10 = 2$? No, it's clear.\n    Maybe $|x-4| - 10 = 2$ is a typo for $|x-4| - 10 = 2$? No, it's clear.\n    Maybe $|x-4| - 10 = 2$ is a typo for $|x-4| - 10 = 2$? No, it's clear.\n    Maybe $|x-4| - 10 = 2$ is a typo for $|x-4| - 10 = 2$? No, it's clear.\n    Maybe $|x-4| - 10 = 2$ is a typo for $|x-4| - 10 = 2$? No, it's clear.\n    Maybe $|x-4| - 10 = 2$ is a typo for $|x-4| - 10 = 2$? No, it's clear.\n    Maybe $|x-4| - 10 = 2$ is a typo for $|x-4| - 10 = 2$? No, it's clear.\n    Maybe $|x-4| - 10 = 2$ is a typo for $|x-4| - 10 = 2$? No, it's clear.\n    Maybe $|x-4| - 10 = 2$ is a typo for $|x-4| - 10 = 2$? No, it's clear.\n    Maybe $|x-4| - 10 = 2$ is a typo for $|x-4| - 10 ="
+ },
+ {
+  "id": "test/number_theory/483.json",
+  "level": 4,
+  "gold": "3",
+  "pred": "",
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "8$\n    $F_{28} = 317811$\n    $F_{29} = 514229$\n    $F_{30} = 832040$\n    $F_{31} = 1346269$\n    $F_{32} = 2178309$\n    $F_{33} = 3524578$\n    $F_{34} = 5702887$\n    $F_{35} = 9227465$\n    $F_{36} = 14930352$\n    $F_{37} = 24157817$\n    $F_{38} = 39088169$\n    $F_{39} = 63245986$\n    $F_{40} = 102334155$\n    $F_{41} = 165580141$\n    $F_{42} = 267914296$\n    $F_{43} = 433494437$\n    $F_{44} = 701408733$\n    $F_{45} = 1134903170$\n    $F_{46} = 1836311903$\n    $F_{47} = 2971215073$\n    $F_{48} = 4807526976$\n    $F_{49} = 7778742049$\n    $F_{50} = 12586269025$\n    $F_{51} = 20365011074$\n    $F_{52} = 32951280099$\n    $F_{53} = 53316291173$\n    $F_{54} = 86267571272$\n    $F_{55} = 139583862445$\n    $F_{56} = 225851433717$\n    $F_{57} = 365435296162$\n    $F_{58} = 591286729879$\n    $F_{59} = 956722026041$\n    $F_{60} = 1548008755920$\n    $F_{61} = 2504730781961$\n    $F_{62} = 4052739537881$\n    $F_{63} = 6557470319842$\n    $F_{64} = 10610209857723$\n    $F_{65} = 17167680177565$\n    $F_{66} = 27777890035288$\n    $F_{67} = 44945570212853$\n    $F_{68} = 72723460248141$\n    $F_{69} = 117669030460994$\n    $F_{70} = 190392490709135$\n    $F_{71} = 308061521170129$\n    $F_{72} = 498454011879264$\n    $F_{73} = 806515533049393$\n    $F_{74} = 1304969544928657$\n    $F_{75} = 2111485077978050$\n    $F_{76} = 3416454622906707$\n    $F_{77} = 5527939700884757$\n    $F_{78} = 8944394323791464$\n    $F_{79} = 14472334024676221$\n    $F_{80} = 23416728348467685$\n    $F_{81} = 37889062373143906$\n    $F_{82"
+ },
+ {
+  "id": "test/counting_and_probability/14.json",
+  "level": 1,
+  "gold": "\\frac14",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "    *   \"What is the probability that both Dan and Freddie win?\"\n    *   This is a specific question.\n    *   Let's assume the question asks for the probability that Dan wins AND Freddie wins.\n    *   Wait, is it possible the question meant \"Both Dan and Donald win\"?\n    *   Let's look at the wording again.\n    *   \"Two candidates, Dan and Donald, run for class president.\"\n    *   \"Two other candidates, Freddie and Bernie, run for vice president.\"\n    *   \"What is the probability that both Dan and Freddie win?\"\n    *   This is a specific question.\n    *   Let's assume the question asks for the probability that Dan wins AND Freddie wins.\n    *   Wait, is it possible the question meant \"Both Dan and Donald win\"?\n    *   Let's look at the wording again.\n    *   \"Two candidates, Dan and Donald, run for class president.\"\n    *   \"Two other candidates, Freddie and Bernie, run for vice president.\"\n    *   \"What is the probability that both Dan and Freddie win?\"\n    *   This is a specific question.\n    *   Let's assume the question asks for the probability that Dan wins AND Freddie wins.\n    *   Wait, is it possible the question meant \"Both Dan and Donald win\"?\n    *   Let's look at the wording again.\n    *   \"Two candidates, Dan and Donald, run for class president.\"\n    *   \"Two other candidates, Freddie and Bernie, run for vice president.\"\n    *   \"What is the probability that both Dan and Freddie win?\"\n    *   This is a specific question.\n    *   Let's assume the question asks for"
+ },
+ {
+  "id": "test/algebra/1031.json",
+  "level": 5,
+  "gold": "\\frac{11}{2}",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "0x$.\n    *   $9 - 64 = -55$.\n    *   $10x - 55$.\n    *   Correct.\n\n    *   Wait, let me check if I made a mistake in the expansion.\n    *   $(x-3)^2 - (x-8)^2$.\n    *   $x^2 - 6x + 9 - (x^2 - 16x + 64)$.\n    *   $x^2 - 6x + 9 - x^2 + 16x - 64$.\n    *   $x^2 - x^2 = 0$.\n    *   $-6x + 16x = 10x$.\n    *   $9 - 64 = -55$.\n    *   $10x - 55$.\n    *   Correct.\n\n    *   Wait, let me check if I made a mistake in the expansion.\n    *   $(x-3)^2 - (x-8)^2$.\n    *   $x^2 - 6x + 9 - (x^2 - 16x + 64)$.\n    *   $x^2 - 6x + 9 - x^2 + 16x - 64$.\n    *   $x^2 - x^2 = 0$.\n    *   $-6x + 16x = 10x$.\n    *   $9 - 64 = -55$.\n    *   $10x - 55$.\n    *   Correct.\n\n    *   Wait, let me check if I made a mistake in the expansion.\n    *   $(x-3)^2 - (x-8)^2$.\n    *   $x^2 - 6x + 9 - (x^2 - 16x + 64)$.\n    *   $x^2 - 6x + 9 - x^2 + 16x - 64$.\n    *   $x^2 - x^2 = 0$.\n    *   $-6x + 16x = 10x$.\n    *   $9 - 64 = -55$.\n    *   $10x - 55$.\n    *   Correct.\n\n    *   Wait, let me check if I made a mistake in the expansion.\n    *   $(x-3)^2 - (x-8)^2$.\n    *   $x^2 - 6x + 9 - (x^2 - 16x + 64)$.\n    *   $x^2 - 6x + 9 - x^2 + 16x - 64$.\n    *   $x^2 - x^2 = 0$.\n    *   $-6x + 16x = 10x$.\n    *   $9 - 64 = -55$.\n    *   $10x - 55$.\n    *   Correct.\n\n    *   Wait, let me check if I made a mistake in the expansion.\n    *   $(x-3)^2 - (x-8)^2$.\n    *   $x^2 - 6x + 9 - (x^2 - 16x + 64)$.\n    *   $x^2 - 6x + 9 - x^2 + 16x - 64$.\n    *   $x^2 - x^2 = 0$.\n    *   $-6x + 16x = 10x$.\n    *   $9 - 64 = -55$.\n    *   $10"
+ },
+ {
+  "id": "test/algebra/853.json",
+  "level": 5,
+  "gold": "12",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "$.\nIf $k=124$, $a=620$.\nIf $k=125$, $a=625$.\nIf $k=126$, $a=630$.\nIf $k=127$, $a=635$.\nIf $k=128$, $a=640$.\nIf $k=129$, $a=645$.\nIf $k=130$, $a=650$.\nIf $k=131$, $a=655$.\nIf $k=132$, $a=660$.\nIf $k=133$, $a=665$.\nIf $k=134$, $a=670$.\nIf $k=135$, $a=675$.\nIf $k=136$, $a=680$.\nIf $k=137$, $a=685$.\nIf $k=138$, $a=690$.\nIf $k=139$, $a=695$.\nIf $k=140$, $a=700$.\nIf $k=141$, $a=705$.\nIf $k=142$, $a=710$.\nIf $k=143$, $a=715$.\nIf $k=144$, $a=720$.\nIf $k=145$, $a=725$.\nIf $k=146$, $a=730$.\nIf $k=147$, $a=735$.\nIf $k=148$, $a=740$.\nIf $k=149$, $a=745$.\nIf $k=150$, $a=750$.\nIf $k=151$, $a=755$.\nIf $k=152$, $a=760$.\nIf $k=153$, $a=765$.\nIf $k=154$, $a=770$.\nIf $k=155$, $a=775$.\nIf $k=156$, $a=780$.\nIf $k=157$, $a=785$.\nIf $k=158$, $a=790$.\nIf $k=159$, $a=795$.\nIf $k=160$, $a=800$.\nIf $k=161$, $a=805$.\nIf $k=162$, $a=810$.\nIf $k=163$, $a=815$.\nIf $k=164$, $a=820$.\nIf $k=165$, $a=825$.\nIf $k=166$, $a=830$.\nIf $k=167$, $a=835$.\nIf $k=168$, $a=840$.\nIf $k=169$, $a=845$.\nIf $k=170$, $a=850$.\nIf $k=171$, $a=855$.\nIf $k=172$, $a=860$.\nIf $k=173$, $a=865$.\nIf $k=174$, $a=870$.\nIf $k=175$, $a=875$.\nIf $k=176$, $a=880$.\nIf $k=177$, $a=885$.\nIf $k=178$, $a=890$.\nIf $k=179$, $a=895$.\nIf $k=180$, $a=900$.\nIf $k=181$, $a=905$.\nIf $k=182$, $a=910$.\nIf $k=183$, $a=915$.\nIf $k=184$, $a=920$.\nIf $k=185$, $a=925$.\nIf $k=186$, $a=930$.\nIf $k=187$, $a=935$.\nIf $k=188$, $a=940$.\nIf $k=189$, $a=945$.\nIf $k=190$, $a=950$.\nIf $k=191$, $a=955$.\nIf $k=192$, $a=960$.\nIf $k=193$, $a=965$.\nIf $k=194$, $a=970$.\nIf $k="
+ },
+ {
+  "id": "test/precalculus/902.json",
+  "level": 5,
+  "gold": "\\sqrt{66}",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "t's denote the distances as $d_1, d_2, d_3, d_4, d_5, d_6$.\nLet's consider the distances from $P$ to the vertices.\nLet's denote the distances as $d_1, d_2, d_3, d_4, d_5, d_6$.\nLet's consider the distances from $P$ to the vertices.\nLet's denote the distances as $d_1, d_2, d_3, d_4, d_5, d_6$.\nLet's consider the distances from $P$ to the vertices.\nLet's denote the distances as $d_1, d_2, d_3, d_4, d_5, d_6$.\nLet's consider the distances from $P$ to the vertices.\nLet's denote the distances as $d_1, d_2, d_3, d_4, d_5, d_6$.\nLet's consider the distances from $P$ to the vertices.\nLet's denote the distances as $d_1, d_2, d_3, d_4, d_5, d_6$.\nLet's consider the distances from $P$ to the vertices.\nLet's denote the distances as $d_1, d_2, d_3, d_4, d_5, d_6$.\nLet's consider the distances from $P$ to the vertices.\nLet's denote the distances as $d_1, d_2, d_3, d_4, d_5, d_6$.\nLet's consider the distances from $P$ to the vertices.\nLet's denote the distances as $d_1, d_2, d_3, d_4, d_5, d_6$.\nLet's consider the distances from $P$ to the vertices.\nLet's denote the distances as $d_1, d_2, d_3, d_4, d_5, d_6$.\nLet's consider the distances from $P$ to the vertices.\nLet's denote the distances as $d_1, d_2, d_3, d_4, d_5, d_6$.\nLet's consider the distances from $P$ to the vertices.\nLet's denote the distances as $d_1, d_2, d_3, d_4, d_5, d_6$.\nLet's consider the distances from $P$ to the vertices.\nLet's denote the distances as $d_1, d_2, d_3, d_4, d_5, d_6$.\nLet's consider the distances from $P"
+ },
+ {
+  "id": "test/prealgebra/1991.json",
+  "level": 4,
+  "gold": "\\text{Navin}",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "  Wait, I need to check the exchange rates again.\n        *   1 USD = 32.35 MR.\n        *   1 K = 5.18 K.\n        *   1 P = 6.95 P.\n        *   Wait, I need to check the exchange rates again.\n        *   1 USD = 32.35 MR.\n        *   1 K = 5.18 K.\n        *   1 P = 6.95 P.\n        *   Wait, I need to check the exchange rates again.\n        *   1 USD = 32.35 MR.\n        *   1 K = 5.18 K.\n        *   1 P = 6.95 P.\n        *   Wait, I need to check the exchange rates again.\n        *   1 USD = 32.35 MR.\n        *   1 K = 5.18 K.\n        *   1 P = 6.95 P.\n        *   Wait, I need to check the exchange rates again.\n        *   1 USD = 32.35 MR.\n        *   1 K = 5.18 K.\n        *   1 P = 6.95 P.\n        *   Wait, I need to check the exchange rates again.\n        *   1 USD = 32.35 MR.\n        *   1 K = 5.18 K.\n        *   1 P = 6.95 P.\n        *   Wait, I need to check the exchange rates again.\n        *   1 USD = 32.35 MR.\n        *   1 K = 5.18 K.\n        *   1 P = 6.95 P.\n        *   Wait, I need to check the exchange rates again.\n        *   1 USD = 32.35 MR.\n        *   1 K = 5.18 K.\n        *   1 P = 6.95 P.\n        *   Wait, I need to check the exchange rates again.\n        *   1 USD = 32.35 MR.\n        *   1 K = 5.18 K.\n        *   1 P = 6.95 P.\n        *   Wait, I need to check the exchange rates again.\n        *   1 USD = 32.35 MR.\n        *   1 K = 5.18 K.\n        *   1 P = 6.95 P.\n        *   Wait, I need to check the exchange rates again.\n        *   1 USD = 32.35 MR.\n"
+ },
+ {
+  "id": "test/precalculus/681.json",
+  "level": 3,
+  "gold": "\\frac{1}{8}",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "frac{\\sqrt{5}-1}{4}$ is actually $\\sin 18^\\circ = \\frac{\\sqrt{5}-1}{4}$?\n        *   Let's check the value: $\\sin 18^\\circ = \\frac{\\sqrt{5}-1}{4}$ is actually $\\sin 18^\\circ = \\frac{\\sqrt{5}-1}{4}$?\n        *   Let's check the value: $\\sin 18^\\circ = \\frac{\\sqrt{5}-1}{4}$ is actually $\\sin 18^\\circ = \\frac{\\sqrt{5}-1}{4}$?\n        *   Let's check the value: $\\sin 18^\\circ = \\frac{\\sqrt{5}-1}{4}$ is actually $\\sin 18^\\circ = \\frac{\\sqrt{5}-1}{4}$?\n        *   Let's check the value: $\\sin 18^\\circ = \\frac{\\sqrt{5}-1}{4}$ is actually $\\sin 18^\\circ = \\frac{\\sqrt{5}-1}{4}$?\n        *   Let's check the value: $\\sin 18^\\circ = \\frac{\\sqrt{5}-1}{4}$ is actually $\\sin 18^\\circ = \\frac{\\sqrt{5}-1}{4}$?\n        *   Let's check the value: $\\sin 18^\\circ = \\frac{\\sqrt{5}-1}{4}$ is actually $\\sin 18^\\circ = \\frac{\\sqrt{5}-1}{4}$?\n        *   Let's check the value: $\\sin 18^\\circ = \\frac{\\sqrt{5}-1}{4}$ is actually $\\sin 18^\\circ = \\frac{\\sqrt{5}-1}{4}$?\n        *   Let's check the value: $\\sin 18^\\circ = \\frac{\\sqrt{5}-1}{4}$ is actually $\\sin 18^\\circ = \\frac{\\sqrt{5}-1}{4}$?\n        *   Let's check the value: $\\sin 18^\\circ = \\frac{\\sqrt{5}-1}{4}$ is actually $\\sin 18^\\circ = \\frac{\\sqrt{5}-1}{4}$?\n        *   Let's check the value: $\\sin 18^\\circ = \\frac{\\sqrt{5}-1}{4}$ is actually $\\sin 18^\\circ = \\frac{\\sqrt{5}-1}{4}$?\n        *   Let's check the value: $\\sin 18^\\circ = \\frac{\\sqrt{5}-1}{4}$ is actually $\\sin 18^\\circ = \\frac{\\sqrt{5}-1}{4}$?\n        *   Let's check the value: $\\sin "
+ },
+ {
+  "id": "test/intermediate_algebra/834.json",
+  "level": 3,
+  "gold": "9",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": ") = 66$.\n            *   $\\log_6 (66) \\neq 2$.\n            *   So $x=-6$ is incorrect.\n    *   Wait, I think I made a mistake in the first step.\n        *   $\\log_6 (x-y) + \\log_6 (x+y) = 2$.\n        *   $\\log_6 (x^2 - y^2) = 2$.\n        *   $x^2 - y^2 = 36$.\n        *   $\\log_y 5x = 2 \\implies 5x = y^2$.\n        *   Substitute $y^2 = 5x$ into $x^2 - y^2 = 36$:\n            *   $x^2 - 5x = 36$.\n            *   $x^2 - 5x - 36 = 0$.\n            *   $(x-6)(x+6) = 0$.\n            *   $x = 6$ or $x = -6$.\n    *   Let's check the validity again.\n        *   If $x = 6$:\n            *   $y^2 = 30$.\n            *   $x^2 - y^2 = 36 - 30 = 6$.\n            *   $\\log_6 (6) = 1$.\n            *   But the equation is $\\log_6 (x^2 - y^2) = 2$.\n            *   So $x=6$ is incorrect.\n        *   If $x = -6$:\n            *   $y^2 = -30$.\n            *   $x^2 - y^2 = 36 - (-30) = 66$.\n            *   $\\log_6 (66) \\neq 2$.\n            *   So $x=-6$ is incorrect.\n    *   Wait, I think I made a mistake in the first step.\n        *   $\\log_6 (x-y) + \\log_6 (x+y) = 2$.\n        *   $\\log_6 (x^2 - y^2) = 2$.\n        *   $x^2 - y^2 = 36$.\n        *   $\\log_y 5x = 2 \\implies 5x = y^2$.\n        *   Substitute $y^2 = 5x$ into $x^2 - y^2 = 36$:\n            *   $x^2 - 5x = 36$.\n            *   $x^2 - 5x - 36 = 0$.\n            *   $(x-6)(x+6) = 0$.\n            *   $x = 6$ or $x = -6$.\n    *   Let's check the validity again.\n        *   If $x = 6$:\n            *   $y^2 = 30$.\n            *   $x^2 - y^2 = 36 - 30"
+ },
+ {
+  "id": "test/algebra/224.json",
+  "level": 4,
+  "gold": "8",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "e calculation of $t=13$.**\n    *   $\\sqrt{13} \\approx 3.605$.\n    *   Is $3.605 < 3.5$? No.\n    *   So $t=13$ is not a solution.\n\n35. **Wait, let me double check the calculation of $t=12$.**\n    *   $\\sqrt{12} \\approx 3.464$.\n    *   Is $3.464 < 3.5$? Yes.\n    *   Is $3.464 > 2$? Yes.\n    *   So $t=12$ is a solution.\n\n36. **Wait, let me double check the calculation of $t=11$.**\n    *   $\\sqrt{11} \\approx 3.316$.\n    *   Is $3.316 < 3.5$? Yes.\n    *   Is $3.316 > 2$? Yes.\n    *   So $t=11$ is a solution.\n\n37. **Wait, let me double check the calculation of $t=10$.**\n    *   $\\sqrt{10} \\approx 3.162$.\n    *   Is $3.162 < 3.5$? Yes.\n    *   Is $3.162 > 2$? Yes.\n    *   So $t=10$ is a solution.\n\n38. **Wait, let me double check the calculation of $t=9$.**\n    *   $\\sqrt{9} = 3$.\n    *   Is $3 < 3.5$? Yes.\n    *   Is $3 > 2$? Yes.\n    *   So $t=9$ is a solution.\n\n39. **Wait, let me double check the calculation of $t=8$.**\n    *   $\\sqrt{8} \\approx 2.828$.\n    *   Is $2.828 < 3.5$? Yes.\n    *   Is $2.828 > 2$? Yes.\n    *   So $t=8$ is a solution.\n\n40. **Wait, let me double check the calculation of $t=7$.**\n    *   $\\sqrt{7} \\approx 2.645$.\n    *   Is $2.645 < 3.5$? Yes.\n    *   Is $2.645 > 2$? Yes.\n    *   So $t=7$ is a solution.\n\n41. **Wait, let me double check the calculation of $t=6$.**\n    *   $\\sqrt{6} \\approx 2.449$.\n    *   Is $2.449 < 3.5$? Yes.\n    *   Is $2.449 > 2$? Yes.\n    *   So $t=6$ is a solution.\n\n42. **Wait, let me double check the calculation of $t=5$.**\n    *   $\\"
+ },
+ {
+  "id": "test/precalculus/1252.json",
+  "level": 2,
+  "gold": "1",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "\\sqrt{3}/2}$.\n        *   $E = \\frac{1}{1/2 + i \\sqrt{3}/2} + \\frac{1}{1/2 - i \\sqrt{3}/2}$.\n        *   $E = \\frac{1}{1/2 + i \\sqrt{3}/2} + \\frac{1}{1/2 - i \\sqrt{3}/2}$.\n        *   $E = \\frac{1}{1/2 + i \\sqrt{3}/2} + \\frac{1}{1/2 - i \\sqrt{3}/2}$.\n        *   $E = \\frac{1}{1/2 + i \\sqrt{3}/2} + \\frac{1}{1/2 - i \\sqrt{3}/2}$.\n        *   $E = \\frac{1}{1/2 + i \\sqrt{3}/2} + \\frac{1}{1/2 - i \\sqrt{3}/2}$.\n        *   $E = \\frac{1}{1/2 + i \\sqrt{3}/2} + \\frac{1}{1/2 - i \\sqrt{3}/2}$.\n        *   $E = \\frac{1}{1/2 + i \\sqrt{3}/2} + \\frac{1}{1/2 - i \\sqrt{3}/2}$.\n        *   $E = \\frac{1}{1/2 + i \\sqrt{3}/2} + \\frac{1}{1/2 - i \\sqrt{3}/2}$.\n        *   $E = \\frac{1}{1/2 + i \\sqrt{3}/2} + \\frac{1}{1/2 - i \\sqrt{3}/2}$.\n        *   $E = \\frac{1}{1/2 + i \\sqrt{3}/2} + \\frac{1}{1/2 - i \\sqrt{3}/2}$.\n        *   $E = \\frac{1}{1/2 + i \\sqrt{3}/2} + \\frac{1}{1/2 - i \\sqrt{3}/2}$.\n        *   $E = \\frac{1}{1/2 + i \\sqrt{3}/2} + \\frac{1}{1/2 - i \\sqrt{3}/2}$.\n        *   $E = \\frac{1}{1/2 + i \\sqrt{3}/2} + \\frac{1}{1/2 - i \\sqrt{3}/2}$.\n        *   $E = \\frac{1}{1/2 + i \\sqrt{3}/2} + \\frac{1}{1/2 - i \\sqrt{3}/2}$.\n        *   $E = \\frac{1}{1/2 + i \\sqrt{3}/2} + \\frac{1}{1/2 - i \\sqrt{3}/2}$.\n        *   $E = \\frac{1}{1/2 + i \\sqrt{3}/2} + \\frac{1}{1/2 - i \\sqrt{3}/2}$.\n        *   $E = \\frac{1}{1/2 + i \\sqrt{3}/2} + \\frac{1}{1/2 - i \\sqrt{3}/2}$.\n        *   $E = \\frac{1}{1/2 + i \\sqrt{3}/2} + \\frac{1}{1/2 - i \\sqrt{3}/2}$.\n        *   $E = \\frac{1}{1/2 + i \\sqrt{3}/2} + \\frac{1}{1/2 - i"
+ },
+ {
+  "id": "test/precalculus/356.json",
+  "level": 3,
+  "gold": "y = -2x",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "}$ is the set of vectors orthogonal to $\\mathbf{u}$.\n    *   The equation of the line is $2x + y = 0$.\n\n    *   Wait, is it possible the question is asking for the equation of the line containing the vectors $\\mathbf{v}$?\n    *   Yes, that's what it means.\n    *   The set of vectors $\\mathbf{v}$ such that $\\operatorname{proj}_{\\mathbf{u}} \\mathbf{v} = \\mathbf{0}$ is the set of vectors orthogonal to $\\mathbf{u}$.\n    *   The equation of the line is $2x + y = 0$.\n\n    *   Wait, is it possible the question is asking for the equation of the line containing the vectors $\\mathbf{v}$?\n    *   Yes, that's what it means.\n    *   The set of vectors $\\mathbf{v}$ such that $\\operatorname{proj}_{\\mathbf{u}} \\mathbf{v} = \\mathbf{0}$ is the set of vectors orthogonal to $\\mathbf{u}$.\n    *   The equation of the line is $2x + y = 0$.\n\n    *   Wait, is it possible the question is asking for the equation of the line containing the vectors $\\mathbf{v}$?\n    *   Yes, that's what it means.\n    *   The set of vectors $\\mathbf{v}$ such that $\\operatorname{proj}_{\\mathbf{u}} \\mathbf{v} = \\mathbf{0}$ is the set of vectors orthogonal to $\\mathbf{u}$.\n    *   The equation of the line is $2x + y = 0$.\n\n    *   Wait, is it possible the question is asking for the equation of the line containing the vectors $\\mathbf{v}$?\n    *   Yes, that's what it means.\n    *   The set of vectors $\\mathbf{v}$ such that $\\operatorname{proj}_{\\mathbf{u}} \\mathbf{v} = \\mathbf{0}$ is the set of vectors orthogonal to $\\mathbf{"
+ },
+ {
+  "id": "test/intermediate_algebra/1930.json",
+  "level": 5,
+  "gold": "\\frac{1}{4}",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": "1792b$.\n$P(-44) = 2514416 - 53008a - 1848b - 44a + 1 = 2514417 - 53052a - 1848b$.\n$P(-45) = 2640481 - 54252a - 1900b - 45a + 1 = 2640482 - 54297a - 1900b$.\n$P(-46) = 2772016 - 55504a - 1952b - 46a + 1 = 2772017 - 55550a - 1952b$.\n$P(-47) = 2900000 - 56752a - 2000b - 47a + 1 = 2900001 - 56797a - 2000b$.\n$P(-48) = 3024000 - 58000a - 2048b - 48a + 1 = 3024001 - 58048a - 2048b$.\n$P(-49) = 3138000 - 59200a - 2096b - 49a + 1 = 3138001 - 59249a - 2096b$.\n$P(-50) = 3240000 - 60400a - 2144b - 50a + 1 = 3240001 - 60450a - 2144b$.\n$P(-51) = 3355000 - 61600a - 2196b - 51a + 1 = 3355001 - 61651a - 2196b$.\n$P(-52) = 3470000 - 62800a - 2240b - 52a + 1 = 3470001 - 62852a - 2240b$.\n$P(-53) = 3585000 - 64000a - 2280b - 53a + 1 = 3585001 - 64053a - 2280b$.\n$P(-54) = 3700000 - 65200a - 2320b - 54a + 1 = 3700001 - 65254a - 2320b$.\n$P(-55) = 3815000 - 66400a - 2360b - 55a + 1 = 3815001 - 66455a - 2360b$.\n$P(-56) = 3930000 - 67600a - 2400b - 56a + 1 = 3930001 - 67656a - 2400b$.\n$P(-57) = 4045000 - 68800a - 2440b - 57a + 1 = 4045001 - 68857a - 2440b$.\n$P(-58) = 4160000 - 69900a - 2480b - 58a + 1 = 4160001 - 69958a - 2480b$.\n$P(-59) = 4275000 - 71000a - 2520b - 59a + 1 = 4275001 - 71059a - 2520b$.\n$P(-60) = 4390000 - 72100a - 2560b - 60a + 1 = 4390001 - 72160a - 2560b$.\n$P(-61) = 4505000 - 73200a - 2600b - 61a + 1 = 4505001 - 73261a - 2600b$.\n$P(-62) = 4620000 - 74300a - 2640b - 62a + 1 = 4620001 - 74362a - 2640b$.\n$P(-63) = 4735000 - 75400a - 2680b - 63a + 1 = 4735001 - 75463a - 2680b$.\n$P(-64) = 48"
+ },
+ {
+  "id": "test/geometry/615.json",
+  "level": 4,
+  "gold": "106^\\circ",
+  "pred": null,
+  "correct": false,
+  "tokens": 4096,
+  "hit_limit": true,
+  "tail": " angle between $AB$ and $BE$.\n    *   Wait, $BE$ is the altitude. So $\\angle ABE = 90^\\circ - \\angle BAC = 36^\\circ$.\n    *   Wait, $\\angle ABH$ is the angle between $AB$ and $BH$.\n    *   Wait, $H$ is on $BE$. So $\\angle ABH$ is the angle between $AB$ and $BE$.\n    *   Wait, $BE$ is the altitude. So $\\angle ABE = 90^\\circ - \\angle BAC = 36^\\circ$.\n    *   Wait, $\\angle ABH$ is the angle between $AB$ and $BH$.\n    *   Wait, $H$ is on $BE$. So $\\angle ABH$ is the angle between $AB$ and $BE$.\n    *   Wait, $BE$ is the altitude. So $\\angle ABE = 90^\\circ - \\angle BAC = 36^\\circ$.\n    *   Wait, $\\angle ABH$ is the angle between $AB$ and $BH$.\n    *   Wait, $H$ is on $BE$. So $\\angle ABH$ is the angle between $AB$ and $BE$.\n    *   Wait, $BE$ is the altitude. So $\\angle ABE = 90^\\circ - \\angle BAC = 36^\\circ$.\n    *   Wait, $\\angle ABH$ is the angle between $AB$ and $BH$.\n    *   Wait, $H$ is on $BE$. So $\\angle ABH$ is the angle between $AB$ and $BE$.\n    *   Wait, $BE$ is the altitude. So $\\angle ABE = 90^\\circ - \\angle BAC = 36^\\circ$.\n    *   Wait, $\\angle ABH$ is the angle between $AB$ and $BH$.\n    *   Wait, $H$ is on $BE$. So $\\angle ABH$ is the angle between $AB$ and $BE$.\n    *   Wait, $BE$ is the altitude. So $\\angle ABE = 90^\\circ - \\angle BAC = 36^\\circ$.\n    *   Wait, $\\angle ABH$ is the angle between $AB$ and $BH$.\n    *   Wait, $H$ is on $BE$. So $\\angle ABH$ is the angle between $AB$ and $BE$.\n    *   Wait, $BE$ is the altitude. So $\\angle ABE = 90^\\circ - \\angle B"
+ }
+]

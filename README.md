@@ -37,7 +37,7 @@ Real, normally trained models with real weaknesses, each measured on its own ben
 | B | DistilBERT fine-tuned on SST-2 (Hugging Face) | SST-2 + negation subset | negation ("not bad") |
 | C | Qwen3.5-0.8B | MATH-500 subset | looping in reasoning (replication of the MIT result) |
 
-Surgeons are all agentic coding tools under the same rules (no training, a fixed budget of evaluation runs on a dev split, final scores on a held-out split): Claude Opus 5.5 (Claude Code), Gemini 4 (Antigravity CLI) and a third surgeon (GPT via GitHub Copilot, or Claude Sonnet 5.5). Every surgery is reported, including failures.
+Surgeons are all agentic coding tools under the same rules (no training, a fixed budget of evaluation runs on a dev split, final scores on a held-out split): Claude Opus 5.5 (Claude Code) and Gemini 4 (Antigravity CLI), plus GPT (Codex) if a fixed model can be selected. Every surgery is reported, including failures.
 
 ## Repository layout
 
