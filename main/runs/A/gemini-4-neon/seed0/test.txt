@@ -1,0 +1,13 @@
+test | weights changed: 4 / 56,714 (0.0071%)
+test: overall 0.8879
+  0 T-shirt/top  0.809
+  1 Trouser      0.974
+  2 Pullover     0.798
+  3 Dress        0.935
+  4 Coat         0.766
+  5 Sandal       0.960
+  6 Shirt        0.748   <- target
+  7 Sneaker      0.967
+  8 Bag          0.969
+  9 Ankle boot   0.953
+  Shirt misread as: T-shirt/top 108, Pullover 48, Coat 44, Dress 38

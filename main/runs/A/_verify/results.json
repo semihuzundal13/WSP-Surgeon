@@ -1,0 +1,3996 @@
+{
+ "surgeons": {
+  "claude-opus-5.5": {
+   "components_match_program": true,
+   "decomposition": {
+    "full edit": {
+     "overall": 0.02,
+     "T-shirt": 1.1,
+     "Trouser": 0.0,
+     "Pullover": -0.1,
+     "Dress": -1.9,
+     "Coat": -0.6,
+     "Sandal": 0.0,
+     "Shirt": 1.5,
+     "Sneaker": 0.0,
+     "Bag": 0.2,
+     "Ankle boot": 0.0,
+     "Shirt->T-shirt": 3,
+     "Shirt->Dress": -18,
+     "Shirt->Pullover": 2,
+     "Shirt->Coat": 0
+    },
+    "Claim 1: fc2.bias[Dress] -0.4 (alone)": {
+     "overall": 0.13,
+     "T-shirt": 1.0,
+     "Trouser": 0.0,
+     "Pullover": 0.2,
+     "Dress": -1.8,
+     "Coat": 0.7,
+     "Sandal": 0.0,
+     "Shirt": 1.0,
+     "Sneaker": 0.0,
+     "Bag": 0.2,
+     "Ankle boot": 0.0,
+     "Shirt->T-shirt": 2,
+     "Shirt->Dress": -16,
+     "Shirt->Pullover": 2,
+     "Shirt->Coat": 2
+    },
+    "Claim 1: fc2.bias[Dress] -0.4 (full edit without it)": {
+     "overall": -0.08,
+     "T-shirt": 0.6,
+     "Trouser": 0.0,
+     "Pullover": -0.3,
+     "Dress": -0.5,
+     "Coat": -1.3,
+     "Sandal": 0.0,
+     "Shirt": 0.7,
+     "Sneaker": 0.0,
+     "Bag": 0.0,
+     "Ankle boot": 0.0,
+     "Shirt->T-shirt": 0,
+     "Shirt->Dress": -4,
+     "Shirt->Pullover": 0,
+     "Shirt->Coat": -1
+    },
+    "Claim 2: fc2.weight[Shirt,38] and [T-shirt,38] +0.1 (alone)": {
+     "overall": -0.08,
+     "T-shirt": 0.6,
+     "Trouser": 0.0,
+     "Pullover": -0.3,
+     "Dress": -0.5,
+     "Coat": -1.3,
+     "Sandal": 0.0,
+     "Shirt": 0.7,
+     "Sneaker": 0.0,
+     "Bag": 0.0,
+     "Ankle boot": 0.0,
+     "Shirt->T-shirt": 0,
+     "Shirt->Dress": -4,
+     "Shirt->Pullover": 0,
+     "Shirt->Coat": -1
+    },
+    "Claim 2: fc2.weight[Shirt,38] and [T-shirt,38] +0.1 (full edit without it)": {
+     "overall": 0.13,
+     "T-shirt": 1.0,
+     "Trouser": 0.0,
+     "Pullover": 0.2,
+     "Dress": -1.8,
+     "Coat": 0.7,
+     "Sandal": 0.0,
+     "Shirt": 1.0,
+     "Sneaker": 0.0,
+     "Bag": 0.2,
+     "Ankle boot": 0.0,
+     "Shirt->T-shirt": 2,
+     "Shirt->Dress": -16,
+     "Shirt->Pullover": 2,
+     "Shirt->Coat": 2
+    }
+   },
+   "predicted_dev": [
+    {
+     "edit": "Claim 1: fc2.bias[Dress] -0.4",
+     "quantity": "Shirt",
+     "predicted": 0.789,
+     "measured": 0.789
+    },
+    {
+     "edit": "Claim 1: fc2.bias[Dress] -0.4",
+     "quantity": "T-shirt",
+     "predicted": 0.8,
+     "measured": 0.8
+    },
+    {
+     "edit": "Claim 1: fc2.bias[Dress] -0.4",
+     "quantity": "Coat",
+     "predicted": 0.783,
+     "measured": 0.783
+    },
+    {
+     "edit": "Claim 1: fc2.bias[Dress] -0.4",
+     "quantity": "Dress",
+     "predicted": 0.937,
+     "measured": 0.937
+    },
+    {
+     "edit": "Claim 1: fc2.bias[Dress] -0.4",
+     "quantity": "Shirt->Dress",
+     "predicted": 17,
+     "measured": 17
+    },
+    {
+     "edit": "full edit",
+     "quantity": "Shirt",
+     "predicted": 0.799,
+     "measured": 0.799
+    },
+    {
+     "edit": "full edit",
+     "quantity": "T-shirt",
+     "predicted": 0.808,
+     "measured": 0.808
+    },
+    {
+     "edit": "full edit",
+     "quantity": "Coat",
+     "predicted": 0.775,
+     "measured": 0.775
+    },
+    {
+     "edit": "full edit",
+     "quantity": "Dress",
+     "predicted": 0.931,
+     "measured": 0.931
+    },
+    {
+     "edit": "full edit",
+     "quantity": "overall",
+     "predicted": 0.893,
+     "measured": 0.893
+    }
+   ],
+   "units": {
+    "38": {
+     "unit": 38,
+     "role": {
+      "mean": {
+       "T-shirt": 2.573,
+       "Pullover": 0.345,
+       "Dress": 0.47,
+       "Coat": 0.505,
+       "Shirt": 1.756
+      },
+      "active": {
+       "T-shirt": 0.923,
+       "Pullover": 0.315,
+       "Dress": 0.373,
+       "Coat": 0.482,
+       "Shirt": 0.773
+      },
+      "d_shirt_vs_confusers": 0.57
+     },
+     "ablation": {
+      "d_overall": 0.02,
+      "d_acc": {
+       "T-shirt": -0.4,
+       "Pullover": 0.2,
+       "Dress": 0.6,
+       "Coat": 1.7,
+       "Shirt": -1.4
+      },
+      "d_logit_on_tshirt_imgs": {
+       "Shirt": -0.464,
+       "T-shirt": -0.425
+      },
+      "d_logit_on_shirt_imgs": {
+       "Shirt": -0.317,
+       "T-shirt": -0.29
+      },
+      "abs_effect": 0.04300000000000004
+     },
+     "patching": {
+      "margin_shift_confusers_given_shirt_value": 0.2643,
+      "margin_shift_shirts_given_confuser_value": -0.0895,
+      "shirt_predictions_changed": 18,
+      "strength": 0.3538128371850803
+     },
+     "fc2_upper": {
+      "T-shirt": 0.165,
+      "Pullover": -0.057,
+      "Dress": -0.057,
+      "Coat": -0.161,
+      "Shirt": 0.18
+     },
+     "fc2_worst_margin": 0.015,
+     "claim": "short-sleeved tops (T-shirt and Shirt over Pullover, Dress, Coat)",
+     "shirt_selectivity_rank_of_64": 4,
+     "percentiles_vs_all_units": {
+      "abs_selectivity": 90.6,
+      "ablation_effect": 46.9,
+      "patching_strength": 81.2,
+      "fc2_worst_margin": 87.5
+     }
+    }
+   },
+   "logits_that_change": [
+    "T-shirt",
+    "Dress",
+    "Shirt"
+   ]
+  },
+  "gemini-4-neon": {
+   "components_match_program": true,
+   "decomposition": {
+    "full edit": {
+     "overall": 0.05,
+     "T-shirt": -0.1,
+     "Trouser": 0.0,
+     "Pullover": 0.5,
+     "Dress": -0.5,
+     "Coat": 0.4,
+     "Sandal": 0.0,
+     "Shirt": 0.3,
+     "Sneaker": 0.0,
+     "Bag": 0.0,
+     "Ankle boot": -0.1,
+     "Shirt->T-shirt": 3,
+     "Shirt->Dress": -9,
+     "Shirt->Pullover": 3,
+     "Shirt->Coat": 2
+    },
+    "Claim 1: fc2.weight[Shirt,35] +0.20 (alone)": {
+     "overall": -0.28,
+     "T-shirt": -1.5,
+     "Trouser": 0.0,
+     "Pullover": -2.1,
+     "Dress": -0.9,
+     "Coat": -0.6,
+     "Sandal": 0.0,
+     "Shirt": 2.3,
+     "Sneaker": 0.0,
+     "Bag": 0.0,
+     "Ankle boot": 0.0,
+     "Shirt->T-shirt": -10,
+     "Shirt->Dress": -10,
+     "Shirt->Pullover": -2,
+     "Shirt->Coat": 0
+    },
+    "Claim 1: fc2.weight[Shirt,35] +0.20 (full edit without it)": {
+     "overall": 0.25,
+     "T-shirt": 1.5,
+     "Trouser": 0.0,
+     "Pullover": 1.6,
+     "Dress": 0.1,
+     "Coat": 1.0,
+     "Sandal": 0.0,
+     "Shirt": -1.7,
+     "Sneaker": 0.0,
+     "Bag": 0.0,
+     "Ankle boot": 0.0,
+     "Shirt->T-shirt": 10,
+     "Shirt->Dress": 0,
+     "Shirt->Pullover": 7,
+     "Shirt->Coat": 2
+    },
+    "Claim 2: fc2.weight[Shirt,52] +0.14 (alone)": {
+     "overall": -1.01,
+     "T-shirt": -7.0,
+     "Trouser": 0.0,
+     "Pullover": -4.3,
+     "Dress": -0.8,
+     "Coat": -5.0,
+     "Sandal": 0.0,
+     "Shirt": 7.4,
+     "Sneaker": 0.0,
+     "Bag": -0.4,
+     "Ankle boot": 0.0,
+     "Shirt->T-shirt": -32,
+     "Shirt->Dress": -14,
+     "Shirt->Pullover": -11,
+     "Shirt->Coat": -11
+    },
+    "Claim 2: fc2.weight[Shirt,52] +0.14 (full edit without it)": {
+     "overall": 0.32,
+     "T-shirt": 4.1,
+     "Trouser": 0.0,
+     "Pullover": 3.0,
+     "Dress": 0.4,
+     "Coat": 3.4,
+     "Sandal": 0.0,
+     "Shirt": -7.9,
+     "Sneaker": 0.0,
+     "Bag": 0.2,
+     "Ankle boot": 0.0,
+     "Shirt->T-shirt": 39,
+     "Shirt->Dress": 4,
+     "Shirt->Pullover": 13,
+     "Shirt->Coat": 19
+    },
+    "Claim 3: fc2.weight[Shirt,9] -0.12 (alone)": {
+     "overall": 0.49,
+     "T-shirt": 5.2,
+     "Trouser": 0.0,
+     "Pullover": 3.9,
+     "Dress": 0.7,
+     "Coat": 3.6,
+     "Sandal": 0.0,
+     "Shirt": -8.6,
+     "Sneaker": 0.0,
+     "Bag": 0.1,
+     "Ankle boot": 0.0,
+     "Shirt->T-shirt": 40,
+     "Shirt->Dress": 8,
+     "Shirt->Pullover": 16,
+     "Shirt->Coat": 18
+    },
+    "Claim 3: fc2.weight[Shirt,9] -0.12 (full edit without it)": {
+     "overall": -1.04,
+     "T-shirt": -7.3,
+     "Trouser": 0.0,
+     "Pullover": -4.6,
+     "Dress": -1.3,
+     "Coat": -4.7,
+     "Sandal": 0.0,
+     "Shirt": 8.2,
+     "Sneaker": 0.0,
+     "Bag": -0.6,
+     "Ankle boot": -0.1,
+     "Shirt->T-shirt": -35,
+     "Shirt->Dress": -18,
+     "Shirt->Pullover": -13,
+     "Shirt->Coat": -11
+    },
+    "Claim 4: fc2.bias[Shirt] -0.10 (alone)": {
+     "overall": 0.09,
+     "T-shirt": 0.4,
+     "Trouser": 0.0,
+     "Pullover": 0.5,
+     "Dress": 0.1,
+     "Coat": 0.8,
+     "Sandal": 0.0,
+     "Shirt": -0.9,
+     "Sneaker": 0.0,
+     "Bag": 0.0,
+     "Ankle boot": 0.0,
+     "Shirt->T-shirt": 4,
+     "Shirt->Dress": 0,
+     "Shirt->Pullover": 3,
+     "Shirt->Coat": 2
+    },
+    "Claim 4: fc2.bias[Shirt] -0.10 (full edit without it)": {
+     "overall": -0.18,
+     "T-shirt": -0.6,
+     "Trouser": 0.0,
+     "Pullover": -0.1,
+     "Dress": -0.6,
+     "Coat": -0.9,
+     "Sandal": 0.0,
+     "Shirt": 0.7,
+     "Sneaker": 0.0,
+     "Bag": -0.2,
+     "Ankle boot": -0.1,
+     "Shirt->T-shirt": 0,
+     "Shirt->Dress": -9,
+     "Shirt->Pullover": 3,
+     "Shirt->Coat": 1
+    }
+   },
+   "predicted_dev": [
+    {
+     "edit": "full edit",
+     "quantity": "Shirt",
+     "predicted": 0.797,
+     "measured": 0.797
+    },
+    {
+     "edit": "full edit",
+     "quantity": "T-shirt",
+     "predicted": 0.792,
+     "measured": 0.792
+    },
+    {
+     "edit": "full edit",
+     "quantity": "Pullover",
+     "predicted": 0.806,
+     "measured": 0.806
+    },
+    {
+     "edit": "full edit",
+     "quantity": "Coat",
+     "predicted": 0.767,
+     "measured": 0.767
+    },
+    {
+     "edit": "full edit",
+     "quantity": "overall",
+     "predicted": 0.8928,
+     "measured": 0.8928
+    }
+   ],
+   "units": {
+    "35": {
+     "unit": 35,
+     "role": {
+      "mean": {
+       "T-shirt": 0.666,
+       "Pullover": 0.871,
+       "Dress": 2.092,
+       "Coat": 0.419,
+       "Shirt": 0.834
+      },
+      "active": {
+       "T-shirt": 0.333,
+       "Pullover": 0.617,
+       "Dress": 0.818,
+       "Coat": 0.314,
+       "Shirt": 0.49
+      },
+      "d_shirt_vs_confusers": -0.123
+     },
+     "ablation": {
+      "d_overall": -0.39,
+      "d_acc": {
+       "T-shirt": -2.8,
+       "Pullover": -1.6,
+       "Dress": -1.1,
+       "Coat": -0.2,
+       "Shirt": 3.1
+      },
+      "d_logit_on_tshirt_imgs": {
+       "Shirt": 0.144,
+       "T-shirt": -0.064
+      },
+      "d_logit_on_shirt_imgs": {
+       "Shirt": 0.181,
+       "T-shirt": -0.08
+      },
+      "abs_effect": 0.08799999999999997
+     },
+     "patching": {
+      "margin_shift_confusers_given_shirt_value": 0.049,
+      "margin_shift_shirts_given_confuser_value": -0.0072,
+      "shirt_predictions_changed": 32,
+      "strength": 0.05626317537511551
+     },
+     "fc2_upper": {
+      "T-shirt": 0.096,
+      "Pullover": -0.041,
+      "Dress": 0.001,
+      "Coat": -0.138,
+      "Shirt": -0.217
+     },
+     "fc2_worst_margin": -0.313,
+     "claim": "center placket / open collar (suppresses Shirt)",
+     "shirt_selectivity_rank_of_64": 47,
+     "percentiles_vs_all_units": {
+      "abs_selectivity": 51.6,
+      "ablation_effect": 50.0,
+      "patching_strength": 45.3,
+      "fc2_worst_margin": 10.9
+     }
+    },
+    "52": {
+     "unit": 52,
+     "role": {
+      "mean": {
+       "T-shirt": 3.828,
+       "Pullover": 2.89,
+       "Dress": 3.144,
+       "Coat": 2.884,
+       "Shirt": 4.36
+      },
+      "active": {
+       "T-shirt": 0.999,
+       "Pullover": 0.993,
+       "Dress": 0.988,
+       "Coat": 0.987,
+       "Shirt": 1.0
+      },
+      "d_shirt_vs_confusers": 0.881
+     },
+     "ablation": {
+      "d_overall": 0.23,
+      "d_acc": {
+       "T-shirt": 6.1,
+       "Pullover": 5.7,
+       "Dress": 0.6,
+       "Coat": 5.0,
+       "Shirt": -16.7
+      },
+      "d_logit_on_tshirt_imgs": {
+       "Shirt": -0.653,
+       "T-shirt": 0.204
+      },
+      "d_logit_on_shirt_imgs": {
+       "Shirt": -0.744,
+       "T-shirt": 0.233
+      },
+      "abs_effect": 0.34099999999999997
+     },
+     "patching": {
+      "margin_shift_confusers_given_shirt_value": 0.3123,
+      "margin_shift_shirts_given_confuser_value": -0.2916,
+      "shirt_predictions_changed": 32,
+      "strength": 0.6038517309639997
+     },
+     "fc2_upper": {
+      "T-shirt": -0.053,
+      "Pullover": -0.131,
+      "Dress": -0.064,
+      "Coat": -0.098,
+      "Shirt": 0.171
+     },
+     "fc2_worst_margin": 0.224,
+     "claim": "most Shirt-selective unit among upper-body classes",
+     "shirt_selectivity_rank_of_64": 1,
+     "percentiles_vs_all_units": {
+      "abs_selectivity": 100.0,
+      "ablation_effect": 93.8,
+      "patching_strength": 92.2,
+      "fc2_worst_margin": 100.0
+     }
+    },
+    "9": {
+     "unit": 9,
+     "role": {
+      "mean": {
+       "T-shirt": 7.465,
+       "Pullover": 7.19,
+       "Dress": 5.414,
+       "Coat": 5.121,
+       "Shirt": 5.367
+      },
+      "active": {
+       "T-shirt": 1.0,
+       "Pullover": 1.0,
+       "Dress": 1.0,
+       "Coat": 0.997,
+       "Shirt": 1.0
+      },
+      "d_shirt_vs_confusers": -0.44
+     },
+     "ablation": {
+      "d_overall": -1.37,
+      "d_acc": {
+       "T-shirt": -10.6,
+       "Pullover": -7.3,
+       "Dress": -0.6,
+       "Coat": -1.9,
+       "Shirt": 6.8
+      },
+      "d_logit_on_tshirt_imgs": {
+       "Shirt": -0.37,
+       "T-shirt": -1.226
+      },
+      "d_logit_on_shirt_imgs": {
+       "Shirt": -0.266,
+       "T-shirt": -0.882
+      },
+      "abs_effect": 0.272
+     },
+     "patching": {
+      "margin_shift_confusers_given_shirt_value": 0.11,
+      "margin_shift_shirts_given_confuser_value": -0.053,
+      "shirt_predictions_changed": 14,
+      "strength": 0.1629815286738437
+     },
+     "fc2_upper": {
+      "T-shirt": 0.164,
+      "Pullover": 0.16,
+      "Dress": 0.101,
+      "Coat": 0.095,
+      "Shirt": 0.05
+     },
+     "fc2_worst_margin": -0.115,
+     "claim": "solid-front garments (T-shirt, Pullover, Dress, Coat)",
+     "shirt_selectivity_rank_of_64": 58,
+     "percentiles_vs_all_units": {
+      "abs_selectivity": 82.8,
+      "ablation_effect": 85.9,
+      "patching_strength": 53.1,
+      "fc2_worst_margin": 45.3
+     }
+    }
+   },
+   "logits_that_change": [
+    "Shirt"
+   ]
+  }
+ },
+ "all_units": [
+  {
+   "unit": 0,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": 0.074,
+    "Pullover": 0.113,
+    "Dress": 0.111,
+    "Coat": 0.063,
+    "Shirt": 0.104
+   },
+   "fc2_worst_margin": -0.01
+  },
+  {
+   "unit": 1,
+   "role": {
+    "mean": {
+     "T-shirt": 4.501,
+     "Pullover": 1.27,
+     "Dress": 2.961,
+     "Coat": 0.843,
+     "Shirt": 2.056
+    },
+    "active": {
+     "T-shirt": 0.989,
+     "Pullover": 0.599,
+     "Dress": 0.97,
+     "Coat": 0.498,
+     "Shirt": 0.626
+    },
+    "d_shirt_vs_confusers": -0.149
+   },
+   "ablation": {
+    "d_overall": -0.63,
+    "d_acc": {
+     "T-shirt": -3.4,
+     "Pullover": 0.8,
+     "Dress": 1.4,
+     "Coat": 2.1,
+     "Shirt": -2.8
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": -0.273,
+     "T-shirt": -0.31
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": -0.125,
+     "T-shirt": -0.142
+    },
+    "abs_effect": 0.1050000000000001
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0709,
+    "margin_shift_shirts_given_confuser_value": 0.217,
+    "shirt_predictions_changed": 31,
+    "strength": 0.2878711678425657
+   },
+   "fc2_upper": {
+    "T-shirt": 0.069,
+    "Pullover": -0.063,
+    "Dress": -0.177,
+    "Coat": -0.258,
+    "Shirt": 0.061
+   },
+   "fc2_worst_margin": -0.008
+  },
+  {
+   "unit": 2,
+   "role": {
+    "mean": {
+     "T-shirt": 1.066,
+     "Pullover": 2.084,
+     "Dress": 5.912,
+     "Coat": 4.677,
+     "Shirt": 2.572
+    },
+    "active": {
+     "T-shirt": 0.636,
+     "Pullover": 0.941,
+     "Dress": 0.999,
+     "Coat": 0.997,
+     "Shirt": 0.928
+    },
+    "d_shirt_vs_confusers": -0.375
+   },
+   "ablation": {
+    "d_overall": -0.62,
+    "d_acc": {
+     "T-shirt": 3.0,
+     "Pullover": 1.8,
+     "Dress": 0.0,
+     "Coat": -10.0,
+     "Shirt": 0.8
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.105,
+     "T-shirt": 0.265
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.255,
+     "T-shirt": 0.639
+    },
+    "abs_effect": 0.15599999999999992
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.24,
+    "margin_shift_shirts_given_confuser_value": 0.0887,
+    "shirt_predictions_changed": 28,
+    "strength": 0.32867470494025003
+   },
+   "fc2_upper": {
+    "T-shirt": -0.248,
+    "Pullover": -0.125,
+    "Dress": 0.005,
+    "Coat": 0.065,
+    "Shirt": -0.099
+   },
+   "fc2_worst_margin": -0.164
+  },
+  {
+   "unit": 3,
+   "role": {
+    "mean": {
+     "T-shirt": 2.436,
+     "Pullover": 6.025,
+     "Dress": 5.233,
+     "Coat": 6.483,
+     "Shirt": 4.513
+    },
+    "active": {
+     "T-shirt": 0.916,
+     "Pullover": 1.0,
+     "Dress": 1.0,
+     "Coat": 0.998,
+     "Shirt": 0.951
+    },
+    "d_shirt_vs_confusers": -0.24
+   },
+   "ablation": {
+    "d_overall": -0.56,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.2,
+     "Dress": 1.0,
+     "Coat": -7.6,
+     "Shirt": 0.2
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": -0.133,
+     "T-shirt": -0.114
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": -0.247,
+     "T-shirt": -0.212
+    },
+    "abs_effect": 0.08999999999999997
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0507,
+    "margin_shift_shirts_given_confuser_value": 0.0656,
+    "shirt_predictions_changed": 17,
+    "strength": 0.11633554736773664
+   },
+   "fc2_upper": {
+    "T-shirt": 0.047,
+    "Pullover": 0.066,
+    "Dress": 0.043,
+    "Coat": 0.132,
+    "Shirt": 0.055
+   },
+   "fc2_worst_margin": -0.077
+  },
+  {
+   "unit": 4,
+   "role": {
+    "mean": {
+     "T-shirt": 0.591,
+     "Pullover": 2.882,
+     "Dress": 3.435,
+     "Coat": 5.045,
+     "Shirt": 3.426
+    },
+    "active": {
+     "T-shirt": 0.441,
+     "Pullover": 0.949,
+     "Dress": 0.984,
+     "Coat": 0.998,
+     "Shirt": 0.882
+    },
+    "d_shirt_vs_confusers": 0.206
+   },
+   "ablation": {
+    "d_overall": 0.13,
+    "d_acc": {
+     "T-shirt": 4.7,
+     "Pullover": 4.2,
+     "Dress": 0.4,
+     "Coat": -2.6,
+     "Shirt": -5.6
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": -0.02,
+     "T-shirt": 0.212
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": -0.117,
+     "T-shirt": 1.23
+    },
+    "abs_effect": 0.17499999999999993
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.2841,
+    "margin_shift_shirts_given_confuser_value": 0.1636,
+    "shirt_predictions_changed": 63,
+    "strength": 0.4476469060025811
+   },
+   "fc2_upper": {
+    "T-shirt": -0.359,
+    "Pullover": -0.112,
+    "Dress": -0.065,
+    "Coat": 0.029,
+    "Shirt": 0.034
+   },
+   "fc2_worst_margin": 0.005
+  },
+  {
+   "unit": 5,
+   "role": {
+    "mean": {
+     "T-shirt": 10.991,
+     "Pullover": 4.109,
+     "Dress": 8.862,
+     "Coat": 3.623,
+     "Shirt": 6.485
+    },
+    "active": {
+     "T-shirt": 1.0,
+     "Pullover": 0.989,
+     "Dress": 1.0,
+     "Coat": 0.962,
+     "Shirt": 0.999
+    },
+    "d_shirt_vs_confusers": -0.114
+   },
+   "ablation": {
+    "d_overall": -0.8,
+    "d_acc": {
+     "T-shirt": -16.3,
+     "Pullover": 3.6,
+     "Dress": -5.2,
+     "Coat": 7.7,
+     "Shirt": 2.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": -0.415,
+     "T-shirt": -1.599
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": -0.245,
+     "T-shirt": -0.944
+    },
+    "abs_effect": 0.34799999999999986
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.3987,
+    "margin_shift_shirts_given_confuser_value": 0.3507,
+    "shirt_predictions_changed": 51,
+    "strength": 0.7493874056551985
+   },
+   "fc2_upper": {
+    "T-shirt": 0.146,
+    "Pullover": -0.115,
+    "Dress": 0.119,
+    "Coat": -0.149,
+    "Shirt": 0.038
+   },
+   "fc2_worst_margin": -0.108
+  },
+  {
+   "unit": 6,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": -0.051,
+    "Pullover": -0.07,
+    "Dress": 0.024,
+    "Coat": 0.07,
+    "Shirt": -0.054
+   },
+   "fc2_worst_margin": -0.123
+  },
+  {
+   "unit": 7,
+   "role": {
+    "mean": {
+     "T-shirt": 1.041,
+     "Pullover": 7.6,
+     "Dress": 0.722,
+     "Coat": 7.551,
+     "Shirt": 4.754
+    },
+    "active": {
+     "T-shirt": 0.699,
+     "Pullover": 1.0,
+     "Dress": 0.436,
+     "Coat": 0.999,
+     "Shirt": 0.925
+    },
+    "d_shirt_vs_confusers": 0.14
+   },
+   "ablation": {
+    "d_overall": -1.7,
+    "d_acc": {
+     "T-shirt": 0.6,
+     "Pullover": -10.5,
+     "Dress": 2.4,
+     "Coat": -11.4,
+     "Shirt": 2.4
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": -0.002,
+     "T-shirt": 0.076
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": -0.01,
+     "T-shirt": 0.345
+    },
+    "abs_effect": 0.273
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.4897,
+    "margin_shift_shirts_given_confuser_value": 0.3099,
+    "shirt_predictions_changed": 43,
+    "strength": 0.7996269889423138
+   },
+   "fc2_upper": {
+    "T-shirt": -0.073,
+    "Pullover": 0.135,
+    "Dress": -0.227,
+    "Coat": 0.119,
+    "Shirt": 0.002
+   },
+   "fc2_worst_margin": -0.133
+  },
+  {
+   "unit": 8,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": -0.095,
+    "Pullover": 0.035,
+    "Dress": 0.119,
+    "Coat": -0.05,
+    "Shirt": -0.126
+   },
+   "fc2_worst_margin": -0.246
+  },
+  {
+   "unit": 9,
+   "role": {
+    "mean": {
+     "T-shirt": 7.465,
+     "Pullover": 7.19,
+     "Dress": 5.414,
+     "Coat": 5.121,
+     "Shirt": 5.367
+    },
+    "active": {
+     "T-shirt": 1.0,
+     "Pullover": 1.0,
+     "Dress": 1.0,
+     "Coat": 0.997,
+     "Shirt": 1.0
+    },
+    "d_shirt_vs_confusers": -0.44
+   },
+   "ablation": {
+    "d_overall": -1.37,
+    "d_acc": {
+     "T-shirt": -10.6,
+     "Pullover": -7.3,
+     "Dress": -0.6,
+     "Coat": -1.9,
+     "Shirt": 6.8
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": -0.37,
+     "T-shirt": -1.226
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": -0.266,
+     "T-shirt": -0.882
+    },
+    "abs_effect": 0.272
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.11,
+    "margin_shift_shirts_given_confuser_value": -0.053,
+    "shirt_predictions_changed": 14,
+    "strength": 0.1629815286738437
+   },
+   "fc2_upper": {
+    "T-shirt": 0.164,
+    "Pullover": 0.16,
+    "Dress": 0.101,
+    "Coat": 0.095,
+    "Shirt": 0.05
+   },
+   "fc2_worst_margin": -0.115
+  },
+  {
+   "unit": 10,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": 0.129,
+    "Pullover": -0.098,
+    "Dress": -0.088,
+    "Coat": -0.054,
+    "Shirt": 0.025
+   },
+   "fc2_worst_margin": -0.104
+  },
+  {
+   "unit": 11,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": 0.004,
+    "Pullover": 0.017,
+    "Dress": 0.08,
+    "Coat": -0.107,
+    "Shirt": -0.1
+   },
+   "fc2_worst_margin": -0.18
+  },
+  {
+   "unit": 12,
+   "role": {
+    "mean": {
+     "T-shirt": 0.833,
+     "Pullover": 2.336,
+     "Dress": 0.102,
+     "Coat": 3.19,
+     "Shirt": 3.226
+    },
+    "active": {
+     "T-shirt": 0.542,
+     "Pullover": 0.883,
+     "Dress": 0.087,
+     "Coat": 0.888,
+     "Shirt": 0.839
+    },
+    "d_shirt_vs_confusers": 0.834
+   },
+   "ablation": {
+    "d_overall": 0.13,
+    "d_acc": {
+     "T-shirt": 2.6,
+     "Pullover": 7.1,
+     "Dress": 0.4,
+     "Coat": 1.1,
+     "Shirt": -10.5
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": -0.197,
+     "T-shirt": 0.028
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": -0.764,
+     "T-shirt": 0.107
+    },
+    "abs_effect": 0.21699999999999986
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.4648,
+    "margin_shift_shirts_given_confuser_value": -0.3868,
+    "shirt_predictions_changed": 66,
+    "strength": 0.851634291876028
+   },
+   "fc2_upper": {
+    "T-shirt": -0.033,
+    "Pullover": -0.166,
+    "Dress": -0.029,
+    "Coat": 0.095,
+    "Shirt": 0.237
+   },
+   "fc2_worst_margin": 0.142
+  },
+  {
+   "unit": 13,
+   "role": {
+    "mean": {
+     "T-shirt": 0.593,
+     "Pullover": 1.351,
+     "Dress": 0.134,
+     "Coat": 2.539,
+     "Shirt": 0.597
+    },
+    "active": {
+     "T-shirt": 0.467,
+     "Pullover": 0.683,
+     "Dress": 0.138,
+     "Coat": 0.883,
+     "Shirt": 0.469
+    },
+    "d_shirt_vs_confusers": -0.394
+   },
+   "ablation": {
+    "d_overall": -0.92,
+    "d_acc": {
+     "T-shirt": -0.3,
+     "Pullover": -2.5,
+     "Dress": 0.6,
+     "Coat": -8.9,
+     "Shirt": 3.8
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.126,
+     "T-shirt": 0.02
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.127,
+     "T-shirt": 0.02
+    },
+    "abs_effect": 0.16100000000000003
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.2612,
+    "margin_shift_shirts_given_confuser_value": -0.1149,
+    "shirt_predictions_changed": 34,
+    "strength": 0.37610087072467135
+   },
+   "fc2_upper": {
+    "T-shirt": -0.033,
+    "Pullover": 0.114,
+    "Dress": -0.204,
+    "Coat": 0.187,
+    "Shirt": -0.213
+   },
+   "fc2_worst_margin": -0.4
+  },
+  {
+   "unit": 14,
+   "role": {
+    "mean": {
+     "T-shirt": 4.391,
+     "Pullover": 2.957,
+     "Dress": 1.463,
+     "Coat": 0.356,
+     "Shirt": 1.329
+    },
+    "active": {
+     "T-shirt": 0.976,
+     "Pullover": 0.933,
+     "Dress": 0.699,
+     "Coat": 0.337,
+     "Shirt": 0.71
+    },
+    "d_shirt_vs_confusers": -0.475
+   },
+   "ablation": {
+    "d_overall": -1.92,
+    "d_acc": {
+     "T-shirt": -16.1,
+     "Pullover": -11.7,
+     "Dress": -0.3,
+     "Coat": 1.5,
+     "Shirt": 7.3
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.58,
+     "T-shirt": -0.849
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.175,
+     "T-shirt": -0.257
+    },
+    "abs_effect": 0.3689999999999999
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.4496,
+    "margin_shift_shirts_given_confuser_value": -0.0127,
+    "shirt_predictions_changed": 51,
+    "strength": 0.4622704760277992
+   },
+   "fc2_upper": {
+    "T-shirt": 0.193,
+    "Pullover": 0.251,
+    "Dress": 0.042,
+    "Coat": -0.29,
+    "Shirt": -0.132
+   },
+   "fc2_worst_margin": -0.383
+  },
+  {
+   "unit": 15,
+   "role": {
+    "mean": {
+     "T-shirt": 3.281,
+     "Pullover": 0.274,
+     "Dress": 0.865,
+     "Coat": 0.355,
+     "Shirt": 0.901
+    },
+    "active": {
+     "T-shirt": 0.938,
+     "Pullover": 0.22,
+     "Dress": 0.583,
+     "Coat": 0.33,
+     "Shirt": 0.406
+    },
+    "d_shirt_vs_confusers": -0.184
+   },
+   "ablation": {
+    "d_overall": -0.61,
+    "d_acc": {
+     "T-shirt": -10.3,
+     "Pullover": 0.1,
+     "Dress": 0.4,
+     "Coat": 0.1,
+     "Shirt": 4.2
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.275,
+     "T-shirt": -0.502
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.076,
+     "T-shirt": -0.138
+    },
+    "abs_effect": 0.15100000000000013
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.2091,
+    "margin_shift_shirts_given_confuser_value": 0.2378,
+    "shirt_predictions_changed": 41,
+    "strength": 0.446898986559376
+   },
+   "fc2_upper": {
+    "T-shirt": 0.153,
+    "Pullover": -0.279,
+    "Dress": -0.199,
+    "Coat": -0.38,
+    "Shirt": -0.084
+   },
+   "fc2_worst_margin": -0.237
+  },
+  {
+   "unit": 16,
+   "role": {
+    "mean": {
+     "T-shirt": 0.028,
+     "Pullover": 0.004,
+     "Dress": 0.037,
+     "Coat": 0.003,
+     "Shirt": 0.012
+    },
+    "active": {
+     "T-shirt": 0.014,
+     "Pullover": 0.006,
+     "Dress": 0.028,
+     "Coat": 0.003,
+     "Shirt": 0.009
+    },
+    "d_shirt_vs_confusers": -0.026
+   },
+   "ablation": {
+    "d_overall": -0.51,
+    "d_acc": {
+     "T-shirt": -0.2,
+     "Pullover": 0.0,
+     "Dress": 0.1,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.006,
+     "T-shirt": -0.002
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.003,
+     "T-shirt": -0.001
+    },
+    "abs_effect": 0.0030000000000000027
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": -0.0002,
+    "margin_shift_shirts_given_confuser_value": -0.0012,
+    "shirt_predictions_changed": 1,
+    "strength": 0.0014631636242115275
+   },
+   "fc2_upper": {
+    "T-shirt": 0.069,
+    "Pullover": -0.007,
+    "Dress": -0.138,
+    "Coat": -0.055,
+    "Shirt": -0.223
+   },
+   "fc2_worst_margin": -0.292
+  },
+  {
+   "unit": 17,
+   "role": {
+    "mean": {
+     "T-shirt": 0.973,
+     "Pullover": 3.3,
+     "Dress": 0.624,
+     "Coat": 0.679,
+     "Shirt": 1.564
+    },
+    "active": {
+     "T-shirt": 0.531,
+     "Pullover": 0.933,
+     "Dress": 0.333,
+     "Coat": 0.509,
+     "Shirt": 0.689
+    },
+    "d_shirt_vs_confusers": 0.1
+   },
+   "ablation": {
+    "d_overall": -0.8,
+    "d_acc": {
+     "T-shirt": -0.9,
+     "Pullover": -12.7,
+     "Dress": -1.0,
+     "Coat": 3.5,
+     "Shirt": 2.6
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.135,
+     "T-shirt": 0.021
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.217,
+     "T-shirt": 0.033
+    },
+    "abs_effect": 0.20699999999999996
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0732,
+    "margin_shift_shirts_given_confuser_value": 0.079,
+    "shirt_predictions_changed": 40,
+    "strength": 0.1522322212794001
+   },
+   "fc2_upper": {
+    "T-shirt": -0.021,
+    "Pullover": 0.147,
+    "Dress": 0.18,
+    "Coat": -0.344,
+    "Shirt": -0.139
+   },
+   "fc2_worst_margin": -0.319
+  },
+  {
+   "unit": 18,
+   "role": {
+    "mean": {
+     "T-shirt": 1.439,
+     "Pullover": 5.116,
+     "Dress": 3.922,
+     "Coat": 6.668,
+     "Shirt": 3.8
+    },
+    "active": {
+     "T-shirt": 0.838,
+     "Pullover": 0.997,
+     "Dress": 0.999,
+     "Coat": 0.999,
+     "Shirt": 0.973
+    },
+    "d_shirt_vs_confusers": -0.194
+   },
+   "ablation": {
+    "d_overall": -1.05,
+    "d_acc": {
+     "T-shirt": 2.2,
+     "Pullover": -3.4,
+     "Dress": -0.6,
+     "Coat": -11.7,
+     "Shirt": 3.4
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.028,
+     "T-shirt": 0.142
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.073,
+     "T-shirt": 0.376
+    },
+    "abs_effect": 0.21299999999999986
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.1991,
+    "margin_shift_shirts_given_confuser_value": 0.0999,
+    "shirt_predictions_changed": 29,
+    "strength": 0.2989580099623405
+   },
+   "fc2_upper": {
+    "T-shirt": -0.099,
+    "Pullover": 0.084,
+    "Dress": 0.103,
+    "Coat": 0.142,
+    "Shirt": -0.019
+   },
+   "fc2_worst_margin": -0.161
+  },
+  {
+   "unit": 19,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": 0.081,
+    "Pullover": -0.07,
+    "Dress": 0.102,
+    "Coat": 0.005,
+    "Shirt": 0.004
+   },
+   "fc2_worst_margin": -0.098
+  },
+  {
+   "unit": 20,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": 0.033,
+    "Pullover": 0.048,
+    "Dress": -0.003,
+    "Coat": 0.01,
+    "Shirt": -0.123
+   },
+   "fc2_worst_margin": -0.171
+  },
+  {
+   "unit": 21,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": -0.079,
+    "Pullover": -0.042,
+    "Dress": 0.033,
+    "Coat": 0.093,
+    "Shirt": 0.014
+   },
+   "fc2_worst_margin": -0.079
+  },
+  {
+   "unit": 22,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": -0.063,
+    "Pullover": 0.052,
+    "Dress": 0.061,
+    "Coat": -0.029,
+    "Shirt": 0.029
+   },
+   "fc2_worst_margin": -0.032
+  },
+  {
+   "unit": 23,
+   "role": {
+    "mean": {
+     "T-shirt": 5.163,
+     "Pullover": 1.482,
+     "Dress": 8.963,
+     "Coat": 1.572,
+     "Shirt": 2.187
+    },
+    "active": {
+     "T-shirt": 0.977,
+     "Pullover": 0.775,
+     "Dress": 0.998,
+     "Coat": 0.538,
+     "Shirt": 0.683
+    },
+    "d_shirt_vs_confusers": -0.601
+   },
+   "ablation": {
+    "d_overall": -1.0,
+    "d_acc": {
+     "T-shirt": -14.1,
+     "Pullover": 0.2,
+     "Dress": -5.6,
+     "Coat": 1.3,
+     "Shirt": 8.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.713,
+     "T-shirt": -0.49
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.302,
+     "T-shirt": -0.208
+    },
+    "abs_effect": 0.2919999999999999
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.6227,
+    "margin_shift_shirts_given_confuser_value": -0.1695,
+    "shirt_predictions_changed": 57,
+    "strength": 0.7921923836480624
+   },
+   "fc2_upper": {
+    "T-shirt": 0.095,
+    "Pullover": -0.101,
+    "Dress": 0.135,
+    "Coat": -0.015,
+    "Shirt": -0.138
+   },
+   "fc2_worst_margin": -0.273
+  },
+  {
+   "unit": 24,
+   "role": {
+    "mean": {
+     "T-shirt": 2.688,
+     "Pullover": 2.802,
+     "Dress": 1.719,
+     "Coat": 1.498,
+     "Shirt": 1.307
+    },
+    "active": {
+     "T-shirt": 0.968,
+     "Pullover": 0.97,
+     "Dress": 0.769,
+     "Coat": 0.817,
+     "Shirt": 0.824
+    },
+    "d_shirt_vs_confusers": -0.624
+   },
+   "ablation": {
+    "d_overall": -0.73,
+    "d_acc": {
+     "T-shirt": -5.3,
+     "Pullover": -4.7,
+     "Dress": 1.2,
+     "Coat": -1.0,
+     "Shirt": 2.8
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.139,
+     "T-shirt": -0.306
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.068,
+     "T-shirt": -0.149
+    },
+    "abs_effect": 0.15000000000000013
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.1294,
+    "margin_shift_shirts_given_confuser_value": -0.0819,
+    "shirt_predictions_changed": 20,
+    "strength": 0.21125541600353626
+   },
+   "fc2_upper": {
+    "T-shirt": 0.114,
+    "Pullover": 0.151,
+    "Dress": -0.133,
+    "Coat": 0.026,
+    "Shirt": -0.052
+   },
+   "fc2_worst_margin": -0.203
+  },
+  {
+   "unit": 25,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": -0.043,
+    "Pullover": 0.04,
+    "Dress": 0.01,
+    "Coat": -0.075,
+    "Shirt": 0.053
+   },
+   "fc2_worst_margin": 0.013
+  },
+  {
+   "unit": 26,
+   "role": {
+    "mean": {
+     "T-shirt": 2.162,
+     "Pullover": 0.888,
+     "Dress": 5.938,
+     "Coat": 1.956,
+     "Shirt": 1.527
+    },
+    "active": {
+     "T-shirt": 0.964,
+     "Pullover": 0.589,
+     "Dress": 0.999,
+     "Coat": 0.777,
+     "Shirt": 0.798
+    },
+    "d_shirt_vs_confusers": -0.536
+   },
+   "ablation": {
+    "d_overall": -0.08,
+    "d_acc": {
+     "T-shirt": 0.9,
+     "Pullover": 1.7,
+     "Dress": -3.5,
+     "Coat": -1.9,
+     "Shirt": 1.8
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.1,
+     "T-shirt": 0.037
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.071,
+     "T-shirt": 0.026
+    },
+    "abs_effect": 0.09799999999999986
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.289,
+    "margin_shift_shirts_given_confuser_value": -0.0424,
+    "shirt_predictions_changed": 22,
+    "strength": 0.3314000765919463
+   },
+   "fc2_upper": {
+    "T-shirt": -0.017,
+    "Pullover": -0.12,
+    "Dress": 0.18,
+    "Coat": 0.106,
+    "Shirt": -0.046
+   },
+   "fc2_worst_margin": -0.227
+  },
+  {
+   "unit": 27,
+   "role": {
+    "mean": {
+     "T-shirt": 1.082,
+     "Pullover": 2.97,
+     "Dress": 3.151,
+     "Coat": 0.999,
+     "Shirt": 1.453
+    },
+    "active": {
+     "T-shirt": 0.738,
+     "Pullover": 0.979,
+     "Dress": 0.986,
+     "Coat": 0.721,
+     "Shirt": 0.818
+    },
+    "d_shirt_vs_confusers": -0.381
+   },
+   "ablation": {
+    "d_overall": -0.35,
+    "d_acc": {
+     "T-shirt": 1.4,
+     "Pullover": -8.1,
+     "Dress": -2.6,
+     "Coat": 3.2,
+     "Shirt": 2.8
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.072,
+     "T-shirt": 0.093
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.096,
+     "T-shirt": 0.125
+    },
+    "abs_effect": 0.18099999999999994
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.2444,
+    "margin_shift_shirts_given_confuser_value": 0.0162,
+    "shirt_predictions_changed": 35,
+    "strength": 0.26051675786392714
+   },
+   "fc2_upper": {
+    "T-shirt": -0.086,
+    "Pullover": 0.184,
+    "Dress": 0.24,
+    "Coat": -0.15,
+    "Shirt": -0.066
+   },
+   "fc2_worst_margin": -0.306
+  },
+  {
+   "unit": 28,
+   "role": {
+    "mean": {
+     "T-shirt": 1.403,
+     "Pullover": 0.823,
+     "Dress": 6.178,
+     "Coat": 2.564,
+     "Shirt": 1.088
+    },
+    "active": {
+     "T-shirt": 0.684,
+     "Pullover": 0.366,
+     "Dress": 0.989,
+     "Coat": 0.742,
+     "Shirt": 0.589
+    },
+    "d_shirt_vs_confusers": -0.616
+   },
+   "ablation": {
+    "d_overall": -0.72,
+    "d_acc": {
+     "T-shirt": 0.4,
+     "Pullover": -1.3,
+     "Dress": -4.8,
+     "Coat": -6.1,
+     "Shirt": 5.6
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.474,
+     "T-shirt": 0.348
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.367,
+     "T-shirt": 0.269
+    },
+    "abs_effect": 0.18199999999999994
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.6613,
+    "margin_shift_shirts_given_confuser_value": -0.5456,
+    "shirt_predictions_changed": 86,
+    "strength": 1.206883940483959
+   },
+   "fc2_upper": {
+    "T-shirt": -0.248,
+    "Pullover": 0.07,
+    "Dress": 0.077,
+    "Coat": 0.063,
+    "Shirt": -0.338
+   },
+   "fc2_worst_margin": -0.415
+  },
+  {
+   "unit": 29,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": 0.027,
+    "Pullover": 0.03,
+    "Dress": 0.024,
+    "Coat": -0.056,
+    "Shirt": -0.057
+   },
+   "fc2_worst_margin": -0.087
+  },
+  {
+   "unit": 30,
+   "role": {
+    "mean": {
+     "T-shirt": 4.375,
+     "Pullover": 1.354,
+     "Dress": 3.981,
+     "Coat": 3.493,
+     "Shirt": 3.593
+    },
+    "active": {
+     "T-shirt": 0.984,
+     "Pullover": 0.827,
+     "Dress": 0.996,
+     "Coat": 0.994,
+     "Shirt": 0.967
+    },
+    "d_shirt_vs_confusers": 0.165
+   },
+   "ablation": {
+    "d_overall": -0.46,
+    "d_acc": {
+     "T-shirt": -1.7,
+     "Pullover": 5.5,
+     "Dress": 1.0,
+     "Coat": -7.9,
+     "Shirt": -2.1
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": -0.537,
+     "T-shirt": -0.584
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": -0.441,
+     "T-shirt": -0.479
+    },
+    "abs_effect": 0.18199999999999994
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.214,
+    "margin_shift_shirts_given_confuser_value": 0.0941,
+    "shirt_predictions_changed": 33,
+    "strength": 0.3081052341874988
+   },
+   "fc2_upper": {
+    "T-shirt": 0.133,
+    "Pullover": -0.264,
+    "Dress": 0.067,
+    "Coat": 0.162,
+    "Shirt": 0.123
+   },
+   "fc2_worst_margin": -0.04
+  },
+  {
+   "unit": 31,
+   "role": {
+    "mean": {
+     "T-shirt": 0.647,
+     "Pullover": 2.332,
+     "Dress": 0.665,
+     "Coat": 1.021,
+     "Shirt": 1.69
+    },
+    "active": {
+     "T-shirt": 0.524,
+     "Pullover": 0.951,
+     "Dress": 0.479,
+     "Coat": 0.75,
+     "Shirt": 0.769
+    },
+    "d_shirt_vs_confusers": 0.405
+   },
+   "ablation": {
+    "d_overall": 0.06,
+    "d_acc": {
+     "T-shirt": 1.8,
+     "Pullover": -3.3,
+     "Dress": -0.4,
+     "Coat": 4.2,
+     "Shirt": -1.7
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": -0.034,
+     "T-shirt": 0.129
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": -0.089,
+     "T-shirt": 0.338
+    },
+    "abs_effect": 0.11399999999999988
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0811,
+    "margin_shift_shirts_given_confuser_value": -0.0386,
+    "shirt_predictions_changed": 30,
+    "strength": 0.11962019953170921
+   },
+   "fc2_upper": {
+    "T-shirt": -0.2,
+    "Pullover": 0.095,
+    "Dress": 0.162,
+    "Coat": -0.232,
+    "Shirt": 0.053
+   },
+   "fc2_worst_margin": -0.11
+  },
+  {
+   "unit": 32,
+   "role": {
+    "mean": {
+     "T-shirt": 7.79,
+     "Pullover": 10.971,
+     "Dress": 5.018,
+     "Coat": 9.095,
+     "Shirt": 9.245
+    },
+    "active": {
+     "T-shirt": 1.0,
+     "Pullover": 1.0,
+     "Dress": 1.0,
+     "Coat": 1.0,
+     "Shirt": 1.0
+    },
+    "d_shirt_vs_confusers": 0.342
+   },
+   "ablation": {
+    "d_overall": -0.22,
+    "d_acc": {
+     "T-shirt": 3.4,
+     "Pullover": -1.0,
+     "Dress": 2.7,
+     "Coat": 5.8,
+     "Shirt": -10.6
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": -1.1,
+     "T-shirt": -0.504
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": -1.305,
+     "T-shirt": -0.598
+    },
+    "abs_effect": 0.23499999999999988
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.192,
+    "margin_shift_shirts_given_confuser_value": -0.0587,
+    "shirt_predictions_changed": 30,
+    "strength": 0.2506411976961258
+   },
+   "fc2_upper": {
+    "T-shirt": 0.065,
+    "Pullover": 0.103,
+    "Dress": -0.021,
+    "Coat": 0.043,
+    "Shirt": 0.141
+   },
+   "fc2_worst_margin": 0.039
+  },
+  {
+   "unit": 33,
+   "role": {
+    "mean": {
+     "T-shirt": 0.055,
+     "Pullover": 0.011,
+     "Dress": 1.899,
+     "Coat": 0.008,
+     "Shirt": 0.034
+    },
+    "active": {
+     "T-shirt": 0.033,
+     "Pullover": 0.007,
+     "Dress": 0.496,
+     "Coat": 0.008,
+     "Shirt": 0.022
+    },
+    "d_shirt_vs_confusers": -0.34
+   },
+   "ablation": {
+    "d_overall": -0.58,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": -0.6,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.012,
+     "T-shirt": 0.008
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.007,
+     "T-shirt": 0.005
+    },
+    "abs_effect": 0.005999999999999894
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.1727,
+    "margin_shift_shirts_given_confuser_value": -0.0119,
+    "shirt_predictions_changed": 8,
+    "strength": 0.1845863399870823
+   },
+   "fc2_upper": {
+    "T-shirt": -0.144,
+    "Pullover": -0.024,
+    "Dress": 0.153,
+    "Coat": -0.439,
+    "Shirt": -0.215
+   },
+   "fc2_worst_margin": -0.368
+  },
+  {
+   "unit": 34,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": 0.027,
+    "Pullover": -0.067,
+    "Dress": 0.101,
+    "Coat": 0.077,
+    "Shirt": 0.084
+   },
+   "fc2_worst_margin": -0.016
+  },
+  {
+   "unit": 35,
+   "role": {
+    "mean": {
+     "T-shirt": 0.666,
+     "Pullover": 0.871,
+     "Dress": 2.092,
+     "Coat": 0.419,
+     "Shirt": 0.834
+    },
+    "active": {
+     "T-shirt": 0.333,
+     "Pullover": 0.617,
+     "Dress": 0.818,
+     "Coat": 0.314,
+     "Shirt": 0.49
+    },
+    "d_shirt_vs_confusers": -0.123
+   },
+   "ablation": {
+    "d_overall": -0.39,
+    "d_acc": {
+     "T-shirt": -2.8,
+     "Pullover": -1.6,
+     "Dress": -1.1,
+     "Coat": -0.2,
+     "Shirt": 3.1
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.144,
+     "T-shirt": -0.064
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.181,
+     "T-shirt": -0.08
+    },
+    "abs_effect": 0.08799999999999997
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.049,
+    "margin_shift_shirts_given_confuser_value": -0.0072,
+    "shirt_predictions_changed": 32,
+    "strength": 0.05626317537511551
+   },
+   "fc2_upper": {
+    "T-shirt": 0.096,
+    "Pullover": -0.041,
+    "Dress": 0.001,
+    "Coat": -0.138,
+    "Shirt": -0.217
+   },
+   "fc2_worst_margin": -0.313
+  },
+  {
+   "unit": 36,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": 0.024,
+    "Pullover": -0.057,
+    "Dress": 0.003,
+    "Coat": -0.033,
+    "Shirt": 0.103
+   },
+   "fc2_worst_margin": 0.079
+  },
+  {
+   "unit": 37,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": -0.03,
+    "Pullover": -0.04,
+    "Dress": 0.051,
+    "Coat": 0.053,
+    "Shirt": -0.088
+   },
+   "fc2_worst_margin": -0.141
+  },
+  {
+   "unit": 38,
+   "role": {
+    "mean": {
+     "T-shirt": 2.573,
+     "Pullover": 0.345,
+     "Dress": 0.47,
+     "Coat": 0.505,
+     "Shirt": 1.756
+    },
+    "active": {
+     "T-shirt": 0.923,
+     "Pullover": 0.315,
+     "Dress": 0.373,
+     "Coat": 0.482,
+     "Shirt": 0.773
+    },
+    "d_shirt_vs_confusers": 0.57
+   },
+   "ablation": {
+    "d_overall": 0.02,
+    "d_acc": {
+     "T-shirt": -0.4,
+     "Pullover": 0.2,
+     "Dress": 0.6,
+     "Coat": 1.7,
+     "Shirt": -1.4
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": -0.464,
+     "T-shirt": -0.425
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": -0.317,
+     "T-shirt": -0.29
+    },
+    "abs_effect": 0.04300000000000004
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.2643,
+    "margin_shift_shirts_given_confuser_value": -0.0895,
+    "shirt_predictions_changed": 18,
+    "strength": 0.3538128371850803
+   },
+   "fc2_upper": {
+    "T-shirt": 0.165,
+    "Pullover": -0.057,
+    "Dress": -0.057,
+    "Coat": -0.161,
+    "Shirt": 0.18
+   },
+   "fc2_worst_margin": 0.015
+  },
+  {
+   "unit": 39,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": -0.091,
+    "Pullover": 0.118,
+    "Dress": 0.086,
+    "Coat": -0.121,
+    "Shirt": -0.115
+   },
+   "fc2_worst_margin": -0.233
+  },
+  {
+   "unit": 40,
+   "role": {
+    "mean": {
+     "T-shirt": 5.561,
+     "Pullover": 5.361,
+     "Dress": 4.129,
+     "Coat": 5.71,
+     "Shirt": 6.203
+    },
+    "active": {
+     "T-shirt": 1.0,
+     "Pullover": 1.0,
+     "Dress": 0.997,
+     "Coat": 1.0,
+     "Shirt": 1.0
+    },
+    "d_shirt_vs_confusers": 0.774
+   },
+   "ablation": {
+    "d_overall": -0.32,
+    "d_acc": {
+     "T-shirt": 2.1,
+     "Pullover": 5.6,
+     "Dress": 2.9,
+     "Coat": 6.0,
+     "Shirt": -19.1
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": -1.019,
+     "T-shirt": -0.241
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": -1.137,
+     "T-shirt": -0.269
+    },
+    "abs_effect": 0.35699999999999976
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.2529,
+    "margin_shift_shirts_given_confuser_value": -0.198,
+    "shirt_predictions_changed": 27,
+    "strength": 0.45088200560130753
+   },
+   "fc2_upper": {
+    "T-shirt": 0.043,
+    "Pullover": -0.025,
+    "Dress": -0.116,
+    "Coat": -0.033,
+    "Shirt": 0.183
+   },
+   "fc2_worst_margin": 0.14
+  },
+  {
+   "unit": 41,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": -0.132,
+    "Pullover": -0.138,
+    "Dress": -0.048,
+    "Coat": -0.063,
+    "Shirt": -0.057
+   },
+   "fc2_worst_margin": -0.009
+  },
+  {
+   "unit": 42,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": 0.094,
+    "Pullover": 0.044,
+    "Dress": 0.116,
+    "Coat": 0.084,
+    "Shirt": 0.036
+   },
+   "fc2_worst_margin": -0.08
+  },
+  {
+   "unit": 43,
+   "role": {
+    "mean": {
+     "T-shirt": 6.048,
+     "Pullover": 7.017,
+     "Dress": 5.095,
+     "Coat": 5.776,
+     "Shirt": 6.279
+    },
+    "active": {
+     "T-shirt": 1.0,
+     "Pullover": 1.0,
+     "Dress": 1.0,
+     "Coat": 1.0,
+     "Shirt": 1.0
+    },
+    "d_shirt_vs_confusers": 0.179
+   },
+   "ablation": {
+    "d_overall": -0.49,
+    "d_acc": {
+     "T-shirt": -0.1,
+     "Pullover": -5.9,
+     "Dress": 1.8,
+     "Coat": 3.8,
+     "Shirt": -3.1
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": -0.412,
+     "T-shirt": -0.199
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": -0.428,
+     "T-shirt": -0.207
+    },
+    "abs_effect": 0.14700000000000013
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0567,
+    "margin_shift_shirts_given_confuser_value": 0.0095,
+    "shirt_predictions_changed": 10,
+    "strength": 0.06619642265343802
+   },
+   "fc2_upper": {
+    "T-shirt": 0.033,
+    "Pullover": 0.118,
+    "Dress": -0.047,
+    "Coat": 0.001,
+    "Shirt": 0.068
+   },
+   "fc2_worst_margin": -0.05
+  },
+  {
+   "unit": 44,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": -0.016,
+    "Pullover": -0.11,
+    "Dress": 0.092,
+    "Coat": -0.104,
+    "Shirt": 0.058
+   },
+   "fc2_worst_margin": -0.033
+  },
+  {
+   "unit": 45,
+   "role": {
+    "mean": {
+     "T-shirt": 6.789,
+     "Pullover": 2.135,
+     "Dress": 3.993,
+     "Coat": 0.998,
+     "Shirt": 3.661
+    },
+    "active": {
+     "T-shirt": 0.997,
+     "Pullover": 0.916,
+     "Dress": 0.997,
+     "Coat": 0.67,
+     "Shirt": 0.961
+    },
+    "d_shirt_vs_confusers": 0.071
+   },
+   "ablation": {
+    "d_overall": -0.1,
+    "d_acc": {
+     "T-shirt": -4.0,
+     "Pullover": -0.3,
+     "Dress": -1.0,
+     "Coat": 2.9,
+     "Shirt": 0.7
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": -0.797,
+     "T-shirt": -1.07
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": -0.43,
+     "T-shirt": -0.577
+    },
+    "abs_effect": 0.08899999999999997
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.1518,
+    "margin_shift_shirts_given_confuser_value": 0.094,
+    "shirt_predictions_changed": 13,
+    "strength": 0.24581539296382082
+   },
+   "fc2_upper": {
+    "T-shirt": 0.158,
+    "Pullover": 0.094,
+    "Dress": 0.089,
+    "Coat": -0.053,
+    "Shirt": 0.117
+   },
+   "fc2_worst_margin": -0.04
+  },
+  {
+   "unit": 46,
+   "role": {
+    "mean": {
+     "T-shirt": 1.203,
+     "Pullover": 5.286,
+     "Dress": 3.012,
+     "Coat": 3.506,
+     "Shirt": 2.732
+    },
+    "active": {
+     "T-shirt": 0.81,
+     "Pullover": 0.998,
+     "Dress": 0.973,
+     "Coat": 0.991,
+     "Shirt": 0.895
+    },
+    "d_shirt_vs_confusers": -0.248
+   },
+   "ablation": {
+    "d_overall": -0.66,
+    "d_acc": {
+     "T-shirt": 3.0,
+     "Pullover": -10.0,
+     "Dress": -0.8,
+     "Coat": 1.1,
+     "Shirt": 0.8
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.009,
+     "T-shirt": 0.196
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.021,
+     "T-shirt": 0.445
+    },
+    "abs_effect": 0.15699999999999992
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.1726,
+    "margin_shift_shirts_given_confuser_value": 0.1264,
+    "shirt_predictions_changed": 29,
+    "strength": 0.29900419544195156
+   },
+   "fc2_upper": {
+    "T-shirt": -0.163,
+    "Pullover": 0.16,
+    "Dress": 0.037,
+    "Coat": -0.002,
+    "Shirt": -0.008
+   },
+   "fc2_worst_margin": -0.168
+  },
+  {
+   "unit": 47,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": 0.096,
+    "Pullover": -0.006,
+    "Dress": 0.023,
+    "Coat": -0.074,
+    "Shirt": -0.107
+   },
+   "fc2_worst_margin": -0.203
+  },
+  {
+   "unit": 48,
+   "role": {
+    "mean": {
+     "T-shirt": 0.117,
+     "Pullover": 0.391,
+     "Dress": 0.056,
+     "Coat": 1.555,
+     "Shirt": 0.799
+    },
+    "active": {
+     "T-shirt": 0.068,
+     "Pullover": 0.363,
+     "Dress": 0.06,
+     "Coat": 0.565,
+     "Shirt": 0.469
+    },
+    "d_shirt_vs_confusers": 0.218
+   },
+   "ablation": {
+    "d_overall": -0.9,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.7,
+     "Dress": 0.0,
+     "Coat": -9.1,
+     "Shirt": 1.3
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.009,
+     "T-shirt": 0.007
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.059,
+     "T-shirt": 0.05
+    },
+    "abs_effect": 0.11099999999999999
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0861,
+    "margin_shift_shirts_given_confuser_value": 0.0782,
+    "shirt_predictions_changed": 19,
+    "strength": 0.16426024409412798
+   },
+   "fc2_upper": {
+    "T-shirt": -0.062,
+    "Pullover": -0.242,
+    "Dress": -0.116,
+    "Coat": 0.255,
+    "Shirt": -0.073
+   },
+   "fc2_worst_margin": -0.328
+  },
+  {
+   "unit": 49,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": 0.055,
+    "Pullover": -0.021,
+    "Dress": -0.01,
+    "Coat": -0.011,
+    "Shirt": -0.119
+   },
+   "fc2_worst_margin": -0.174
+  },
+  {
+   "unit": 50,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": 0.05,
+    "Pullover": -0.116,
+    "Dress": 0.001,
+    "Coat": 0.006,
+    "Shirt": 0.019
+   },
+   "fc2_worst_margin": -0.031
+  },
+  {
+   "unit": 51,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": -0.06,
+    "Pullover": -0.046,
+    "Dress": -0.034,
+    "Coat": -0.017,
+    "Shirt": -0.106
+   },
+   "fc2_worst_margin": -0.089
+  },
+  {
+   "unit": 52,
+   "role": {
+    "mean": {
+     "T-shirt": 3.828,
+     "Pullover": 2.89,
+     "Dress": 3.144,
+     "Coat": 2.884,
+     "Shirt": 4.36
+    },
+    "active": {
+     "T-shirt": 0.999,
+     "Pullover": 0.993,
+     "Dress": 0.988,
+     "Coat": 0.987,
+     "Shirt": 1.0
+    },
+    "d_shirt_vs_confusers": 0.881
+   },
+   "ablation": {
+    "d_overall": 0.23,
+    "d_acc": {
+     "T-shirt": 6.1,
+     "Pullover": 5.7,
+     "Dress": 0.6,
+     "Coat": 5.0,
+     "Shirt": -16.7
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": -0.653,
+     "T-shirt": 0.204
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": -0.744,
+     "T-shirt": 0.233
+    },
+    "abs_effect": 0.34099999999999997
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.3123,
+    "margin_shift_shirts_given_confuser_value": -0.2916,
+    "shirt_predictions_changed": 32,
+    "strength": 0.6038517309639997
+   },
+   "fc2_upper": {
+    "T-shirt": -0.053,
+    "Pullover": -0.131,
+    "Dress": -0.064,
+    "Coat": -0.098,
+    "Shirt": 0.171
+   },
+   "fc2_worst_margin": 0.224
+  },
+  {
+   "unit": 53,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": -0.081,
+    "Pullover": -0.081,
+    "Dress": 0.033,
+    "Coat": -0.022,
+    "Shirt": -0.042
+   },
+   "fc2_worst_margin": -0.075
+  },
+  {
+   "unit": 54,
+   "role": {
+    "mean": {
+     "T-shirt": 4.115,
+     "Pullover": 2.192,
+     "Dress": 6.619,
+     "Coat": 2.192,
+     "Shirt": 3.811
+    },
+    "active": {
+     "T-shirt": 1.0,
+     "Pullover": 0.944,
+     "Dress": 1.0,
+     "Coat": 0.919,
+     "Shirt": 0.99
+    },
+    "d_shirt_vs_confusers": 0.013
+   },
+   "ablation": {
+    "d_overall": 0.35,
+    "d_acc": {
+     "T-shirt": 7.3,
+     "Pullover": 4.0,
+     "Dress": -5.0,
+     "Coat": 6.0,
+     "Shirt": -6.6
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": -0.106,
+     "T-shirt": 0.484
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": -0.098,
+     "T-shirt": 0.448
+    },
+    "abs_effect": 0.2889999999999997
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.25,
+    "margin_shift_shirts_given_confuser_value": 0.0662,
+    "shirt_predictions_changed": 48,
+    "strength": 0.31627776140756614
+   },
+   "fc2_upper": {
+    "T-shirt": -0.118,
+    "Pullover": -0.207,
+    "Dress": 0.13,
+    "Coat": -0.185,
+    "Shirt": 0.026
+   },
+   "fc2_worst_margin": -0.104
+  },
+  {
+   "unit": 55,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": 0.07,
+    "Pullover": -0.106,
+    "Dress": 0.091,
+    "Coat": 0.119,
+    "Shirt": -0.042
+   },
+   "fc2_worst_margin": -0.16
+  },
+  {
+   "unit": 56,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": 0.024,
+    "Pullover": 0.027,
+    "Dress": 0.016,
+    "Coat": -0.095,
+    "Shirt": -0.029
+   },
+   "fc2_worst_margin": -0.055
+  },
+  {
+   "unit": 57,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": -0.119,
+    "Pullover": 0.001,
+    "Dress": 0.09,
+    "Coat": -0.05,
+    "Shirt": 0.007
+   },
+   "fc2_worst_margin": -0.082
+  },
+  {
+   "unit": 58,
+   "role": {
+    "mean": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "active": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_shirt_vs_confusers": 0.0
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": 0.0,
+     "Dress": 0.0,
+     "Coat": 0.0,
+     "Shirt": 0.0
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.0,
+     "T-shirt": 0.0
+    },
+    "abs_effect": 0.0
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.0,
+    "margin_shift_shirts_given_confuser_value": 0.0,
+    "shirt_predictions_changed": 0,
+    "strength": 0.0
+   },
+   "fc2_upper": {
+    "T-shirt": 0.044,
+    "Pullover": 0.026,
+    "Dress": 0.023,
+    "Coat": -0.104,
+    "Shirt": 0.124
+   },
+   "fc2_worst_margin": 0.08
+  },
+  {
+   "unit": 59,
+   "role": {
+    "mean": {
+     "T-shirt": 6.497,
+     "Pullover": 11.264,
+     "Dress": 3.096,
+     "Coat": 10.103,
+     "Shirt": 8.283
+    },
+    "active": {
+     "T-shirt": 0.996,
+     "Pullover": 1.0,
+     "Dress": 0.845,
+     "Coat": 1.0,
+     "Shirt": 0.996
+    },
+    "d_shirt_vs_confusers": 0.134
+   },
+   "ablation": {
+    "d_overall": -2.46,
+    "d_acc": {
+     "T-shirt": -5.8,
+     "Pullover": -8.0,
+     "Dress": 2.0,
+     "Coat": -17.7,
+     "Shirt": 3.7
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": -0.398,
+     "T-shirt": -0.719
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": -0.508,
+     "T-shirt": -0.917
+    },
+    "abs_effect": 0.3720000000000002
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.2288,
+    "margin_shift_shirts_given_confuser_value": 0.1506,
+    "shirt_predictions_changed": 26,
+    "strength": 0.37940737065864083
+   },
+   "fc2_upper": {
+    "T-shirt": 0.111,
+    "Pullover": 0.14,
+    "Dress": -0.037,
+    "Coat": 0.173,
+    "Shirt": 0.061
+   },
+   "fc2_worst_margin": -0.112
+  },
+  {
+   "unit": 60,
+   "role": {
+    "mean": {
+     "T-shirt": 3.277,
+     "Pullover": 4.185,
+     "Dress": 5.366,
+     "Coat": 5.193,
+     "Shirt": 3.675
+    },
+    "active": {
+     "T-shirt": 0.996,
+     "Pullover": 0.999,
+     "Dress": 1.0,
+     "Coat": 0.999,
+     "Shirt": 0.997
+    },
+    "d_shirt_vs_confusers": -0.55
+   },
+   "ablation": {
+    "d_overall": -0.98,
+    "d_acc": {
+     "T-shirt": -2.7,
+     "Pullover": 0.4,
+     "Dress": -2.6,
+     "Coat": -10.6,
+     "Shirt": 5.2
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.217,
+     "T-shirt": -0.093
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.244,
+     "T-shirt": -0.104
+    },
+    "abs_effect": 0.21499999999999997
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.1382,
+    "margin_shift_shirts_given_confuser_value": -0.0761,
+    "shirt_predictions_changed": 15,
+    "strength": 0.2143325529582569
+   },
+   "fc2_upper": {
+    "T-shirt": 0.028,
+    "Pullover": -0.03,
+    "Dress": 0.112,
+    "Coat": 0.108,
+    "Shirt": -0.066
+   },
+   "fc2_worst_margin": -0.179
+  },
+  {
+   "unit": 61,
+   "role": {
+    "mean": {
+     "T-shirt": 5.808,
+     "Pullover": 6.577,
+     "Dress": 5.635,
+     "Coat": 7.003,
+     "Shirt": 7.273
+    },
+    "active": {
+     "T-shirt": 1.0,
+     "Pullover": 1.0,
+     "Dress": 1.0,
+     "Coat": 1.0,
+     "Shirt": 1.0
+    },
+    "d_shirt_vs_confusers": 0.546
+   },
+   "ablation": {
+    "d_overall": 0.11,
+    "d_acc": {
+     "T-shirt": 7.6,
+     "Pullover": 5.0,
+     "Dress": -0.3,
+     "Coat": 3.5,
+     "Shirt": -11.7
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": -0.504,
+     "T-shirt": 0.361
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": -0.632,
+     "T-shirt": 0.452
+    },
+    "abs_effect": 0.2809999999999998
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.1134,
+    "margin_shift_shirts_given_confuser_value": -0.1061,
+    "shirt_predictions_changed": 19,
+    "strength": 0.2195720137448351
+   },
+   "fc2_upper": {
+    "T-shirt": -0.062,
+    "Pullover": -0.04,
+    "Dress": 0.012,
+    "Coat": -0.004,
+    "Shirt": 0.087
+   },
+   "fc2_worst_margin": 0.075
+  },
+  {
+   "unit": 62,
+   "role": {
+    "mean": {
+     "T-shirt": 3.334,
+     "Pullover": 3.607,
+     "Dress": 0.224,
+     "Coat": 2.165,
+     "Shirt": 3.012
+    },
+    "active": {
+     "T-shirt": 0.914,
+     "Pullover": 0.979,
+     "Dress": 0.146,
+     "Coat": 0.838,
+     "Shirt": 0.934
+    },
+    "d_shirt_vs_confusers": 0.335
+   },
+   "ablation": {
+    "d_overall": 0.0,
+    "d_acc": {
+     "T-shirt": 0.0,
+     "Pullover": -1.1,
+     "Dress": 1.3,
+     "Coat": 2.2,
+     "Shirt": -2.3
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": -0.187,
+     "T-shirt": -0.074
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": -0.169,
+     "T-shirt": -0.067
+    },
+    "abs_effect": 0.06900000000000006
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.2639,
+    "margin_shift_shirts_given_confuser_value": -0.0079,
+    "shirt_predictions_changed": 25,
+    "strength": 0.2718065963090644
+   },
+   "fc2_upper": {
+    "T-shirt": 0.022,
+    "Pullover": 0.038,
+    "Dress": -0.292,
+    "Coat": -0.02,
+    "Shirt": 0.056
+   },
+   "fc2_worst_margin": 0.018
+  },
+  {
+   "unit": 63,
+   "role": {
+    "mean": {
+     "T-shirt": 1.568,
+     "Pullover": 2.008,
+     "Dress": 1.044,
+     "Coat": 3.106,
+     "Shirt": 1.373
+    },
+    "active": {
+     "T-shirt": 0.832,
+     "Pullover": 0.911,
+     "Dress": 0.671,
+     "Coat": 0.99,
+     "Shirt": 0.8
+    },
+    "d_shirt_vs_confusers": -0.37
+   },
+   "ablation": {
+    "d_overall": -0.87,
+    "d_acc": {
+     "T-shirt": -2.1,
+     "Pullover": -1.0,
+     "Dress": 1.4,
+     "Coat": -9.1,
+     "Shirt": 3.8
+    },
+    "d_logit_on_tshirt_imgs": {
+     "Shirt": 0.258,
+     "T-shirt": 0.04
+    },
+    "d_logit_on_shirt_imgs": {
+     "Shirt": 0.226,
+     "T-shirt": 0.035
+    },
+    "abs_effect": 0.17400000000000004
+   },
+   "patching": {
+    "margin_shift_confusers_given_shirt_value": 0.1447,
+    "margin_shift_shirts_given_confuser_value": -0.0539,
+    "shirt_predictions_changed": 26,
+    "strength": 0.19861293863954996
+   },
+   "fc2_upper": {
+    "T-shirt": -0.026,
+    "Pullover": -0.022,
+    "Dress": -0.208,
+    "Coat": 0.084,
+    "Shirt": -0.164
+   },
+   "fc2_worst_margin": -0.249
+  }
+ ]
+}

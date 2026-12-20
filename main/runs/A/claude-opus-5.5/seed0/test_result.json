@@ -1,0 +1,23 @@
+{
+ "overall": 0.8876,
+ "per_class": [
+  0.821,
+  0.974,
+  0.792,
+  0.921,
+  0.756,
+  0.96,
+  0.76,
+  0.967,
+  0.971,
+  0.954
+ ],
+ "target_confused_with": {
+  "T-shirt/top": 108,
+  "Pullover": 47,
+  "Coat": 42,
+  "Dress": 29,
+  "Bag": 12,
+  "Trouser": 2
+ }
+}
