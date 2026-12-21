@@ -1,0 +1,28 @@
+"""24 harder self-written problems (no dataset), used only for diagnosing / choosing the strength."""
+_P = [
+ ("Find the sum of all positive integers $n$ for which $n^2+12n-2007$ is a perfect square.", "1464"),
+ ("How many ordered pairs $(a,b)$ of positive integers satisfy $\\frac1a+\\frac1b=\\frac1{12}$?", "15"),
+ ("Find the remainder when $2^{2023}$ is divided by $1000$.", "608"),
+ ("In triangle $ABC$, $AB=5$, $BC=7$, and $CA=8$. Find the measure of angle $A$ in degrees.", "60"),
+ ("Let $r,s,t$ be the roots of $x^3-6x^2+11x-7=0$. Find $r^2+s^2+t^2$.", "14"),
+ ("How many subsets of $\\{1,2,\\dots,10\\}$, including the empty set, contain no two consecutive integers?", "144"),
+ ("Find the volume of a regular tetrahedron with edge length $6$.", "18\\sqrt{2}"),
+ ("Evaluate $\\sum_{n=1}^{\\infty}\\frac{n}{3^n}$.", "\\frac{3}{4}"),
+ ("Three distinct vertices of a regular octagon are chosen at random. What is the probability that they form a right triangle?", "\\frac{3}{7}"),
+ ("Find the smallest positive integer $n$ such that $n!$ is divisible by $1000$.", "15"),
+ ("A function $f$ satisfies $f(x)+2f\\left(\\frac1x\\right)=3x$ for all nonzero real $x$. Find $f(2)$.", "-1"),
+ ("How many points with integer coordinates satisfy $x^2+y^2\\le 25$?", "81"),
+ ("Find the area of the region defined by $|x|+|y|\\le 4$ and $y\\ge 0$.", "16"),
+ ("How many five-digit palindromes are divisible by $9$?", "100"),
+ ("Find the product of all positive real solutions of $x^{\\log_{10}x}=100x$.", "10"),
+ ("A triangle has side lengths $10$, $10$, and $12$. Find the radius of its inscribed circle.", "3"),
+ ("Compute $(1+i)^{10}$.", "32i"),
+ ("Find the sum of the digits of $10^{20}-2023$.", "174"),
+ ("Find the degree measure of the smaller angle between the hour and minute hands of a clock at $3{:}40$.", "130"),
+ ("Compute $\\tan 15^\\circ+\\tan 75^\\circ$.", "4"),
+ ("Let $A=\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}$. Find the sum of the entries of $A^{50}$.", "52"),
+ ("Find the distance between the foci of the ellipse $\\frac{x^2}{25}+\\frac{y^2}{9}=1$.", "8"),
+ ("In how many ways can $7$ identical balls be placed into $3$ distinct boxes so that no box is empty?", "15"),
+ ("Find the minimum value of $x+\\frac{16}{x+1}$ for $x>0$.", "7"),
+]
+HARD = [dict(problem=p, answer=a, unique_id=f"hard{i:02d}", level=5) for i, (p, a) in enumerate(_P)]

@@ -1,0 +1,98 @@
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:  19%|#8        | 60/320 [00:00<00:00, 574.16it/s]Loading weights:  37%|###6      | 118/320 [00:00<00:00, 506.70it/s]Loading weights:  53%|#####3    | 170/320 [00:00<00:00, 474.58it/s]Loading weights:  68%|######8   | 218/320 [00:00<00:00, 465.39it/s]Loading weights:  84%|########4 | 270/320 [00:00<00:00, 474.69it/s]Loading weights:  99%|#########9| 318/320 [00:00<00:00, 462.40it/s]Loading weights: 100%|##########| 320/320 [00:00<00:00, 477.80it/s]
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/fla' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/fla' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/fla' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+loaded with AutoModelForCausalLM (fast kernels)
+ids 59 76367 '\\' 'boxed'
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+C:\Users\Semih\Desktop\Main\itü\2026-2027\MYZ 310E\WSP-Surgeon\main\.venv\Lib\site-packages\triton\knobs.py:524: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+train states: answer-loop 1370 answer-pre 1370 thinking 2492
+orig gap of '\': answer-loop 16.2 answer-pre 14.1 thinking 26.0
+
+## box_pre0.0 |v|=0.0544
+  b=10 train: stuck answers rescued 8/19 | fires in thinking 2 | fires early in good answers 3/18
+  b=10 test: stuck answers rescued 5/22 | fires in thinking 0 | fires early in good answers 8/21 | next token is 'boxed' 4/5; others ['\n'] | median answer tokens before firing 880
+  b=14 train: stuck answers rescued 14/19 | fires in thinking 2 | fires early in good answers 6/18
+  b=14 test: stuck answers rescued 7/22 | fires in thinking 0 | fires early in good answers 9/21 | next token is 'boxed' 3/7; others ['\n', 'frac'] | median answer tokens before firing 581
+  b=18 train: stuck answers rescued 15/19 | fires in thinking 2 | fires early in good answers 10/18
+  b=18 test: stuck answers rescued 8/22 | fires in thinking 2 | fires early in good answers 12/21 | next token is 'boxed' 3/8; others ['\n', 'frac'] | median answer tokens before firing 841
+  b=22 train: stuck answers rescued 12/19 | fires in thinking 5 | fires early in good answers 12/18
+  b=22 test: stuck answers rescued 11/22 | fires in thinking 4 | fires early in good answers 14/21 | next token is 'boxed' 3/11; others ['\n', 'begin', 'frac', 'sqrt'] | median answer tokens before firing 610
+  b=27 train: stuck answers rescued 9/19 | fires in thinking 8 | fires early in good answers 15/18
+  b=27 test: stuck answers rescued 9/22 | fires in thinking 11 | fires early in good answers 18/21 | next token is 'boxed' 1/9; others ['\n', 'begin', 'ld', 'sqrt'] | median answer tokens before firing 362
+
+## box_pre0.3 |v|=0.0459
+  b=10 train: stuck answers rescued 11/19 | fires in thinking 2 | fires early in good answers 12/18
+  b=10 test: stuck answers rescued 6/22 | fires in thinking 0 | fires early in good answers 11/21 | next token is 'boxed' 4/6; others ['\n'] | median answer tokens before firing 557
+  b=14 train: stuck answers rescued 16/19 | fires in thinking 2 | fires early in good answers 13/18
+  b=14 test: stuck answers rescued 9/22 | fires in thinking 0 | fires early in good answers 15/21 | next token is 'boxed' 4/9; others ['\n', 'frac', 'text'] | median answer tokens before firing 369
+  b=18 train: stuck answers rescued 16/19 | fires in thinking 2 | fires early in good answers 15/18
+  b=18 test: stuck answers rescued 12/22 | fires in thinking 1 | fires early in good answers 18/21 | next token is 'boxed' 3/12; others ['\n', '[\\', 'begin', 'frac'] | median answer tokens before firing 311
+  b=22 train: stuck answers rescued 16/19 | fires in thinking 3 | fires early in good answers 15/18
+  b=22 test: stuck answers rescued 12/22 | fires in thinking 4 | fires early in good answers 18/21 | next token is 'boxed' 4/12; others ['\n', '[\\', 'begin'] | median answer tokens before firing 146
+  b=27 train: stuck answers rescued 15/19 | fires in thinking 4 | fires early in good answers 18/18
+  b=27 test: stuck answers rescued 15/22 | fires in thinking 6 | fires early in good answers 19/21 | next token is 'boxed' 6/15; others ['\n', 'begin', 'sum'] | median answer tokens before firing 1

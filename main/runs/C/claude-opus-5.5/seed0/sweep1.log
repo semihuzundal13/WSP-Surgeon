@@ -1,0 +1,194 @@
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:  23%|##3       | 75/320 [00:00<00:00, 680.12it/s]Loading weights:  45%|####5     | 144/320 [00:00<00:00, 547.68it/s]Loading weights:  63%|######2   | 201/320 [00:00<00:00, 492.43it/s]Loading weights:  79%|#######8  | 252/320 [00:00<00:00, 490.29it/s]Loading weights:  94%|#########4| 302/320 [00:00<00:00, 470.02it/s]Loading weights: 100%|##########| 320/320 [00:00<00:00, 500.82it/s]
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/fla' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/fla' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/fla' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+loaded with AutoModelForCausalLM (fast kernels)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+C:\Users\Semih\Desktop\Main\itü\2026-2027\MYZ 310E\WSP-Surgeon\main\.venv\Lib\site-packages\triton\knobs.py:524: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+WARNING:math_verify.parser:Timeout is disabled as parsing_timeout is None or <= 0, you must provide                         the logic for timeout interuption yourself to prevent code getting stuck.
+WARNING:math_verify.grader:Timeout is disabled as timeout_seconds is None or <= 0, you must provide                         the logic for timeout interuption yourself to prevent code getting stuck.
+  12/48 problems  acc so far 0.667  hit limit 0.250  (365s)
+  24/48 problems  acc so far 0.583  hit limit 0.375  (736s)
+  36/48 problems  acc so far 0.556  hit limit 0.389  (1108s)
+  48/48 problems  acc so far 0.562  hit limit 0.375  (1471s)
+meandiff:14 design: accuracy 0.583  (n=24)
+  hit token limit (no answer) 0.375   <- target
+  accuracy when finished      0.933
+  mean generated tokens       3030
+meandiff:14 held: accuracy 0.542  (n=24)
+  hit token limit (no answer) 0.375   <- target
+  accuracy when finished      0.867
+  mean generated tokens       3196
+   own00 True 1639 closed@ 555 n_close 2 14 | 14
+   own01 True 2647 closed@ 1691 n_close 2 30 | 30
+   own02 True 3361 closed@ 2578 n_close 1 4 | 4
+   own03 True 2385 closed@ 1749 n_close 1 1 | 1
+   own04 False 4096 closed@ 4093 n_close 1 \frac{3}{4} | None
+   own05 True 1667 closed@ 1111 n_close 1 \frac{\sqrt{6}+\sqrt{2}}{4} | \frac{\sqrt{6} + \sqrt{2}}{4}
+   own06 True 2575 closed@ 2073 n_close 1 80 | 80
+   own07 False 1477 closed@ 1087 n_close 1 60 | 140
+   own08 True 3819 closed@ 3027 n_close 1 84 | 84
+   own09 False 4096 closed@ 3356 n_close 1 157 | None
+   own10 True 1531 closed@ 1149 n_close 1 13 | 13
+   own11 False 4096 closed@ None n_close 0 \frac{16}{3} | None
+   own12 True 1277 closed@ 931 n_close 1 3 | 3
+   own13 True 3484 closed@ 2762 n_close 1 5 | 5
+   own14 False 4096 closed@ 2060 n_close 1 15 | None
+   own15 True 3866 closed@ 3220 n_close 1 8 | 8
+   own16 True 958 closed@ 606 n_close 1 \frac{4}{11} | \frac{4}{11}
+   own17 True 2736 closed@ 2164 n_close 1 5 | 5
+   own18 True 2427 closed@ 1720 n_close 1 \frac{10}{11} | \frac{10}{11}
+   own19 False 4096 closed@ 2529 n_close 2 \sqrt{5} | None
+   own20 False 4096 closed@ None n_close 0 81 | None
+   own21 False 4096 closed@ 4012 n_close 1 80 | None
+   own22 False 4096 closed@ None n_close 0 16 | None
+   own23 False 4096 closed@ 988 n_close 19 4\sqrt{3} | 
+   own24 False 2901 closed@ 2039 n_close 1 53 | 52
+   own25 False 4096 closed@ 651 n_close 14 80 | None
+   own26 True 3261 closed@ 2536 n_close 1 8 | 8
+   own27 False 4096 closed@ 763 n_close 1 \frac{36}{5} | 
+   own28 False 4096 closed@ None n_close 0 -1 | 
+   own29 False 4096 closed@ 4060 n_close 1 509 | None
+   own30 False 4096 closed@ None n_close 0 \frac{5}{16} | None
+   own31 True 1759 closed@ 1248 n_close 1 147 | 147
+   own32 True 3631 closed@ 3166 n_close 1 36 | 36
+   own33 True 2735 closed@ 1428 n_close 1 4 | 4
+   own34 True 2236 closed@ 1516 n_close 1 91 | 91
+   own35 True 3027 closed@ 2336 n_close 1 31 | 31
+   own36 False 4096 closed@ 743 n_close 29 30 | None
+   own37 True 2159 closed@ 1387 n_close 1 2+\sqrt{3} | 2 + \sqrt{3}
+   own38 False 4096 closed@ None n_close 0 36 | None
+   own39 False 4096 closed@ 3753 n_close 1 3 | None
+   own40 True 1759 closed@ 1479 n_close 1 7 | 7
+   own41 True 2707 closed@ 2256 n_close 1 \frac{24}{25} | \frac{24}{25}
+   own42 True 2875 closed@ 2502 n_close 1 13 | 13
+   own43 False 3868 closed@ 1328 n_close 2 \frac{8}{15} | 1
+   own44 True 2546 closed@ 2001 n_close 1 160 | 160
+   own45 True 2561 closed@ 1939 n_close 1 \frac{4}{9} | \frac{4}{9}
+   own46 False 4096 closed@ None n_close 0 31 | None
+   own47 True 1815 closed@ 1335 n_close 1 \frac{16}{3} | \frac{16}{3}
+  12/48 problems  acc so far 0.833  hit limit 0.167  (348s)
+  24/48 problems  acc so far 0.625  hit limit 0.375  (700s)
+  36/48 problems  acc so far 0.556  hit limit 0.444  (1064s)
+  48/48 problems  acc so far 0.562  hit limit 0.417  (1412s)
+meandiff:20 design: accuracy 0.625  (n=24)
+  hit token limit (no answer) 0.375   <- target
+  accuracy when finished      0.933
+  mean generated tokens       2997
+meandiff:20 held: accuracy 0.500  (n=24)
+  hit token limit (no answer) 0.458   <- target
+  accuracy when finished      0.923
+  mean generated tokens       3057
+   own00 True 4096 closed@ 523 n_close 2 14 | 14
+   own01 True 2100 closed@ 1549 n_close 1 30 | 30
+   own02 True 2811 closed@ 2096 n_close 1 4 | 4
+   own03 True 2222 closed@ 1652 n_close 1 1 | 1
+   own04 True 3787 closed@ 2937 n_close 1 \frac{3}{4} | \frac{3}{4}
+   own05 True 1959 closed@ 1055 n_close 1 \frac{\sqrt{6}+\sqrt{2}}{4} | \frac{\sqrt{6} + \sqrt{2}}{4}
+   own06 True 2495 closed@ 2066 n_close 1 80 | 80
+   own07 False 1381 closed@ 687 n_close 1 60 | 140
+   own08 True 3707 closed@ 2865 n_close 1 84 | 84
+   own09 False 4096 closed@ 1371 n_close 2725 157 | None
+   own10 True 1520 closed@ 1149 n_close 1 13 | 13
+   own11 True 2716 closed@ 2176 n_close 1 \frac{16}{3} | \frac{16}{3}
+   own12 True 1277 closed@ 931 n_close 1 3 | 3
+   own13 True 3176 closed@ 2588 n_close 1 5 | 5
+   own14 False 4096 closed@ 1898 n_close 1 15 | None
+   own15 False 4096 closed@ 1451 n_close 2645 8 | None
+   own16 True 860 closed@ 531 n_close 1 \frac{4}{11} | \frac{4}{11}
+   own17 True 2660 closed@ 2118 n_close 1 5 | 5
+   own18 True 2389 closed@ 1650 n_close 1 \frac{10}{11} | \frac{10}{11}
+   own19 False 4096 closed@ 2409 n_close 627 \sqrt{5} | None
+   own20 False 4096 closed@ 3976 n_close 1 81 | None
+   own21 False 4096 closed@ 3991 n_close 1 80 | None
+   own22 False 4096 closed@ None n_close 0 16 | None
+   own23 False 4096 closed@ 918 n_close 231 4\sqrt{3} | 
+   own24 False 4096 closed@ 1154 n_close 1 53 | None
+   own25 False 4096 closed@ 564 n_close 91 80 | None
+   own26 False 4096 closed@ 2452 n_close 2 8 | None
+   own27 False 4096 closed@ 749 n_close 115 \frac{36}{5} | None
+   own28 False 4096 closed@ None n_close 0 -1 | 
+   own29 False 4096 closed@ 3411 n_close 685 509 | None
+   own30 True 3007 closed@ 1127 n_close 3 \frac{5}{16} | \frac{5}{16}
+   own31 True 1233 closed@ 964 n_close 1 147 | 147
+   own32 True 3586 closed@ 2929 n_close 1 36 | 36
+   own33 True 2470 closed@ 1346 n_close 1 4 | 4
+   own34 True 2059 closed@ 1435 n_close 1 91 | 91
+   own35 False 4096 closed@ 1356 n_close 448 31 | None
+   own36 False 4096 closed@ 641 n_close 66 30 | None
+   own37 True 3154 closed@ 1273 n_close 3 2+\sqrt{3} | 2 + \sqrt{3}
+   own38 False 4096 closed@ None n_close 0 36 | None
+   own39 False 4096 closed@ 3225 n_close 1 3 | None
+   own40 True 1420 closed@ 1192 n_close 1 7 | 7
+   own41 True 2662 closed@ 2256 n_close 1 \frac{24}{25} | \frac{24}{25}
+   own42 True 1311 closed@ 863 n_close 1 13 | 13
+   own43 False 1537 closed@ 968 n_close 1 \frac{8}{15} | 1
+   own44 True 2449 closed@ 1985 n_close 1 160 | 160
+   own45 True 1743 closed@ 1179 n_close 1 \frac{4}{9} | \frac{4}{9}
+   own46 False 4096 closed@ None n_close 0 31 | None
+   own47 True 1682 closed@ 1115 n_close 1 \frac{16}{3} | \frac{16}{3}

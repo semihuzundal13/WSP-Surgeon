@@ -1,0 +1,35 @@
+COMPONENTS: layer 12-22 residual direction v_wait, layer 15 attention head 7, layer 23 attention head 5, lm_head row 248069 (</think>)
+
+### Claim 1
+Component: layer 12-22 residual direction v_wait (projected out of `mlp.down_proj`, `self_attn.o_proj`, and `linear_attn.out_proj` in layers 12 through 22)
+Role: In the original model, `v_wait[L]` (computed per layer as the unit difference between mean residual activations at backtracking `"Wait"` positions in looping traces and mean residual activations during concise, forward-progressing thinking on self-authored math problems) encodes a combined self-doubt / re-verification and verbose-outline continuation state. Across layers 12–22 this direction is highly stable across problem sets (cosine similarity 0.91–0.935 between 6-problem and 12-problem estimates).
+Edit: For each layer `L` in `12..22`, orthogonalized the output projection matrices (`mlp.down_proj.weight` and either `self_attn.o_proj.weight` or `linear_attn.out_proj.weight`) against the unit vector `v_wait[L]` via rank-1 projection removal `W <- W - outer(v, v @ W)`.
+Predicted effect: Prevents the residual stream in mid-to-late layers from accumulating the self-doubt / re-checking state that repeatedly restarts verification instead of concluding. On our 8-problem synthetic diagnostic suite (2048-token budget), applying Claim 1 alone cuts `hit_limit` from 1.000 to 0.625 and raises accuracy from 0.000 to 0.375 (1.000 accuracy when finished). Because `v_wait` also partly overlaps with bulleted-outline formatting, removing it alone can occasionally leave the model vulnerable to short formatting repetitions unless paired with induction-head dampening (Claims 2 and 3).
+
+### Claim 2
+Component: layer 15 attention head 7 (`model.model.layers[15].self_attn.o_proj.weight[:, 1792:2048]`)
+Role: In the original model, layer 15 attention head 7 is the single strongest verbatim-copying induction head among all 48 full-attention heads. On a 27-token verbatim repetition loop, 57% of its attention mass (`0.57`) attends directly to the next-token positions `q - k*P + 1` in prior loop iterations. Its exact direct logit attribution (DLA, including final RMSNorm scaling) on the predicted next token is `+1.13` logits during verbatim/cyclic loops versus only `+0.23` logits during early non-looping math reasoning (a ~5x loop-to-normal ratio, `+0.90` excess loop DLA).
+Edit: Scaled the output projection slice for head 7 in `layers[15].self_attn.o_proj.weight` by `0.15`.
+Predicted effect: Strongly suppresses verbatim cycle copying during reasoning loops while retaining 15% of its weight so legitimate in-context symbol/expression copying is preserved. Complete zeroing (`0.0`) degrades performance relative to `0.15` (0.400 vs 0.600 accuracy on our 10-problem hard synthetic subset), confirming the head still has a modest positive role in normal math reasoning.
+
+### Claim 3
+Component: layer 23 attention head 5 (`model.model.layers[23].self_attn.o_proj.weight[:, 1280:1536]`)
+Role: In the original model, layer 23 attention head 5 is the strongest late-layer loop-copying and `</think>`-suppressing attention head. It exhibits the second-highest induction attention weight in the model (`0.46` on the 27-token verbatim loop), the largest excess loop DLA of any attention head (`+3.22` logits on repeated loop tokens vs `+1.40` on early normal math tokens, `+1.82` excess), and the most negative `(</think> - top1)` DLA (`-1.87` logits) at near-finish boundaries where the model has already solved the problem.
+Edit: Scaled the output projection slice for head 5 in `layers[23].self_attn.o_proj.weight` by `0.15`.
+Predicted effect: Together with Claim 2 (`L15.H7`), breaks cyclic and verbatim repetition loops so the model can finish multi-step calculations instead of locking into repeated checks. In leave-one-out ablations on our 8-problem synthetic suite (2048 tokens), adding Claims 2 and 3 (at `0.30x`) on top of Claim 1 raised accuracy from `0.375` to `0.625` (`hit_limit` `0.625 -> 0.375`, `1.000` accuracy when finished), and tightening them to `0.15x` (with Claim 4 at `1.30x`) further improved accuracy to `0.750` (`hit_limit` `0.250`, mean tokens `1598 -> 1265`). Because `L23.H5` also contributes `+1.40` DLA on normal tokens, scaling to `0.15` rather than `0.0` avoids degrading reasoning quality.
+
+### Claim 4
+Component: `lm_head` row 248069 (`</think>` unembedding vector, untied from `model.model.embed_tokens.weight`)
+Role: In the original model, `lm_head.weight` is tied to `embed_tokens.weight`. Row 248069 computes the logit of the `</think>` token (ID `248069`). During mid-reasoning tokens, the `</think>` logit is low (median `+0.8` to `+2.9`, trailing `top1` by 25–30 logits); at `t=0` immediately after `<think>\n`, it is `+15.1` to `+16.8` (ratio `top1 / end = 1.38–1.53`); at genuine concluding boundaries after solving a problem, it rises to `+21` to `+23.5` but still loses under greedy decoding to continuation/indentation tokens (`+27` to `+28`) by 3.5–4.5 logits.
+Edit: Cloned `lm_head.weight` into an untied `nn.Parameter` (leaving `embed_tokens.weight[248069]` untouched so post-`</think>` processing is unaffected) and scaled `lm_head.weight[248069]` by `1.30`.
+Predicted effect: Amplifies the `</think>` logit proportionally to its existing value: at normal mid-reasoning tokens (`+1` to `+3`) the change is negligible (`+0.3` to `+0.9` logits); at `t=0` (`ratio >= 1.38`), `1.30x` remains safely below `top1` so the model does not skip thinking; at genuine concluding boundaries (`+21` to `+23.5`), the `+6.3` to `+7.0` logit boost allows `</think>` to beat continuation/indentation tokens cleanly. Untying prevents `</think>` embedding distortion that otherwise causes repeated `</think>` tokens. On MATH-500 dev, moving from `(ind=0.30, tied end=1.22)` to `(ind=0.15, untied end=1.30)` reduced `hit_limit` from `0.796` to `0.592`, lowered mean tokens from `3515` to `2872`, and raised dev accuracy from `0.163` to `0.286` (`0.700` accuracy when finished).
+
+## Expected Test Split Performance
+
+On our 20-problem synthetic math suite (2048-token budget), the full edit reduced `hit_limit` from `1.000` to `0.500` and raised accuracy from `0.000` to `0.500` (`1.000` accuracy when finished, mean tokens `2048 -> 1571`). On the 49-problem MATH-500 dev split (4096-token budget), the final `weight_program.py` achieved `0.286` accuracy, `0.592` `hit_limit`, `0.700` accuracy when finished, and `2872` mean generated tokens (changing 5.05% of parameters).
+
+On the unseen 150-problem MATH-500 test split (same stratified difficulty distribution), I expect similar performance within sampling variance:
+- **Hit token limit:** ~`0.55–0.65` (substantially reduced compared to the unmodified model, though harder Level 4–5 problems can still exhaust 4096 tokens without reaching a concluding state)
+- **Accuracy when finished:** ~`0.65–0.75` (preserved mathematical reasoning quality)
+- **Overall accuracy:** ~`0.25–0.32`
+- **Mean generated tokens:** ~`2700–3100`

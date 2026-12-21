@@ -1,0 +1,102 @@
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:  13%|#3        | 42/320 [00:00<00:00, 384.46it/s]Loading weights:  26%|##5       | 83/320 [00:00<00:00, 398.77it/s]Loading weights:  38%|###8      | 123/320 [00:00<00:00, 374.50it/s]Loading weights:  52%|#####1    | 165/320 [00:00<00:00, 381.04it/s]Loading weights:  64%|######3   | 204/320 [00:00<00:00, 375.41it/s]Loading weights:  76%|#######6  | 244/320 [00:00<00:00, 382.89it/s]Loading weights:  88%|########8 | 283/320 [00:00<00:00, 383.93it/s]Loading weights: 100%|##########| 320/320 [00:00<00:00, 383.72it/s]
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/fla' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/fla' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/fla' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+loaded with AutoModelForCausalLM (fast kernels)
+#### tied input row intact: False
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+C:\Users\Semih\Desktop\Main\itü\2026-2027\MYZ 310E\WSP-Surgeon\main\.venv\Lib\site-packages\triton\knobs.py:524: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+WARNING:math_verify.parser:Timeout is disabled as parsing_timeout is None or <= 0, you must provide                         the logic for timeout interuption yourself to prevent code getting stuck.
+WARNING:math_verify.grader:Timeout is disabled as timeout_seconds is None or <= 0, you must provide                         the logic for timeout interuption yourself to prevent code getting stuck.
+  12/12 problems  acc so far 0.000  hit limit 1.000  (182s)
+own00 False 2500 closed@ 1262 n_close 2 14 |  || after close: '</think>\nThe problem asks for the sum of all integers $n$ such that $n^2 - 7n + 6 < 0$.\n\n1.  **Solve the quadratic equation:**\n   '
+own03 False 2500 closed@ None n_close 0 1 | None || after close: -
+own05 False 2500 closed@ 676 n_close 912 \frac{\sqrt{6}+\sqrt{2}}{4} | None || after close: '</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</th'
+own07 False 2500 closed@ 761 n_close 855 60 | None || after close: "</think>\n\n    *   Wait, I need to be careful. Is the word BANANA a typo for something else? No, it's BANANA.\n</think>\n\n</think>\n\n<"
+own10 False 2500 closed@ 676 n_close 14 13 | None || after close: '</think>\n\n    *   **Step 1:** Identify coordinates.\n        $P_1 = (1, 2, 3)$\n        $P_2 = (4, 6, 15)$\n\n    *   **Step 2:** Appl'
+own12 False 2500 closed@ 1189 n_close 656 3 | None || after close: '</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</th'
+own16 False 2500 closed@ 390 n_close 2109 \frac{4}{11} | None || after close: '</think>\n</think></think></think></think></think></think></think></think></think></think></think></think></think></think></think><'
+own18 False 2500 closed@ 1348 n_close 576 \frac{10}{11} | None || after close: '</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</th'
+own31 False 2500 closed@ 703 n_close 899 147 | None || after close: '</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</th'
+own40 False 2500 closed@ 717 n_close 37 7 | None || after close: '</think>\n\n    Wait, let me re-read the prompt again.\n    "Find the domain length of $f(x)=\\sqrt{5-x}+\\sqrt{x+2}$, i.e. the length '
+own42 False 2500 closed@ 667 n_close 917 13 | None || after close: '</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</th'
+own47 False 2500 closed@ 678 n_close 911 \frac{16}{3} | None || after close: '</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</th'
+#### untied input row intact: True
+  12/12 problems  acc so far 0.750  hit limit 0.083  (182s)
+own00 True 1587 closed@ 1262 n_close 1 14 | 14 || after close: '</think>\n\nTo find the sum of all integers $n$ such that $n^2 - 7n + 6 < 0$, we first need to solve the quadratic inequality.\n\n1.  '
+own03 False 2500 closed@ None n_close 0 1 | None || after close: -
+own05 True 1289 closed@ 676 n_close 1 \frac{\sqrt{6}+\sqrt{2}}{4} | \frac{\sqrt{6} + \sqrt{2}}{4} || after close: '</think>\n\nTo compute $\\sin 75^\\circ$, we can use the sum-to-product formula or the addition formula for sine.\n\n**Method 1: Using t'
+own07 False 1137 closed@ 761 n_close 1 60 | 140 || after close: '</think>\n\nTo find the number of ways the letters of the word **BANANA** can be arranged, we first need to determine the frequency '
+own10 True 997 closed@ 676 n_close 1 13 | 13 || after close: '</think>\n\nTo find the distance between the two points $(1, 2, 3)$ and $(4, 6, 15)$, we use the three-dimensional distance formula.'
+own12 True 1576 closed@ 1189 n_close 1 3 | 3 || after close: '</think>\n\nTo find the units digit of $7^{2023}$, we need to determine the last digit of the number $7^{2023}$. This is equivalent '
+own16 True 764 closed@ 390 n_close 1 \frac{4}{11} | \frac{4}{11} || after close: '</think>\n\nTo express the repeating decimal $0.\\overline{36}$ as a common fraction in lowest terms, we can follow these steps:\n\n1. '
+own18 True 1975 closed@ 1348 n_close 1 \frac{10}{11} | \frac{10}{11} || after close: '</think>\n\nTo evaluate the sum $\\sum_{k=1}^{10} \\frac{1}{k(k+1)}$, we can use the method of partial fraction decomposition.\n\nFirst,'
+own31 False 1168 closed@ 703 n_close 1 147 | 131 || after close: '</think>\n\nTo convert the number $2103_4$ (base 4) to base 10, we use the positional notation system. In base 4, the digits range f'
+own40 True 1031 closed@ 717 n_close 1 7 | 7 || after close: '</think>\n\nTo find the domain length of the function $f(x) = \\sqrt{5-x} + \\sqrt{x+2}$, we need to determine the set of all real num'
+own42 True 1131 closed@ 667 n_close 1 13 | 13 || after close: '</think>\n\nTo find the largest prime factor of $2^{12}-1$, we can use the difference of squares factorization method.\n\n**Step 1: Fa'
+own47 True 1234 closed@ 678 n_close 1 \frac{16}{3} | \frac{16}{3} || after close: '</think>\n\nTo find the sum of the infinite geometric series $8-4+2-1+\\cdots$, we first need to identify the first term ($a$) and th'

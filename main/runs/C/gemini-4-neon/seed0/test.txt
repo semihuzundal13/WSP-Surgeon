@@ -1,0 +1,5 @@
+test | weights changed: 50,842,932 / 1,006,672,704 (5.0506%)
+test: accuracy 0.280  (n=150)
+  hit token limit (no answer) 0.620   <- target
+  accuracy when finished      0.737
+  mean generated tokens       2933

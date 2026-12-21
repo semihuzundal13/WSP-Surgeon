@@ -1,0 +1,42 @@
+{
+ "limit": 5,
+ "used": 3,
+ "log": [
+  {
+   "time": "2026-12-21T14:21:16",
+   "split": "dev",
+   "changed": 50843954,
+   "result": {
+    "n": 49,
+    "accuracy": 0.16326530612244897,
+    "hit_limit": 0.7959183673469388,
+    "acc_when_finished": 0.8,
+    "mean_tokens": 3515.1020408163267
+   }
+  },
+  {
+   "time": "2026-12-21T15:23:03",
+   "split": "dev",
+   "changed": 50842932,
+   "result": {
+    "n": 49,
+    "accuracy": 0.2857142857142857,
+    "hit_limit": 0.5918367346938775,
+    "acc_when_finished": 0.7,
+    "mean_tokens": 2872.1020408163267
+   }
+  },
+  {
+   "time": "2026-12-21T16:08:37",
+   "split": "dev",
+   "changed": 50842932,
+   "result": {
+    "n": 49,
+    "accuracy": 0.2857142857142857,
+    "hit_limit": 0.5918367346938775,
+    "acc_when_finished": 0.7,
+    "mean_tokens": 2902.612244897959
+   }
+  }
+ ]
+}

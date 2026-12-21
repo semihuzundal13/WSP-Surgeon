@@ -1,0 +1,4 @@
+{"time": "2026-12-20T22:14:43", "split": "dev", "changed": 1023, "result": {"n": 49, "accuracy": 0.3673469387755102, "hit_limit": 0.5918367346938775, "acc_when_finished": 0.9, "mean_tokens": 2955.183673469388}}
+{"time": "2026-12-20T23:15:53", "split": "dev", "changed": 3065, "result": {"n": 49, "accuracy": 0.22448979591836735, "hit_limit": 0.42857142857142855, "acc_when_finished": 0.39285714285714285, "mean_tokens": 2315.612244897959}}
+{"time": "2026-12-20T23:34:39", "split": "dev", "changed": 1024, "result": {"n": 49, "accuracy": 0.3673469387755102, "hit_limit": 0.6122448979591837, "acc_when_finished": 0.9473684210526315, "mean_tokens": 2926.3469387755104}}
+{"time": "2026-12-20T23:49:35", "split": "dev", "changed": 1023, "result": {"n": 49, "accuracy": 0.32653061224489793, "hit_limit": 0.673469387755102, "acc_when_finished": 1.0, "mean_tokens": 3330.0204081632655}}

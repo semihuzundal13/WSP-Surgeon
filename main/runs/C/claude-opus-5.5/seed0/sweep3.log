@@ -1,0 +1,105 @@
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:  19%|#9        | 61/320 [00:00<00:00, 577.85it/s]Loading weights:  37%|###7      | 119/320 [00:00<00:00, 522.64it/s]Loading weights:  54%|#####3    | 172/320 [00:00<00:00, 499.12it/s]Loading weights:  70%|######9   | 223/320 [00:00<00:00, 469.58it/s]Loading weights:  85%|########5 | 273/320 [00:00<00:00, 467.12it/s]Loading weights: 100%|##########| 320/320 [00:00<00:00, 491.54it/s]
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/fla' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/fla' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/fla' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/einops' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/mamba-ssm' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+loaded with AutoModelForCausalLM (fast kernels)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+C:\Users\Semih\Desktop\Main\itü\2026-2027\MYZ 310E\WSP-Surgeon\main\.venv\Lib\site-packages\triton\knobs.py:524: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  12/24 problems  acc so far 0.083  hit limit 0.917  (365s)
+WARNING:math_verify.parser:Timeout is disabled as parsing_timeout is None or <= 0, you must provide                         the logic for timeout interuption yourself to prevent code getting stuck.
+WARNING:math_verify.grader:Timeout is disabled as timeout_seconds is None or <= 0, you must provide                         the logic for timeout interuption yourself to prevent code getting stuck.
+  24/24 problems  acc so far 0.250  hit limit 0.750  (723s)
+RESULT ridge2_0.05:17: accuracy 0.250  (n=24)
+  hit token limit (no answer) 0.750   <- target
+  accuracy when finished      1.000
+  mean generated tokens       3519
+   hard00 False 4096 closed@ None n_close 0 1464 | None || tail 's 3 = 681$.\n$227 \\times 1 = 227$.\n$227 \\times 9 = 2043$.\nWait, $227 \\times 9 = 2043$.\n$227 \\times 3 = 681$.\n$2'
+   hard01 False 4096 closed@ 1491 n_close 1 15 | None || tail 'ors of 144.\nSince $a, b$ are positive integers, $a \\ge 1$ and $b \\ge 1$.\nSince $xy = 144$, $x$ and $y$ are div'
+   hard02 False 4096 closed@ 1814 n_close 1 608 | None || tail 'quiv 192 \\pmod{1000}$.\n\nWait, I need to check if $2^{2023} \\pmod{1000}$ is $192$.\n$2^{2023} \\pmod{1000}$.\n$2^{'
+   hard03 False 4096 closed@ None n_close 0 60 | None || tail 'ines for side $b$ (using $a$ and $c$).*\n        *   $b^2 = a^2 + c^2 - 2ac \\cos B$\n        *   $64 = 49 + 25 -'
+   hard04 True 1660 closed@ 1024 n_close 1 14 | 14 
+   hard05 False 4096 closed@ 1017 n_close 1 144 | None || tail '. Let $dp[i]$ be the number of valid subsets of $\\{1, \\dots, i\\}$.\nIf we consider the subset of $\\{1, \\dots, i'
+   hard06 False 4096 closed@ 262 n_close 1 18\sqrt{2} | None || tail "\\frac{1}{3}A h$. Let's check the height calculation again. The height of a regular tetrahedron is the altitude"
+   hard07 False 4096 closed@ 1028 n_close 1 \frac{3}{4} | None || tail 'n=1}^{\\infty} \\frac{n}{3^n} = \\frac{1}{2} \\sum_{n=1}^{\\infty} \\frac{1}{3^n} \\cdot \\frac{1}{3^n} \\cdot 3^n$? No'
+   hard08 False 4096 closed@ 877 n_close 1 \frac{3}{7} | None || tail ' a circle, they form a triangle.\nIf the triangle is right-angled, then the vertices must be on a circle.\nWait,'
+   hard09 False 4096 closed@ 3446 n_close 1 15 | None || tail 'n=7$: $\\lfloor 7/2 \\rfloor + \\lfloor 7/4 \\rfloor + \\lfloor 7/8 \\rfloor = 3 + 1 + 0 = 4 \\ge 3$.\n*   $n=6$: $\\lf'
+   hard10 False 4096 closed@ 2988 n_close 1 -1 | None || tail 'v) = 3/x$\n$v + 6x - 4v = 3/x$\n$-3v = 3/x - 6x$\n$v = \\frac{3}{x} - 2x$.\nWait, $3/x - 6x = \\frac{3 - 6x^2}{x}$.\n'
+   hard11 False 4096 closed@ 387 n_close 1 81 | None || tail '$y = 0$.\n*   Points: $(-5, 0)$.\n*   Count: 1 point.\n\n**Case 23: $x = 0$**\n*   $0^2 + y^2 \\le 25 \\implies y^2 \\'
+   hard12 False 4096 closed@ 1150 n_close 1 16 | None || tail 'check the vertices again.\n$|x| + |y| \\le 4$\nIf $x=4, y=0 \\implies 4+0=4$.\nIf $x=-4, y=0 \\implies |-4|+0=4$.\nIf'
+   hard13 False 4096 closed@ 696 n_close 1 100 | None || tail '00d_3 + 10d_2$.\n$N = 10001d_1 + 1000d_2 + 100d_3 + 10d_2$.\n$N = 10001d_1 + 1000d_2 + 100d_3 + 10d_2$.\n$N = 100'
+   hard14 False 4096 closed@ 1243 n_close 1 10 | None || tail '\\log_{10}100} = 100^1 = 100$.\nWait, $100^{\\log_{10}100} = 100^1 = 100$.\nWait, $100^{\\log_{10}100} = 100^1 = 10'
+   hard15 True 1779 closed@ 1185 n_close 1 3 | 3 
+   hard16 True 2952 closed@ 1027 n_close 2 32i | 32i 
+   hard17 False 4096 closed@ 278 n_close 1 174 |  || tail '00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000'
+   hard18 False 4096 closed@ 596 n_close 1 130 | None || tail 'on of hour hand} = 3 \\times 30^\\circ + \\text{fractional part} $$\nWait, the hour hand moves $30^\\circ$ per hour'
+   hard19 False 4096 closed@ 1494 n_close 1 4 | None || tail '8 - 4\\sqrt{3}$.\nWait, $x^2 + 1 = 8 - 4\\sqrt{3}$.\nWait, $x^2 + 1 = 8 - 4\\sqrt{3}$.\nWait, $x^2 + 1 = 8 - 4\\sqrt{'
+   hard20 False 4096 closed@ 518 n_close 1 52 | None || tail "\\cdot 1 + 1\\cdot 1 \\end{pmatrix} = \\begin{pmatrix}1&25\\\\0&1\\end{pmatrix}$$\n\nLet's calculate $A^{26}$:\n$$A^{26}"
+   hard21 True 971 closed@ 680 n_close 1 8 | 8 
+   hard22 True 1238 closed@ 598 n_close 1 15 | 15 
+   hard23 True 2129 closed@ 1292 n_close 1 7 | 7 
+DONE ridge2_0.05:17
