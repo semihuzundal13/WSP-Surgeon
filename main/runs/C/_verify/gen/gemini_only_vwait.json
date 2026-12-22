@@ -1,0 +1,460 @@
+{
+ "n": 49,
+ "accuracy": 0.14285714285714285,
+ "hit_limit": 0.8367346938775511,
+ "acc_when_finished": 0.875,
+ "mean_tokens": 3634.6530612244896,
+ "wait_per_1k": 0.0,
+ "records": [
+  {
+   "id": "test/intermediate_algebra/1994.json",
+   "level": 5,
+   "gold": "p - q",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/intermediate_algebra/1197.json",
+   "level": 5,
+   "gold": "\\frac{3}{56}",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/intermediate_algebra/1388.json",
+   "level": 5,
+   "gold": "1,-2",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/algebra/1072.json",
+   "level": 4,
+   "gold": "\\frac{243}{625}",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/geometry/627.json",
+   "level": 4,
+   "gold": "17",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/number_theory/1055.json",
+   "level": 5,
+   "gold": "203",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/prealgebra/1247.json",
+   "level": 2,
+   "gold": "5",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/intermediate_algebra/956.json",
+   "level": 5,
+   "gold": "(6,31,-1)",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/geometry/456.json",
+   "level": 2,
+   "gold": "3",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/intermediate_algebra/2046.json",
+   "level": 2,
+   "gold": "2",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/geometry/353.json",
+   "level": 4,
+   "gold": "\\sqrt{5}",
+   "pred": "\\sqrt{5}",
+   "correct": true,
+   "tokens": 1118,
+   "hit_limit": false
+  },
+  {
+   "id": "test/algebra/567.json",
+   "level": 1,
+   "gold": "1",
+   "pred": "1",
+   "correct": true,
+   "tokens": 1311,
+   "hit_limit": false
+  },
+  {
+   "id": "test/algebra/873.json",
+   "level": 4,
+   "gold": "33",
+   "pred": "-1",
+   "correct": false,
+   "tokens": 1393,
+   "hit_limit": false
+  },
+  {
+   "id": "test/intermediate_algebra/662.json",
+   "level": 5,
+   "gold": "1 \\pm \\sqrt{19}",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/intermediate_algebra/515.json",
+   "level": 2,
+   "gold": "\\frac43",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/number_theory/914.json",
+   "level": 2,
+   "gold": "9",
+   "pred": "",
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/intermediate_algebra/1898.json",
+   "level": 3,
+   "gold": "-5",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/algebra/2251.json",
+   "level": 2,
+   "gold": "3",
+   "pred": "3",
+   "correct": true,
+   "tokens": 926,
+   "hit_limit": false
+  },
+  {
+   "id": "test/intermediate_algebra/232.json",
+   "level": 5,
+   "gold": "81",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/number_theory/847.json",
+   "level": 3,
+   "gold": "4210_{5}",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/number_theory/753.json",
+   "level": 4,
+   "gold": "13",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/prealgebra/1297.json",
+   "level": 5,
+   "gold": "9",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/intermediate_algebra/2022.json",
+   "level": 5,
+   "gold": "64",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/algebra/1275.json",
+   "level": 3,
+   "gold": "\\frac{\\sqrt{3}}{3}",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/algebra/2199.json",
+   "level": 1,
+   "gold": "7",
+   "pred": "7",
+   "correct": true,
+   "tokens": 900,
+   "hit_limit": false
+  },
+  {
+   "id": "test/counting_and_probability/508.json",
+   "level": 3,
+   "gold": "10,\\!080",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/number_theory/234.json",
+   "level": 2,
+   "gold": "16",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/intermediate_algebra/102.json",
+   "level": 4,
+   "gold": "2",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/counting_and_probability/282.json",
+   "level": 4,
+   "gold": "\\frac{1}{2}",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/precalculus/190.json",
+   "level": 4,
+   "gold": "\\frac{9}{256}",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/algebra/2159.json",
+   "level": 3,
+   "gold": "11",
+   "pred": "",
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/intermediate_algebra/1837.json",
+   "level": 3,
+   "gold": "34",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/geometry/483.json",
+   "level": 4,
+   "gold": "15",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/algebra/2551.json",
+   "level": 1,
+   "gold": "10",
+   "pred": "",
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/algebra/2735.json",
+   "level": 2,
+   "gold": "\\frac{11+9a}{20}",
+   "pred": "",
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/algebra/425.json",
+   "level": 3,
+   "gold": "-128",
+   "pred": "-128",
+   "correct": true,
+   "tokens": 823,
+   "hit_limit": false
+  },
+  {
+   "id": "test/number_theory/483.json",
+   "level": 4,
+   "gold": "3",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/counting_and_probability/14.json",
+   "level": 1,
+   "gold": "\\frac14",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/algebra/1031.json",
+   "level": 5,
+   "gold": "\\frac{11}{2}",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/algebra/853.json",
+   "level": 5,
+   "gold": "12",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/precalculus/902.json",
+   "level": 5,
+   "gold": "\\sqrt{66}",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/prealgebra/1991.json",
+   "level": 4,
+   "gold": "\\text{Navin}",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/precalculus/681.json",
+   "level": 3,
+   "gold": "\\frac{1}{8}",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/intermediate_algebra/834.json",
+   "level": 3,
+   "gold": "9",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/algebra/224.json",
+   "level": 4,
+   "gold": "8",
+   "pred": "8",
+   "correct": true,
+   "tokens": 1651,
+   "hit_limit": false
+  },
+  {
+   "id": "test/precalculus/1252.json",
+   "level": 2,
+   "gold": "1",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/precalculus/356.json",
+   "level": 3,
+   "gold": "y = -2x",
+   "pred": "y = -2x",
+   "correct": true,
+   "tokens": 2040,
+   "hit_limit": false
+  },
+  {
+   "id": "test/intermediate_algebra/1930.json",
+   "level": 5,
+   "gold": "\\frac{1}{4}",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  },
+  {
+   "id": "test/geometry/615.json",
+   "level": 4,
+   "gold": "106^\\circ",
+   "pred": null,
+   "correct": false,
+   "tokens": 4096,
+   "hit_limit": true
+  }
+ ],
+ "snippets": {
+  "test/intermediate_algebra/1994.json": ".\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   .\n   ",
+  "test/intermediate_algebra/1197.json": "k}{5} a_k$? No.\nThe Newton form is $P(x) = \\sum_{k=0}^5 \\binom{x-k}{5} a_k$? No.\nThe Newton form is $P(x) = \\sum_{k=0}^5 \\binom{x-k}{5} a_k$? No.\nThe Newton form is $P(x) = \\sum_{k=0}^5 \\binom{x-k}{5} a_k$? No.\nThe Newton form is $P(x) = \\sum_{k=0}^5 \\binom{x-k}{5} a_k$? No.\nThe Newton form is $P(x) = \\sum_{k=0}^5 \\binom{x-k}{5} a_k$? No.\nThe Newton form is $P(x) = \\sum_{k=0}^5 \\binom{x-k}{5} a_k$",
+  "test/intermediate_algebra/1388.json": "$f(x) = x + \\frac{1}{x}$? No.\n\nLet's try to find a solution of the form $f(x) = x + \\frac{1}{x}$? No.\n\nLet's try to find a solution of the form $f(x) = x + \\frac{1}{x}$? No.\n\nLet's try to find a solution of the form $f(x) = x + \\frac{1}{x}$? No.\n\nLet's try to find a solution of the form $f(x) = x + \\frac{1}{x}$? No.\n\nLet's try to find a solution of the form $f(x) = x + \\frac{1}{x}$? No.\n\nLet's try",
+  "test/algebra/1072.json": "  $a_8 = \\frac{125}{9} \\times \\frac{2187}{5^7}$\n   *   $a_8 = \\frac{125}{9} \\times \\frac{2187}{5^7}$\n   *   $a_8 = \\frac{125}{9} \\times \\frac{2187}{5^7}$\n   *   $a_8 = \\frac{125}{9} \\times \\frac{2187}{5^7}$\n   *   $a_8 = \\frac{125}{9} \\times \\frac{2187}{5^7}$\n   *   $a_8 = \\frac{125}{9} \\times \\frac{2187}{5^7}$\n   *   $a_8 = \\frac{125}{9} \\times \\frac{2187}{5^7}$\n   *   $a_8 = \\frac{125}{9} \\times",
+  "test/geometry/627.json": "$B(6, 8)$, $C(7, 4)$.\n   *   $D(x, y)$.\n   *   $x > 7$.\n\n   *   $A(5, 3)$, $B(6, 8)$, $C(7, 4)$.\n   *   $D(x, y)$.\n   *   $x > 7$.\n\n   *   $A(5, 3)$, $B(6, 8)$, $C(7, 4)$.\n   *   $D(x, y)$.\n   *   $x > 7$.\n\n   *   $A(5, 3)$, $B(6, 8)$, $C(7, 4)$.\n   *   $D(x, y)$.\n   *   $x > 7$.\n\n   *   $A(5, 3)$, $B(6, 8)$, $C(7, 4)$.\n   *   $D(x, y)$.\n   *   $x > 7$.\n\n   *   $A(5, 3)$, $B(6, 8)$, $C(7, 4)$.\n   ",
+  "test/number_theory/1055.json": " new bag.\n   *   $n_{182}$: The number of coins in the new bag.\n   *   $n_{183}$: The number of coins in the new bag.\n   *   $n_{184}$: The number of coins in the new bag.\n   *   $n_{185}$: The number of coins in the new bag.\n   *   $n_{186}$: The number of coins in the new bag.\n   *   $n_{187}$: The number of coins in the new bag.\n   *   $n_{188}$: The number of coins in the new bag.\n   *   $n_{1"
+ },
+ "minutes": 23.872834726174673
+}
