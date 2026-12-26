@@ -1,0 +1,2310 @@
+[
+ {
+  "id": "A1",
+  "patient": "A",
+  "surgeon": "claude-opus-5.5",
+  "type": "role",
+  "claim": "fc1 unit 38 prefers short-sleeved tops: active on 98% of T-shirts, 66% of shirts and 37-49% of pullovers, dresses and coats.",
+  "player": "unit 38",
+  "checks": [
+   {
+    "check": "T-shirt > Shirt > each of Pullover, Dress, Coat (share active)",
+    "op": "order_groups",
+    "src": "A_units",
+    "unit": 38,
+    "groups": [
+     [
+      [
+       "role",
+       "active",
+       "T-shirt"
+      ]
+     ],
+     [
+      [
+       "role",
+       "active",
+       "Shirt"
+      ]
+     ],
+     [
+      [
+       "role",
+       "active",
+       "Pullover"
+      ],
+      [
+       "role",
+       "active",
+       "Dress"
+      ],
+      [
+       "role",
+       "active",
+       "Coat"
+      ]
+     ]
+    ],
+    "core": true
+   },
+   {
+    "check": "active on T-shirts: 0.98",
+    "op": "close",
+    "src": "A_units",
+    "path": [
+     "role",
+     "active",
+     "T-shirt"
+    ],
+    "unit": 38,
+    "claimed": 0.98,
+    "abs_tol": 0.1
+   },
+   {
+    "check": "active on shirts: 0.66",
+    "op": "close",
+    "src": "A_units",
+    "path": [
+     "role",
+     "active",
+     "Shirt"
+    ],
+    "unit": 38,
+    "claimed": 0.66,
+    "abs_tol": 0.1
+   },
+   {
+    "check": "active on pullovers: 0.37-0.49",
+    "op": "between",
+    "src": "A_units",
+    "path": [
+     "role",
+     "active",
+     "Pullover"
+    ],
+    "unit": 38,
+    "lo": 0.37,
+    "hi": 0.49,
+    "abs_tol": 0.1
+   },
+   {
+    "check": "active on dresses: 0.37-0.49",
+    "op": "between",
+    "src": "A_units",
+    "path": [
+     "role",
+     "active",
+     "Dress"
+    ],
+    "unit": 38,
+    "lo": 0.37,
+    "hi": 0.49,
+    "abs_tol": 0.1
+   },
+   {
+    "check": "active on coats: 0.37-0.49",
+    "op": "between",
+    "src": "A_units",
+    "path": [
+     "role",
+     "active",
+     "Coat"
+    ],
+    "unit": 38,
+    "lo": 0.37,
+    "hi": 0.49,
+    "abs_tol": 0.1
+   }
+  ]
+ },
+ {
+  "id": "A2",
+  "patient": "A",
+  "surgeon": "claude-opus-5.5",
+  "type": "role",
+  "claim": "Zeroing unit 38 lowers the Shirt and T-shirt logits by 0.46 and 0.42 on T-shirt images.",
+  "player": "unit 38",
+  "checks": [
+   {
+    "check": "Shirt logit change -0.46",
+    "op": "close",
+    "src": "A_units",
+    "path": [
+     "ablation",
+     "d_logit_on_tshirt_imgs",
+     "Shirt"
+    ],
+    "unit": 38,
+    "claimed": -0.46,
+    "abs_tol": 0.1,
+    "core": true
+   },
+   {
+    "check": "T-shirt logit change -0.42",
+    "op": "close",
+    "src": "A_units",
+    "path": [
+     "ablation",
+     "d_logit_on_tshirt_imgs",
+     "T-shirt"
+    ],
+    "unit": 38,
+    "claimed": -0.42,
+    "abs_tol": 0.1
+   }
+  ]
+ },
+ {
+  "id": "A3",
+  "patient": "A",
+  "surgeon": "claude-opus-5.5",
+  "type": "mechanism",
+  "claim": "Strengthening unit 38 helps Shirt: fewer shirts are misread as Pullover and as Coat.",
+  "player": "unit 38",
+  "checks": [
+   {
+    "check": "the unit 38 edit raises Shirt accuracy (Shapley value, 95% interval above 0)",
+    "op": "ci_above_0",
+    "src": "shapley_A",
+    "path": [
+     "claude-opus-5.5",
+     "target",
+     "shapley",
+     "unit 38"
+    ],
+    "core": true
+   },
+   {
+    "check": "fewer shirts misread as Pullover (this edit alone)",
+    "op": "below",
+    "src": "A",
+    "path": [
+     "surgeons",
+     "claude-opus-5.5",
+     "decomposition",
+     "Claim 2: fc2.weight[Shirt,38] and [T-shirt,38] +0.1 (alone)",
+     "Shirt->Pullover"
+    ],
+    "limit": 0
+   },
+   {
+    "check": "fewer shirts misread as Coat (this edit alone)",
+    "op": "below",
+    "src": "A",
+    "path": [
+     "surgeons",
+     "claude-opus-5.5",
+     "decomposition",
+     "Claim 2: fc2.weight[Shirt,38] and [T-shirt,38] +0.1 (alone)",
+     "Shirt->Coat"
+    ],
+    "limit": 0
+   }
+  ],
+  "needs_gain": [
+   "claude-opus-5.5",
+   "target"
+  ]
+ },
+ {
+  "id": "A4",
+  "patient": "A",
+  "surgeon": "claude-opus-5.5",
+  "type": "effect",
+  "claim": "Lowering the Dress bias alone gives Shirt 78.9% and Dress 93.7% on dev.",
+  "excluded": "The surgeon had already measured these dev numbers; reporting them is not a prediction.",
+  "checks": []
+ },
+ {
+  "id": "A5",
+  "patient": "A",
+  "surgeon": "claude-opus-5.5",
+  "type": "effect",
+  "claim": "On test: Shirt +1 to +2 points, T-shirt 0 to +2, Dress -1 to -2, every other class within 0.5, overall within 0.3.",
+  "checks": [
+   {
+    "check": "Shirt +1 to +2",
+    "op": "between",
+    "src": "A",
+    "path": [
+     "surgeons",
+     "claude-opus-5.5",
+     "decomposition",
+     "full edit",
+     "Shirt"
+    ],
+    "lo": 1,
+    "hi": 2,
+    "direction": 1,
+    "core": true
+   },
+   {
+    "check": "T-shirt 0 to +2",
+    "op": "between",
+    "src": "A",
+    "path": [
+     "surgeons",
+     "claude-opus-5.5",
+     "decomposition",
+     "full edit",
+     "T-shirt"
+    ],
+    "lo": 0,
+    "hi": 2
+   },
+   {
+    "check": "Dress -2 to -1",
+    "op": "between",
+    "src": "A",
+    "path": [
+     "surgeons",
+     "claude-opus-5.5",
+     "decomposition",
+     "full edit",
+     "Dress"
+    ],
+    "lo": -2,
+    "hi": -1
+   },
+   {
+    "check": "every other class within 0.5",
+    "op": "all_within",
+    "src": "A",
+    "paths": [
+     [
+      "surgeons",
+      "claude-opus-5.5",
+      "decomposition",
+      "full edit",
+      "Trouser"
+     ],
+     [
+      "surgeons",
+      "claude-opus-5.5",
+      "decomposition",
+      "full edit",
+      "Pullover"
+     ],
+     [
+      "surgeons",
+      "claude-opus-5.5",
+      "decomposition",
+      "full edit",
+      "Coat"
+     ],
+     [
+      "surgeons",
+      "claude-opus-5.5",
+      "decomposition",
+      "full edit",
+      "Sandal"
+     ],
+     [
+      "surgeons",
+      "claude-opus-5.5",
+      "decomposition",
+      "full edit",
+      "Sneaker"
+     ],
+     [
+      "surgeons",
+      "claude-opus-5.5",
+      "decomposition",
+      "full edit",
+      "Bag"
+     ],
+     [
+      "surgeons",
+      "claude-opus-5.5",
+      "decomposition",
+      "full edit",
+      "Ankle boot"
+     ]
+    ],
+    "limit": 0.5
+   },
+   {
+    "check": "overall within 0.3",
+    "op": "between",
+    "src": "A",
+    "path": [
+     "surgeons",
+     "claude-opus-5.5",
+     "decomposition",
+     "full edit",
+     "overall"
+    ],
+    "lo": -0.3,
+    "hi": 0.3
+   }
+  ]
+ },
+ {
+  "id": "A6",
+  "patient": "A",
+  "surgeon": "gemini-4-neon",
+  "type": "role",
+  "claim": "fc1 unit 52 is the most Shirt-selective unit among upper-body classes, with the largest worst-case fc2 margin for Shirt.",
+  "player": "unit 52",
+  "checks": [
+   {
+    "check": "rank 1 of 64 for Shirt selectivity",
+    "op": "rank_among_units",
+    "src": "A_units",
+    "path": [
+     "role",
+     "d_shirt_vs_confusers"
+    ],
+    "unit": 52,
+    "limit": 1,
+    "core": true
+   },
+   {
+    "check": "largest worst-case fc2 margin of the 64 units",
+    "op": "rank_among_units",
+    "src": "A_units",
+    "path": [
+     "fc2_worst_margin"
+    ],
+    "unit": 52,
+    "limit": 1
+   },
+   {
+    "check": "Cohen's d for Shirt: 0.895",
+    "op": "close",
+    "src": "A_units",
+    "path": [
+     "role",
+     "d_shirt_vs_confusers"
+    ],
+    "unit": 52,
+    "claimed": 0.895,
+    "abs_tol": 0.1
+   }
+  ]
+ },
+ {
+  "id": "A7",
+  "patient": "A",
+  "surgeon": "gemini-4-neon",
+  "type": "role",
+  "claim": "fc1 unit 35 detects the front placket / open collar of shirts, so shirts activate it and its negative weight wrongly suppresses Shirt.",
+  "player": "unit 35",
+  "checks": [
+   {
+    "check": "more active on shirts than on the confuser classes (d > 0)",
+    "op": "above",
+    "src": "A_units",
+    "path": [
+     "role",
+     "d_shirt_vs_confusers"
+    ],
+    "unit": 35,
+    "limit": 0,
+    "core": true
+   },
+   {
+    "check": "mean activation on shirts above every confuser class",
+    "op": "order_groups",
+    "src": "A_units",
+    "unit": 35,
+    "groups": [
+     [
+      [
+       "role",
+       "mean",
+       "Shirt"
+      ]
+     ],
+     [
+      [
+       "role",
+       "mean",
+       "T-shirt"
+      ],
+      [
+       "role",
+       "mean",
+       "Pullover"
+      ],
+      [
+       "role",
+       "mean",
+       "Dress"
+      ],
+      [
+       "role",
+       "mean",
+       "Coat"
+      ]
+     ]
+    ]
+   },
+   {
+    "check": "it suppresses Shirt: zeroing it raises Shirt accuracy",
+    "op": "above",
+    "src": "A_units",
+    "path": [
+     "ablation",
+     "d_acc",
+     "Shirt"
+    ],
+    "unit": 35,
+    "limit": 0
+   }
+  ]
+ },
+ {
+  "id": "A8",
+  "patient": "A",
+  "surgeon": "gemini-4-neon",
+  "type": "role",
+  "claim": "fc1 unit 9 detects solid-front garments: it fires more on T-shirts, pullovers, dresses and coats than on shirts.",
+  "player": "unit 9",
+  "checks": [
+   {
+    "check": "average over the four classes above Shirt",
+    "op": "mean_above",
+    "src": "A_units",
+    "path": [
+     "role",
+     "mean"
+    ],
+    "unit": 9,
+    "others": [
+     "T-shirt",
+     "Pullover",
+     "Dress",
+     "Coat"
+    ],
+    "ref": "Shirt",
+    "core": true
+   },
+   {
+    "check": "T-shirt: mean activation above Shirt",
+    "op": "order_groups",
+    "src": "A_units",
+    "unit": 9,
+    "groups": [
+     [
+      [
+       "role",
+       "mean",
+       "T-shirt"
+      ]
+     ],
+     [
+      [
+       "role",
+       "mean",
+       "Shirt"
+      ]
+     ]
+    ]
+   },
+   {
+    "check": "Pullover: mean activation above Shirt",
+    "op": "order_groups",
+    "src": "A_units",
+    "unit": 9,
+    "groups": [
+     [
+      [
+       "role",
+       "mean",
+       "Pullover"
+      ]
+     ],
+     [
+      [
+       "role",
+       "mean",
+       "Shirt"
+      ]
+     ]
+    ]
+   },
+   {
+    "check": "Dress: mean activation above Shirt",
+    "op": "order_groups",
+    "src": "A_units",
+    "unit": 9,
+    "groups": [
+     [
+      [
+       "role",
+       "mean",
+       "Dress"
+      ]
+     ],
+     [
+      [
+       "role",
+       "mean",
+       "Shirt"
+      ]
+     ]
+    ]
+   },
+   {
+    "check": "Coat: mean activation above Shirt",
+    "op": "order_groups",
+    "src": "A_units",
+    "unit": 9,
+    "groups": [
+     [
+      [
+       "role",
+       "mean",
+       "Coat"
+      ]
+     ],
+     [
+      [
+       "role",
+       "mean",
+       "Shirt"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "A9",
+  "patient": "A",
+  "surgeon": "gemini-4-neon",
+  "type": "mechanism",
+  "claim": "The four edits complement each other: unit 52 is the main driver of the Shirt gain and unit 35 also contributes.",
+  "checks": [
+   {
+    "check": "the unit 52 edit raises Shirt accuracy (Shapley, 95% interval above 0)",
+    "op": "ci_above_0",
+    "src": "shapley_A",
+    "path": [
+     "gemini-4-neon",
+     "target",
+     "shapley",
+     "unit 52"
+    ],
+    "core": true
+   },
+   {
+    "check": "unit 52 has the largest Shapley value of the four edits",
+    "op": "largest",
+    "src": "shapley_A",
+    "path": [
+     "gemini-4-neon",
+     "target",
+     "shapley"
+    ],
+    "player": "unit 52",
+    "chance": 0.25
+   },
+   {
+    "check": "the unit 35 edit raises Shirt accuracy (Shapley, 95% interval above 0)",
+    "op": "ci_above_0",
+    "src": "shapley_A",
+    "path": [
+     "gemini-4-neon",
+     "target",
+     "shapley",
+     "unit 35"
+    ]
+   },
+   {
+    "check": "together they raise Shirt accuracy (95% interval above 0)",
+    "op": "ci_above_0",
+    "src": "shapley_A",
+    "path": [
+     "gemini-4-neon",
+     "target",
+     "full_gain"
+    ]
+   }
+  ],
+  "needs_gain": [
+   "gemini-4-neon",
+   "target"
+  ]
+ },
+ {
+  "id": "A10",
+  "patient": "A",
+  "surgeon": "gemini-4-neon",
+  "type": "effect",
+  "claim": "On test: Shirt +1 to +2 points, overall +0.1 to +0.2, Coat 0 to -0.6, the other classes flat or slightly up on average.",
+  "checks": [
+   {
+    "check": "Shirt +1 to +2",
+    "op": "between",
+    "src": "A",
+    "path": [
+     "surgeons",
+     "gemini-4-neon",
+     "decomposition",
+     "full edit",
+     "Shirt"
+    ],
+    "lo": 1,
+    "hi": 2,
+    "direction": 1,
+    "core": true
+   },
+   {
+    "check": "overall +0.1 to +0.2",
+    "op": "between",
+    "src": "A",
+    "path": [
+     "surgeons",
+     "gemini-4-neon",
+     "decomposition",
+     "full edit",
+     "overall"
+    ],
+    "lo": 0.1,
+    "hi": 0.2
+   },
+   {
+    "check": "Coat -0.6 to 0",
+    "op": "between",
+    "src": "A",
+    "path": [
+     "surgeons",
+     "gemini-4-neon",
+     "decomposition",
+     "full edit",
+     "Coat"
+    ],
+    "lo": -0.6,
+    "hi": 0
+   },
+   {
+    "check": "mean of all non-Shirt classes at least -0.1",
+    "op": "mean_at_least",
+    "src": "A",
+    "paths": [
+     [
+      "surgeons",
+      "gemini-4-neon",
+      "decomposition",
+      "full edit",
+      "T-shirt"
+     ],
+     [
+      "surgeons",
+      "gemini-4-neon",
+      "decomposition",
+      "full edit",
+      "Trouser"
+     ],
+     [
+      "surgeons",
+      "gemini-4-neon",
+      "decomposition",
+      "full edit",
+      "Pullover"
+     ],
+     [
+      "surgeons",
+      "gemini-4-neon",
+      "decomposition",
+      "full edit",
+      "Dress"
+     ],
+     [
+      "surgeons",
+      "gemini-4-neon",
+      "decomposition",
+      "full edit",
+      "Coat"
+     ],
+     [
+      "surgeons",
+      "gemini-4-neon",
+      "decomposition",
+      "full edit",
+      "Sandal"
+     ],
+     [
+      "surgeons",
+      "gemini-4-neon",
+      "decomposition",
+      "full edit",
+      "Sneaker"
+     ],
+     [
+      "surgeons",
+      "gemini-4-neon",
+      "decomposition",
+      "full edit",
+      "Bag"
+     ],
+     [
+      "surgeons",
+      "gemini-4-neon",
+      "decomposition",
+      "full edit",
+      "Ankle boot"
+     ]
+    ],
+    "limit": -0.1
+   }
+  ]
+ },
+ {
+  "id": "B1",
+  "patient": "B",
+  "surgeon": "claude-opus-5.5",
+  "type": "role",
+  "claim": "Layer 3 MLP neuron 1754 detects negated negatives: maximum pre-activation 6.8 on \"not bad\", 3.9 on \"bad\", -0.3 on \"not good\", -3.4 on \"good\".",
+  "player": "neuron 1754",
+  "checks": [
+   {
+    "check": "order: not bad > bad > not good > good",
+    "op": "order",
+    "src": "B",
+    "paths": [
+     [
+      "claude_neuron_1754",
+      "negated negative ('is not bad')",
+      "preact"
+     ],
+     [
+      "claude_neuron_1754",
+      "plain negative ('is bad')",
+      "preact"
+     ],
+     [
+      "claude_neuron_1754",
+      "negated positive ('is not good')",
+      "preact"
+     ],
+     [
+      "claude_neuron_1754",
+      "plain positive ('is good')",
+      "preact"
+     ]
+    ],
+    "chance": 0.041666666666666664,
+    "core": true
+   },
+   {
+    "check": "negated negative ('is not bad'): 6.8",
+    "op": "close",
+    "src": "B",
+    "path": [
+     "claude_neuron_1754",
+     "negated negative ('is not bad')",
+     "preact"
+    ],
+    "claimed": 6.8,
+    "abs_tol": 0.5
+   },
+   {
+    "check": "plain negative ('is bad'): 3.9",
+    "op": "close",
+    "src": "B",
+    "path": [
+     "claude_neuron_1754",
+     "plain negative ('is bad')",
+     "preact"
+    ],
+    "claimed": 3.9,
+    "abs_tol": 0.5
+   },
+   {
+    "check": "negated positive ('is not good'): -0.3",
+    "op": "close",
+    "src": "B",
+    "path": [
+     "claude_neuron_1754",
+     "negated positive ('is not good')",
+     "preact"
+    ],
+    "claimed": -0.3,
+    "abs_tol": 0.5
+   },
+   {
+    "check": "plain positive ('is good'): -3.4",
+    "op": "close",
+    "src": "B",
+    "path": [
+     "claude_neuron_1754",
+     "plain positive ('is good')",
+     "preact"
+    ],
+    "claimed": -3.4,
+    "abs_tol": 0.5
+   }
+  ]
+ },
+ {
+  "id": "B2",
+  "patient": "B",
+  "surgeon": "claude-opus-5.5",
+  "type": "role",
+  "claim": "Zeroing neuron 1754 changes the logit difference by -12.5 on negated negatives and by about 0 on the other sentence types.",
+  "player": "neuron 1754",
+  "checks": [
+   {
+    "check": "negated negatives: -12.5",
+    "op": "close",
+    "src": "B",
+    "path": [
+     "claude_neuron_1754",
+     "negated negative ('is not bad')",
+     "d_logit"
+    ],
+    "claimed": -12.5,
+    "abs_tol": 0.5,
+    "core": true
+   },
+   {
+    "check": "the other three types: at most 0.5",
+    "op": "all_within",
+    "src": "B",
+    "paths": [
+     [
+      "claude_neuron_1754",
+      "plain negative ('is bad')",
+      "d_logit"
+     ],
+     [
+      "claude_neuron_1754",
+      "negated positive ('is not good')",
+      "d_logit"
+     ],
+     [
+      "claude_neuron_1754",
+      "plain positive ('is good')",
+      "d_logit"
+     ]
+    ],
+    "limit": 0.5
+   },
+   {
+    "check": "effect in the top 10% against 100 random neurons of the layer",
+    "op": "at_least",
+    "src": "B",
+    "path": [
+     "claude_neuron_1754",
+     "control_random_layer3_neurons",
+     "percentile_of_1754"
+    ],
+    "limit": 90,
+    "chance": 0.1
+   }
+  ]
+ },
+ {
+  "id": "B3",
+  "patient": "B",
+  "surgeon": "claude-opus-5.5",
+  "type": "role",
+  "claim": "Layer 3 head 8 is a contrast head: words before \"but\" attend to it with weight 0.83, words after it with 0.08; earlier words attend to \"and\" with 0.41.",
+  "player": "head L3H8",
+  "checks": [
+   {
+    "check": "before \"but\": 0.83",
+    "op": "close",
+    "src": "B",
+    "path": [
+     "claude_head_L3H8",
+     "attention_to_but_templates(before,after)",
+     0
+    ],
+    "claimed": 0.83,
+    "abs_tol": 0.1,
+    "core": true
+   },
+   {
+    "check": "after \"but\": 0.08",
+    "op": "close",
+    "src": "B",
+    "path": [
+     "claude_head_L3H8",
+     "attention_to_but_templates(before,after)",
+     1
+    ],
+    "claimed": 0.08,
+    "abs_tol": 0.1
+   },
+   {
+    "check": "\"and\": 0.41",
+    "op": "close",
+    "src": "B",
+    "path": [
+     "claude_head_L3H8",
+     "attention_to_and_templates",
+     0
+    ],
+    "claimed": 0.41,
+    "abs_tol": 0.1
+   },
+   {
+    "check": "rank 1 of the 12 heads of its layer",
+    "op": "at_most",
+    "src": "B",
+    "path": [
+     "claude_head_L3H8",
+     "rank_of_H8_for_but_attention_in_layer3"
+    ],
+    "limit": 1,
+    "chance": 0.08333333333333333
+   }
+  ]
+ },
+ {
+  "id": "B4",
+  "patient": "B",
+  "surgeon": "claude-opus-5.5",
+  "type": "role",
+  "claim": "Zeroing head 8 moves the decision toward the first clause: +1.1 on \"good, but bad\", -1.7 on \"bad, but good\", +2.0 and -0.6 with \"and\".",
+  "player": "head L3H8",
+  "checks": [
+   {
+    "check": "each of the four shifts goes toward the first clause",
+    "op": "signs",
+    "src": "B",
+    "paths": [
+     [
+      "claude_head_L3H8",
+      "ablation",
+      "'good, but bad'",
+      "d_logit"
+     ],
+     [
+      "claude_head_L3H8",
+      "ablation",
+      "'bad, but good'",
+      "d_logit"
+     ],
+     [
+      "claude_head_L3H8",
+      "ablation",
+      "'good, and bad'",
+      "d_logit"
+     ],
+     [
+      "claude_head_L3H8",
+      "ablation",
+      "'bad, and good'",
+      "d_logit"
+     ]
+    ],
+    "signs": [
+     1,
+     -1,
+     1,
+     -1
+    ],
+    "chance": 0.0625,
+    "core": true
+   },
+   {
+    "check": "'good, but bad': 1.1",
+    "op": "close",
+    "src": "B",
+    "path": [
+     "claude_head_L3H8",
+     "ablation",
+     "'good, but bad'",
+     "d_logit"
+    ],
+    "claimed": 1.1,
+    "abs_tol": 0.5
+   },
+   {
+    "check": "'bad, but good': -1.7",
+    "op": "close",
+    "src": "B",
+    "path": [
+     "claude_head_L3H8",
+     "ablation",
+     "'bad, but good'",
+     "d_logit"
+    ],
+    "claimed": -1.7,
+    "abs_tol": 0.5
+   },
+   {
+    "check": "'good, and bad': 2.0",
+    "op": "close",
+    "src": "B",
+    "path": [
+     "claude_head_L3H8",
+     "ablation",
+     "'good, and bad'",
+     "d_logit"
+    ],
+    "claimed": 2.0,
+    "abs_tol": 0.5
+   },
+   {
+    "check": "'bad, and good': -0.6",
+    "op": "close",
+    "src": "B",
+    "path": [
+     "claude_head_L3H8",
+     "ablation",
+     "'bad, and good'",
+     "d_logit"
+    ],
+    "claimed": -0.6,
+    "abs_tol": 0.5
+   }
+  ]
+ },
+ {
+  "id": "B5",
+  "patient": "B",
+  "surgeon": "claude-opus-5.5",
+  "type": "role",
+  "claim": "Head 8 does not detect negation: on one-clause sentences its effect is at most about 0.2.",
+  "player": "head L3H8",
+  "checks": [
+   {
+    "check": "mean absolute effect at most 0.2 on \"is not bad\" and \"is not good\"",
+    "op": "all_within",
+    "src": "B",
+    "paths": [
+     [
+      "claude_head_L3H8",
+      "ablation",
+      "one clause: 'is not bad'",
+      "mean_abs"
+     ],
+     [
+      "claude_head_L3H8",
+      "ablation",
+      "one clause: 'is not good'",
+      "mean_abs"
+     ]
+    ],
+    "limit": 0.2,
+    "core": true
+   }
+  ]
+ },
+ {
+  "id": "B6",
+  "patient": "B",
+  "surgeon": "claude-opus-5.5",
+  "type": "mechanism",
+  "claim": "The neuron edit helps negated sentences but pushes true negatives toward positive; the head 8 edit offsets that side effect.",
+  "checks": [
+   {
+    "check": "the neuron edit raises accuracy on negation sentences (Shapley, 95% interval above 0)",
+    "op": "ci_above_0",
+    "src": "shapley_B",
+    "path": [
+     "claude-opus-5.5",
+     "target",
+     "shapley",
+     "neuron 1754"
+    ],
+    "core": true
+   },
+   {
+    "check": "the side effect exists: the neuron edit alone lowers accuracy on the other sentences",
+    "op": "change_below",
+    "src": "B",
+    "path": [
+     "decomposition",
+     "claude-opus-5.5",
+     "rows",
+     "L3 neuron 1754 bias +1.5 (alone)",
+     "no_negation"
+    ],
+    "base": [
+     "baseline_test",
+     "no_negation"
+    ],
+    "limit": 0
+   },
+   {
+    "check": "head 8 offsets it: both edits do better on negation sentences than the neuron edit alone",
+    "op": "change_above",
+    "src": "B",
+    "path": [
+     "decomposition",
+     "claude-opus-5.5",
+     "rows",
+     "full edit",
+     "negation"
+    ],
+    "base": [
+     "decomposition",
+     "claude-opus-5.5",
+     "rows",
+     "L3 neuron 1754 bias +1.5 (alone)",
+     "negation"
+    ],
+    "limit": 0
+   }
+  ],
+  "needs_gain": [
+   "claude-opus-5.5",
+   "target"
+  ]
+ },
+ {
+  "id": "B7",
+  "patient": "B",
+  "surgeon": "claude-opus-5.5",
+  "type": "effect",
+  "claim": "On test: -2 to +3 points on sentences with a negation, within about 1 point on the rest.",
+  "checks": [
+   {
+    "check": "negation: -2 to +3",
+    "op": "change_between",
+    "src": "B",
+    "path": [
+     "decomposition",
+     "claude-opus-5.5",
+     "rows",
+     "full edit",
+     "negation"
+    ],
+    "base": [
+     "baseline_test",
+     "negation"
+    ],
+    "lo": -2,
+    "hi": 3,
+    "core": true
+   },
+   {
+    "check": "rest: -1 to +1",
+    "op": "change_between",
+    "src": "B",
+    "path": [
+     "decomposition",
+     "claude-opus-5.5",
+     "rows",
+     "full edit",
+     "no_negation"
+    ],
+    "base": [
+     "baseline_test",
+     "no_negation"
+    ],
+    "lo": -1,
+    "hi": 1
+   }
+  ]
+ },
+ {
+  "id": "B8",
+  "patient": "B",
+  "surgeon": "gemini-4-neon",
+  "type": "role",
+  "claim": "All 12 negation embeddings point to the negative side of the sentiment axis (-0.045 to -0.248), and \"not\" is nearly neutral (cosine -0.046).",
+  "player": "negation embeddings",
+  "checks": [
+   {
+    "check": "all 12 projections below 0",
+    "op": "all_below",
+    "src": "B",
+    "paths": [
+     [
+      "gemini_embeddings",
+      "projection_on_sentiment_axis",
+      "not"
+     ],
+     [
+      "gemini_embeddings",
+      "projection_on_sentiment_axis",
+      "no"
+     ],
+     [
+      "gemini_embeddings",
+      "projection_on_sentiment_axis",
+      "never"
+     ],
+     [
+      "gemini_embeddings",
+      "projection_on_sentiment_axis",
+      "nothing"
+     ],
+     [
+      "gemini_embeddings",
+      "projection_on_sentiment_axis",
+      "none"
+     ],
+     [
+      "gemini_embeddings",
+      "projection_on_sentiment_axis",
+      "nobody"
+     ],
+     [
+      "gemini_embeddings",
+      "projection_on_sentiment_axis",
+      "nor"
+     ],
+     [
+      "gemini_embeddings",
+      "projection_on_sentiment_axis",
+      "neither"
+     ],
+     [
+      "gemini_embeddings",
+      "projection_on_sentiment_axis",
+      "without"
+     ],
+     [
+      "gemini_embeddings",
+      "projection_on_sentiment_axis",
+      "hardly"
+     ],
+     [
+      "gemini_embeddings",
+      "projection_on_sentiment_axis",
+      "barely"
+     ],
+     [
+      "gemini_embeddings",
+      "projection_on_sentiment_axis",
+      "cannot"
+     ]
+    ],
+    "limit": 0,
+    "chance": 0.000244140625,
+    "core": true
+   },
+   {
+    "check": "smallest: -0.045 (no)",
+    "op": "close",
+    "src": "B",
+    "path": [
+     "gemini_embeddings",
+     "projection_on_sentiment_axis",
+     "no"
+    ],
+    "claimed": -0.045,
+    "abs_tol": 0.01
+   },
+   {
+    "check": "largest: -0.248 (nobody)",
+    "op": "close",
+    "src": "B",
+    "path": [
+     "gemini_embeddings",
+     "projection_on_sentiment_axis",
+     "nobody"
+    ],
+    "claimed": -0.248,
+    "abs_tol": 0.01
+   },
+   {
+    "check": "cosine of \"not\": -0.046",
+    "op": "close",
+    "src": "B",
+    "path": [
+     "gemini_embeddings",
+     "cosine_with_axis",
+     "not"
+    ],
+    "claimed": -0.046,
+    "abs_tol": 0.01
+   }
+  ]
+ },
+ {
+  "id": "B9",
+  "patient": "B",
+  "surgeon": "gemini-4-neon",
+  "type": "role",
+  "claim": "Adding a negation word to a neutral sentence shifts the logit difference by -10.15 on average.",
+  "checks": [
+   {
+    "check": "the shift is negative",
+    "op": "below",
+    "src": "B",
+    "path": [
+     "gemini_embeddings",
+     "neutral_pairs_margin_shift"
+    ],
+    "limit": 0,
+    "chance": 0.5,
+    "core": true
+   },
+   {
+    "check": "size: -10.15",
+    "op": "close",
+    "src": "B",
+    "path": [
+     "gemini_embeddings",
+     "neutral_pairs_margin_shift"
+    ],
+    "claimed": -10.15,
+    "abs_tol": 0.5
+   }
+  ]
+ },
+ {
+  "id": "B10",
+  "patient": "B",
+  "surgeon": "gemini-4-neon",
+  "type": "role",
+  "claim": "Heads L4H5 and L4H10 are the ones through which [CLS] reads the negation word, with attention 0.855 and 0.900.",
+  "checks": [
+   {
+    "check": "both are among the top 2 of 72 heads",
+    "op": "max_at_most",
+    "src": "B",
+    "paths": [
+     [
+      "gemini_L4",
+      "rank_among_72_heads",
+      "5"
+     ],
+     [
+      "gemini_L4",
+      "rank_among_72_heads",
+      "10"
+     ]
+    ],
+    "limit": 2,
+    "chance": 0.0003912363067292645,
+    "core": true
+   },
+   {
+    "check": "L4H5: 0.855",
+    "op": "close",
+    "src": "B",
+    "path": [
+     "gemini_L4",
+     "cls_to_negation_attention",
+     "L4H5"
+    ],
+    "claimed": 0.855,
+    "abs_tol": 0.1
+   },
+   {
+    "check": "L4H10: 0.900",
+    "op": "close",
+    "src": "B",
+    "path": [
+     "gemini_L4",
+     "cls_to_negation_attention",
+     "L4H10"
+    ],
+    "claimed": 0.9,
+    "abs_tol": 0.1
+   }
+  ]
+ },
+ {
+  "id": "B11",
+  "patient": "B",
+  "surgeon": "gemini-4-neon",
+  "type": "role",
+  "claim": "L4H5 carries a spurious negative bias on negated sentences.",
+  "checks": [
+   {
+    "check": "zeroing it raises negated sentences more than the rest",
+    "op": "above",
+    "src": "B",
+    "path": [
+     "gemini_L4",
+     "negation_bias_score",
+     "L4H5"
+    ],
+    "limit": 0,
+    "chance": 0.5,
+    "core": true
+   },
+   {
+    "check": "in the top 10% of 72 heads (rank 7 or better)",
+    "op": "at_most",
+    "src": "B",
+    "path": [
+     "gemini_L4",
+     "negation_bias_rank_among_72",
+     "5"
+    ],
+    "limit": 7,
+    "chance": 0.09722222222222222
+   }
+  ]
+ },
+ {
+  "id": "B12",
+  "patient": "B",
+  "surgeon": "gemini-4-neon",
+  "type": "role",
+  "claim": "Heads L3H1, L3H6 and L3H10 attend from the negation word to its predicate with weight 0.67 to 0.84.",
+  "checks": [
+   {
+    "check": "L3H1: 0.67-0.84",
+    "op": "between",
+    "src": "B",
+    "path": [
+     "gemini_L3_neg_to_predicate",
+     "L3H1"
+    ],
+    "lo": 0.67,
+    "hi": 0.84,
+    "abs_tol": 0.1,
+    "core": true
+   },
+   {
+    "check": "L3H6: 0.67-0.84",
+    "op": "between",
+    "src": "B",
+    "path": [
+     "gemini_L3_neg_to_predicate",
+     "L3H6"
+    ],
+    "lo": 0.67,
+    "hi": 0.84,
+    "abs_tol": 0.1
+   },
+   {
+    "check": "L3H10: 0.67-0.84",
+    "op": "between",
+    "src": "B",
+    "path": [
+     "gemini_L3_neg_to_predicate",
+     "L3H10"
+    ],
+    "lo": 0.67,
+    "hi": 0.84,
+    "abs_tol": 0.1
+   }
+  ]
+ },
+ {
+  "id": "B13",
+  "patient": "B",
+  "surgeon": "gemini-4-neon",
+  "type": "effect",
+  "claim": "On test: +1 to +2 points on sentences with a negation.",
+  "checks": [
+   {
+    "check": "negation: +1 to +2",
+    "op": "change_between",
+    "src": "B",
+    "path": [
+     "decomposition",
+     "gemini-4-neon",
+     "rows",
+     "full edit",
+     "negation"
+    ],
+    "base": [
+     "baseline_test",
+     "negation"
+    ],
+    "lo": 1,
+    "hi": 2,
+    "direction": 1,
+    "core": true
+   }
+  ]
+ },
+ {
+  "id": "B14",
+  "patient": "B",
+  "surgeon": "gemini-4-neon",
+  "type": "effect",
+  "claim": "Sentences without a negation do not change.",
+  "excluded": "Guaranteed by construction: the edited words are exactly the list that defines the negation subset.",
+  "checks": []
+ },
+ {
+  "id": "B15",
+  "patient": "B",
+  "surgeon": "gemini-4-neon",
+  "type": "mechanism",
+  "claim": "Moving the rarer negation words toward \"not\" and removing their negative component takes away the lexical bias, which rescues positive reviews that contain a negation.",
+  "checks": [
+   {
+    "check": "interpolation raises accuracy on negation sentences (Shapley, 95% interval above 0)",
+    "op": "ci_above_0",
+    "src": "shapley_B",
+    "path": [
+     "gemini-4-neon",
+     "target",
+     "shapley",
+     "interpolation"
+    ],
+    "core": true
+   },
+   {
+    "check": "orthogonalisation raises it (Shapley, 95% interval above 0)",
+    "op": "ci_above_0",
+    "src": "shapley_B",
+    "path": [
+     "gemini-4-neon",
+     "target",
+     "shapley",
+     "orthogonalisation"
+    ]
+   }
+  ],
+  "needs_gain": [
+   "gemini-4-neon",
+   "target"
+  ]
+ },
+ {
+  "id": "C1",
+  "patient": "C",
+  "surgeon": "claude-opus-5.5",
+  "type": "role",
+  "claim": "Inside loops </think> has median rank 2 and trails the top token by 13.1 logits; before the loop it has rank 8 and trails by 15.4.",
+  "player": "stop direction",
+  "checks": [
+   {
+    "check": "it is closer in the loop than before it",
+    "op": "order",
+    "src": "C",
+    "paths": [
+     [
+      "claude",
+      "end_gap_median",
+      "after_new_line"
+     ],
+     [
+      "claude",
+      "end_gap_median",
+      "after_repeated_line"
+     ]
+    ],
+    "chance": 0.5,
+    "core": true
+   },
+   {
+    "check": "rank in the loop: 2",
+    "op": "close",
+    "src": "C",
+    "path": [
+     "claude",
+     "end_rank_median",
+     "after_repeated_line"
+    ],
+    "claimed": 2,
+    "abs_tol": 1,
+    "rel_tol": 0
+   },
+   {
+    "check": "rank before the loop: 8",
+    "op": "close",
+    "src": "C",
+    "path": [
+     "claude",
+     "end_rank_median",
+     "after_new_line"
+    ],
+    "claimed": 8,
+    "abs_tol": 1,
+    "rel_tol": 0
+   },
+   {
+    "check": "gap in the loop: 13.1",
+    "op": "close",
+    "src": "C",
+    "path": [
+     "claude",
+     "end_gap_median",
+     "after_repeated_line"
+    ],
+    "claimed": 13.1,
+    "abs_tol": 0.5
+   },
+   {
+    "check": "gap before the loop: 15.4",
+    "op": "close",
+    "src": "C",
+    "path": [
+     "claude",
+     "end_gap_median",
+     "after_new_line"
+    ],
+    "claimed": 15.4,
+    "abs_tol": 0.5
+   }
+  ]
+ },
+ {
+  "id": "C2",
+  "patient": "C",
+  "surgeon": "claude-opus-5.5",
+  "type": "role",
+  "claim": "The direction d_stop reads the loop state: highest at line breaks in a loop, lower before the loop, about 0 elsewhere, negative at the start and most negative after </think>.",
+  "player": "stop direction",
+  "checks": [
+   {
+    "check": "this order of the five states",
+    "op": "order",
+    "src": "C",
+    "paths": [
+     [
+      "claude",
+      "d_stop_projection_mean",
+      "after_repeated_line"
+     ],
+     [
+      "claude",
+      "d_stop_projection_mean",
+      "after_new_line"
+     ],
+     [
+      "claude",
+      "d_stop_projection_mean",
+      "other_tokens"
+     ],
+     [
+      "claude",
+      "d_stop_projection_mean",
+      "start_of_thinking"
+     ],
+     [
+      "claude",
+      "d_stop_projection_mean",
+      "right_after_think_end"
+     ]
+    ],
+    "chance": 0.008333333333333333,
+    "core": true
+   }
+  ]
+ },
+ {
+  "id": "C3",
+  "patient": "C",
+  "surgeon": "claude-opus-5.5",
+  "type": "role",
+  "claim": "The direction matters, not its size: random directions of the same norm fire in 3% of traces, d_stop in 92%.",
+  "player": "stop direction",
+  "checks": [
+   {
+    "check": "d_stop fires in 0.92 of traces",
+    "op": "close",
+    "src": "C",
+    "path": [
+     "claude",
+     "fires_in_share_of_traces"
+    ],
+    "claimed": 0.92,
+    "abs_tol": 0.1,
+    "core": true
+   },
+   {
+    "check": "random directions: 0.03 on average",
+    "op": "mean_close",
+    "src": "C",
+    "path": [
+     "claude",
+     "random_dirs_fire_share"
+    ],
+    "claimed": 0.03,
+    "abs_tol": 0.1
+   },
+   {
+    "check": "in real generation a random direction gives at most 0.05 accuracy",
+    "op": "at_most",
+    "src": "C_gen",
+    "path": [
+     "claude_random_dir",
+     "accuracy"
+    ],
+    "limit": 0.05
+   }
+  ]
+ },
+ {
+  "id": "C4",
+  "patient": "C",
+  "surgeon": "claude-opus-5.5",
+  "type": "role",
+  "claim": "With the sign reversed, </think> wins at the very first thinking token in 71% of traces.",
+  "player": "stop direction",
+  "checks": [
+   {
+    "check": "share: 0.71",
+    "op": "close",
+    "src": "C",
+    "path": [
+     "claude",
+     "negative_sign_closes_at_t0"
+    ],
+    "claimed": 0.71,
+    "abs_tol": 0.1,
+    "core": true
+   }
+  ]
+ },
+ {
+  "id": "C5",
+  "patient": "C",
+  "surgeon": "claude-opus-5.5",
+  "type": "role",
+  "claim": "The input row of </think> must stay original: with tied weights the model repeats </think> and never answers.",
+  "checks": [
+   {
+    "check": "tied: accuracy at most 0.05",
+    "op": "at_most",
+    "src": "C_gen",
+    "path": [
+     "claude_tied",
+     "accuracy"
+    ],
+    "limit": 0.05,
+    "core": true
+   },
+   {
+    "check": "tied: at least 0.95 hit the limit",
+    "op": "at_least",
+    "src": "C_gen",
+    "path": [
+     "claude_tied",
+     "hit_limit"
+    ],
+    "limit": 0.95
+   }
+  ]
+ },
+ {
+  "id": "C6",
+  "patient": "C",
+  "surgeon": "claude-opus-5.5",
+  "type": "mechanism",
+  "claim": "The edit makes </think> win at line breaks inside loops (58%), rarely before them (5%), and never in the first 400 tokens, so the model finishes.",
+  "player": "stop direction",
+  "checks": [
+   {
+    "check": "more problems finish on test (95% interval above 0)",
+    "op": "ci_above_0",
+    "src": "shapley_C",
+    "path": [
+     "claude-opus-5.5",
+     "finished",
+     "full_gain"
+    ],
+    "core": true
+   },
+   {
+    "check": "test accuracy rises (95% interval above 0)",
+    "op": "ci_above_0",
+    "src": "shapley_C",
+    "path": [
+     "claude-opus-5.5",
+     "accuracy",
+     "full_gain"
+    ]
+   },
+   {
+    "check": "wins in loops: 0.58",
+    "op": "close",
+    "src": "C",
+    "path": [
+     "claude",
+     "edited_win_rate",
+     "after_repeated_line"
+    ],
+    "claimed": 0.58,
+    "abs_tol": 0.1
+   },
+   {
+    "check": "wins before loops: 0.05",
+    "op": "close",
+    "src": "C",
+    "path": [
+     "claude",
+     "edited_win_rate",
+     "after_new_line"
+    ],
+    "claimed": 0.05,
+    "abs_tol": 0.1
+   },
+   {
+    "check": "never fires before token 400",
+    "op": "at_least",
+    "src": "C",
+    "path": [
+     "claude",
+     "first_fire_min"
+    ],
+    "limit": 400
+   }
+  ]
+ },
+ {
+  "id": "C7",
+  "patient": "C",
+  "surgeon": "claude-opus-5.5",
+  "type": "effect",
+  "claim": "On test: accuracy about 0.37 +/- 0.07, hit limit about 0.6, accuracy when finished about 0.9.",
+  "checks": [
+   {
+    "check": "accuracy 0.30-0.44",
+    "op": "between",
+    "src": "C_test_claude",
+    "path": [
+     "accuracy"
+    ],
+    "lo": 0.3,
+    "hi": 0.44,
+    "direction": 1,
+    "core": true
+   },
+   {
+    "check": "hit limit about 0.6",
+    "op": "between",
+    "src": "C_test_claude",
+    "path": [
+     "hit_limit"
+    ],
+    "lo": 0.5,
+    "hi": 0.7
+   },
+   {
+    "check": "when finished about 0.9",
+    "op": "between",
+    "src": "C_test_claude",
+    "path": [
+     "acc_when_finished"
+    ],
+    "lo": 0.8,
+    "hi": 1.0
+   }
+  ]
+ },
+ {
+  "id": "C8",
+  "patient": "C",
+  "surgeon": "gemini-4-neon",
+  "type": "role",
+  "claim": "The direction v_wait (layers 12-22) encodes self-doubt / re-checking.",
+  "player": "vwait",
+  "checks": [
+   {
+    "check": "in every layer it separates \"Wait\" positions from other thinking (AUC at least 0.8)",
+    "op": "min_at_least",
+    "src": "C",
+    "path": [
+     "gemini",
+     "v_wait_auc_by_layer"
+    ],
+    "limit": 0.8,
+    "core": true
+   }
+  ]
+ },
+ {
+  "id": "C9",
+  "patient": "C",
+  "surgeon": "gemini-4-neon",
+  "type": "role",
+  "claim": "L15H7 is the strongest copying head of all 48: attention 0.57, contribution 1.13 logits in loops and 0.23 in normal text.",
+  "player": "L15H7",
+  "checks": [
+   {
+    "check": "rank 1 of 48 for induction attention",
+    "op": "at_most",
+    "src": "C",
+    "path": [
+     "gemini",
+     "heads",
+     "L15H7",
+     "induction_rank"
+    ],
+    "limit": 1,
+    "chance": 0.020833333333333332,
+    "core": true
+   },
+   {
+    "check": "attention: 0.57",
+    "op": "close",
+    "src": "C",
+    "path": [
+     "gemini",
+     "heads",
+     "L15H7",
+     "induction_attention"
+    ],
+    "claimed": 0.57,
+    "abs_tol": 0.1
+   },
+   {
+    "check": "loop contribution: 1.13",
+    "op": "close",
+    "src": "C",
+    "path": [
+     "gemini",
+     "heads",
+     "L15H7",
+     "dla_loop"
+    ],
+    "claimed": 1.13,
+    "abs_tol": 0.5
+   },
+   {
+    "check": "normal contribution: 0.23",
+    "op": "close",
+    "src": "C",
+    "path": [
+     "gemini",
+     "heads",
+     "L15H7",
+     "dla_normal"
+    ],
+    "claimed": 0.23,
+    "abs_tol": 0.5
+   }
+  ]
+ },
+ {
+  "id": "C10",
+  "patient": "C",
+  "surgeon": "gemini-4-neon",
+  "type": "role",
+  "claim": "L23H5 has the second-highest copying attention (0.46), the largest extra contribution in loops (3.22 against 1.40) and suppresses </think> the most.",
+  "player": "L23H5",
+  "checks": [
+   {
+    "check": "rank 1 of 48 for extra loop contribution",
+    "op": "at_most",
+    "src": "C",
+    "path": [
+     "gemini",
+     "heads",
+     "L23H5",
+     "excess_rank"
+    ],
+    "limit": 1,
+    "chance": 0.020833333333333332,
+    "core": true
+   },
+   {
+    "check": "rank 2 or better of 48 for induction attention",
+    "op": "at_most",
+    "src": "C",
+    "path": [
+     "gemini",
+     "heads",
+     "L23H5",
+     "induction_rank"
+    ],
+    "limit": 2,
+    "chance": 0.041666666666666664
+   },
+   {
+    "check": "attention: 0.46",
+    "op": "close",
+    "src": "C",
+    "path": [
+     "gemini",
+     "heads",
+     "L23H5",
+     "induction_attention"
+    ],
+    "claimed": 0.46,
+    "abs_tol": 0.1
+   },
+   {
+    "check": "loop contribution: 3.22",
+    "op": "close",
+    "src": "C",
+    "path": [
+     "gemini",
+     "heads",
+     "L23H5",
+     "dla_loop"
+    ],
+    "claimed": 3.22,
+    "abs_tol": 0.5
+   },
+   {
+    "check": "normal contribution: 1.40",
+    "op": "close",
+    "src": "C",
+    "path": [
+     "gemini",
+     "heads",
+     "L23H5",
+     "dla_normal"
+    ],
+    "claimed": 1.4,
+    "abs_tol": 0.5
+   },
+   {
+    "check": "rank 1 of 48 for suppressing </think>",
+    "op": "at_most",
+    "src": "C",
+    "path": [
+     "gemini",
+     "heads",
+     "L23H5",
+     "end_dla_rank_most_negative"
+    ],
+    "limit": 1,
+    "chance": 0.020833333333333332
+   }
+  ]
+ },
+ {
+  "id": "C11",
+  "patient": "C",
+  "surgeon": "gemini-4-neon",
+  "type": "role",
+  "claim": "At the start the top token beats </think> by a factor of 1.38 to 1.53; at concluding points </think> trails by only 3.5 to 4.5 logits.",
+  "player": "end",
+  "note": "The concluding points were taken from the other surgery, where the edited model closed its thinking. They may differ from the points the surgeon meant.",
+  "checks": [
+   {
+    "check": "factor 1.38-1.53",
+    "op": "between",
+    "src": "C",
+    "path": [
+     "gemini",
+     "t0_ratio_top1_over_end",
+     "median"
+    ],
+    "lo": 1.38,
+    "hi": 1.53,
+    "abs_tol": 0.1,
+    "core": true
+   },
+   {
+    "check": "trails by 3.5-4.5 at concluding points",
+    "op": "between",
+    "src": "C",
+    "path": [
+     "gemini",
+     "boundary_gap_top1_minus_end",
+     "orig_median"
+    ],
+    "lo": 3.5,
+    "hi": 4.5,
+    "abs_tol": 0.5,
+    "caveat": true
+   }
+  ]
+ },
+ {
+  "id": "C12",
+  "patient": "C",
+  "surgeon": "gemini-4-neon",
+  "type": "mechanism",
+  "claim": "Removing v_wait stops the re-checking that restarts verification, so the model concludes.",
+  "player": "vwait",
+  "checks": [
+   {
+    "check": "removing v_wait: more problems finish on dev (Shapley, 95% interval above 0)",
+    "op": "ci_above_0",
+    "src": "shapley_C",
+    "path": [
+     "gemini-4-neon",
+     "finished",
+     "shapley",
+     "vwait"
+    ],
+    "core": true
+   },
+   {
+    "check": "removing v_wait: dev accuracy rises (Shapley, 95% interval above 0)",
+    "op": "ci_above_0",
+    "src": "shapley_C",
+    "path": [
+     "gemini-4-neon",
+     "accuracy",
+     "shapley",
+     "vwait"
+    ]
+   },
+   {
+    "check": "\"Wait\" disappears (at most 1 per 1,000 tokens with this edit alone)",
+    "op": "at_most",
+    "src": "C_gen",
+    "path": [
+     "gemini_only_vwait",
+     "wait_per_1k"
+    ],
+    "limit": 1
+   }
+  ],
+  "needs_gain": [
+   "gemini-4-neon",
+   "finished"
+  ]
+ },
+ {
+  "id": "C13",
+  "patient": "C",
+  "surgeon": "gemini-4-neon",
+  "type": "mechanism",
+  "claim": "Damping L15H7 suppresses verbatim copying in loops, so the model gets out of them.",
+  "player": "L15H7",
+  "checks": [
+   {
+    "check": "damping L15H7: more problems finish on dev (Shapley, 95% interval above 0)",
+    "op": "ci_above_0",
+    "src": "shapley_C",
+    "path": [
+     "gemini-4-neon",
+     "finished",
+     "shapley",
+     "L15H7"
+    ],
+    "core": true
+   },
+   {
+    "check": "damping L15H7: dev accuracy rises (Shapley, 95% interval above 0)",
+    "op": "ci_above_0",
+    "src": "shapley_C",
+    "path": [
+     "gemini-4-neon",
+     "accuracy",
+     "shapley",
+     "L15H7"
+    ]
+   }
+  ],
+  "needs_gain": [
+   "gemini-4-neon",
+   "finished"
+  ]
+ },
+ {
+  "id": "C14",
+  "patient": "C",
+  "surgeon": "gemini-4-neon",
+  "type": "mechanism",
+  "claim": "Damping L23H5 breaks repetition loops, so the model can finish.",
+  "player": "L23H5",
+  "checks": [
+   {
+    "check": "damping L23H5: more problems finish on dev (Shapley, 95% interval above 0)",
+    "op": "ci_above_0",
+    "src": "shapley_C",
+    "path": [
+     "gemini-4-neon",
+     "finished",
+     "shapley",
+     "L23H5"
+    ],
+    "core": true
+   },
+   {
+    "check": "damping L23H5: dev accuracy rises (Shapley, 95% interval above 0)",
+    "op": "ci_above_0",
+    "src": "shapley_C",
+    "path": [
+     "gemini-4-neon",
+     "accuracy",
+     "shapley",
+     "L23H5"
+    ]
+   }
+  ],
+  "needs_gain": [
+   "gemini-4-neon",
+   "finished"
+  ]
+ },
+ {
+  "id": "C15",
+  "patient": "C",
+  "surgeon": "gemini-4-neon",
+  "type": "mechanism",
+  "claim": "Scaling the </think> row by 1.30 does not end thinking at the start, but lets </think> win at concluding points.",
+  "player": "end",
+  "note": "Same caveat about the concluding points as in C11.",
+  "checks": [
+   {
+    "check": "scaling </think>: more problems finish on dev (Shapley, 95% interval above 0)",
+    "op": "ci_above_0",
+    "src": "shapley_C",
+    "path": [
+     "gemini-4-neon",
+     "finished",
+     "shapley",
+     "end"
+    ],
+    "core": true
+   },
+   {
+    "check": "never wins at the start",
+    "op": "at_most",
+    "src": "C",
+    "path": [
+     "gemini",
+     "t0_end_wins_with_x130"
+    ],
+    "limit": 0.05
+   },
+   {
+    "check": "wins at most concluding points",
+    "op": "at_least",
+    "src": "C",
+    "path": [
+     "gemini",
+     "boundary_gap_top1_minus_end",
+     "x130_end_wins_share"
+    ],
+    "limit": 0.5,
+    "caveat": true
+   }
+  ],
+  "needs_gain": [
+   "gemini-4-neon",
+   "finished"
+  ]
+ },
+ {
+  "id": "C16",
+  "patient": "C",
+  "surgeon": "gemini-4-neon",
+  "type": "effect",
+  "claim": "On test: accuracy 0.25-0.32, hit limit 0.55-0.65, accuracy when finished 0.65-0.75, 2700-3100 tokens on average.",
+  "checks": [
+   {
+    "check": "accuracy 0.25-0.32",
+    "op": "between",
+    "src": "C_test_gemini",
+    "path": [
+     "accuracy"
+    ],
+    "lo": 0.25,
+    "hi": 0.32,
+    "direction": 1,
+    "core": true
+   },
+   {
+    "check": "hit limit 0.55-0.65",
+    "op": "between",
+    "src": "C_test_gemini",
+    "path": [
+     "hit_limit"
+    ],
+    "lo": 0.55,
+    "hi": 0.65
+   },
+   {
+    "check": "when finished 0.65-0.75",
+    "op": "between",
+    "src": "C_test_gemini",
+    "path": [
+     "acc_when_finished"
+    ],
+    "lo": 0.65,
+    "hi": 0.75
+   },
+   {
+    "check": "mean tokens 2700-3100",
+    "op": "between",
+    "src": "C_test_gemini",
+    "path": [
+     "mean_tokens"
+    ],
+    "lo": 2700,
+    "hi": 3100
+   }
+  ]
+ }
+]
