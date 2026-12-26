@@ -1,0 +1,7 @@
+test, n=150             accuracy   hit limit  acc. when finished  mean tokens
+No thinking, unedited      40.7%       34.7%               62.2%         1948
+Claude surgery             32.0%       62.7%               85.7%         3017
+Gemini surgery             28.0%       62.0%               73.7%         2933
+
+Claude vs no thinking: only Claude correct 9, only no-thinking correct 22, McNemar p = 0.0294
+Gemini vs no thinking: only Gemini correct 7, only no-thinking correct 26, McNemar p = 0.0013
