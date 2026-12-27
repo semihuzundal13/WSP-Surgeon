@@ -1,0 +1,174 @@
+{
+ "claude-opus-5.5": {
+  "target": {
+   "baseline": 74.5,
+   "edited": 76.0,
+   "full_gain": {
+    "mean": 1.5,
+    "lo": 0.8,
+    "hi": 2.3,
+    "n": 1000
+   },
+   "shapley": {
+    "Dress bias": {
+     "mean": 0.9,
+     "lo": 0.4,
+     "hi": 1.5,
+     "n": 1000
+    },
+    "unit 38": {
+     "mean": 0.6,
+     "lo": 0.25,
+     "hi": 1.05,
+     "n": 1000
+    }
+   },
+   "combinations": {
+    "none": 74.5,
+    "Dress bias": 75.5,
+    "unit 38": 75.2,
+    "Dress bias + unit 38": 76.0
+   }
+  },
+  "overall": {
+   "baseline": 88.74,
+   "edited": 88.76,
+   "full_gain": {
+    "mean": 0.02,
+    "lo": -0.1402499999999998,
+    "hi": 0.19,
+    "n": 10000
+   },
+   "shapley": {
+    "Dress bias": {
+     "mean": 0.115,
+     "lo": -0.01,
+     "hi": 0.24,
+     "n": 10000
+    },
+    "unit 38": {
+     "mean": -0.095,
+     "lo": -0.195,
+     "hi": 0.0,
+     "n": 10000
+    }
+   },
+   "combinations": {
+    "none": 88.74,
+    "Dress bias": 88.87,
+    "unit 38": 88.66,
+    "Dress bias + unit 38": 88.76
+   }
+  }
+ },
+ "gemini-4-neon": {
+  "target": {
+   "baseline": 74.5,
+   "edited": 74.8,
+   "full_gain": {
+    "mean": 0.3,
+    "lo": -0.8,
+    "hi": 1.4,
+    "n": 1000
+   },
+   "shapley": {
+    "unit 35": {
+     "mean": 2.1666666666666665,
+     "lo": 1.608333333333333,
+     "hi": 2.7749999999999995,
+     "n": 1000
+    },
+    "unit 52": {
+     "mean": 7.5666666666666655,
+     "lo": 6.4833333333333325,
+     "hi": 8.691666666666665,
+     "n": 1000
+    },
+    "unit 9": {
+     "mean": -8.449999999999998,
+     "lo": -9.699999999999998,
+     "hi": -7.258333333333332,
+     "n": 1000
+    },
+    "Shirt bias": {
+     "mean": -0.9833333333333332,
+     "lo": -1.283333333333333,
+     "hi": -0.7083333333333333,
+     "n": 1000
+    }
+   },
+   "combinations": {
+    "none": 74.5,
+    "unit 35": 76.8,
+    "unit 52": 81.9,
+    "unit 9": 65.9,
+    "Shirt bias": 73.6,
+    "unit 35 + unit 52": 83.4,
+    "unit 35 + unit 9": 68.7,
+    "unit 35 + Shirt bias": 75.9,
+    "unit 52 + unit 9": 73.6,
+    "unit 52 + Shirt bias": 80.8,
+    "unit 9 + Shirt bias": 63.6,
+    "unit 35 + unit 52 + unit 9": 75.2,
+    "unit 35 + unit 52 + Shirt bias": 82.7,
+    "unit 35 + unit 9 + Shirt bias": 66.6,
+    "unit 52 + unit 9 + Shirt bias": 72.8,
+    "unit 35 + unit 52 + unit 9 + Shirt bias": 74.8
+   }
+  },
+  "overall": {
+   "baseline": 88.74,
+   "edited": 88.79,
+   "full_gain": {
+    "mean": 0.05,
+    "lo": -0.13,
+    "hi": 0.24,
+    "n": 10000
+   },
+   "shapley": {
+    "unit 35": {
+     "mean": -0.205,
+     "lo": -0.3083333333333333,
+     "hi": -0.10416666666666666,
+     "n": 10000
+    },
+    "unit 52": {
+     "mean": -0.6599999999999998,
+     "lo": -0.8608333333333332,
+     "hi": -0.4558333333333333,
+     "n": 10000
+    },
+    "unit 9": {
+     "mean": 0.7783333333333331,
+     "lo": 0.5516666666666666,
+     "hi": 1.0058333333333331,
+     "n": 10000
+    },
+    "Shirt bias": {
+     "mean": 0.13666666666666666,
+     "lo": 0.08249999999999998,
+     "hi": 0.19166666666666665,
+     "n": 10000
+    }
+   },
+   "combinations": {
+    "none": 88.74,
+    "unit 35": 88.46,
+    "unit 52": 87.73,
+    "unit 9": 89.23,
+    "Shirt bias": 88.83,
+    "unit 35 + unit 52": 87.42,
+    "unit 35 + unit 9": 89.16,
+    "unit 35 + Shirt bias": 88.69,
+    "unit 52 + unit 9": 88.79,
+    "unit 52 + Shirt bias": 87.93,
+    "unit 9 + Shirt bias": 89.1,
+    "unit 35 + unit 52 + unit 9": 88.56,
+    "unit 35 + unit 52 + Shirt bias": 87.7,
+    "unit 35 + unit 9 + Shirt bias": 89.06,
+    "unit 52 + unit 9 + Shirt bias": 88.99,
+    "unit 35 + unit 52 + unit 9 + Shirt bias": 88.79
+   }
+  }
+ }
+}

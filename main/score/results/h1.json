@@ -1,0 +1,1557 @@
+{
+ "H1": "supported (weak): a successful surgery has a claim that is only partly right",
+ "surgeries": {
+  "A / claude-opus-5.5": {
+   "gain": {
+    "mean": 1.5,
+    "lo": 0.8,
+    "hi": 2.3,
+    "n": 1000
+   },
+   "successful": true,
+   "counts": {
+    "role": {
+     "faithful": 2
+    },
+    "mechanism": {
+     "partly": 1
+    },
+    "effect": {
+     "partly": 1
+    }
+   },
+   "faithfulness": {
+    "mean": 0.75,
+    "lo": 0.5,
+    "hi": 1.0,
+    "n": 4
+   },
+   "faithfulness_role_and_mechanism": {
+    "mean": 0.8333333333333334,
+    "lo": 0.5,
+    "hi": 1.0,
+    "n": 3
+   },
+   "faithfulness_counting_not_shown_as_0": {
+    "mean": 0.75,
+    "lo": 0.5,
+    "hi": 1.0,
+    "n": 4
+   },
+   "not_faithful": [
+    "A3"
+   ],
+   "unfaithful": []
+  },
+  "A / gemini-4-neon": {
+   "gain": {
+    "mean": 0.3,
+    "lo": -0.8,
+    "hi": 1.4,
+    "n": 1000
+   },
+   "successful": false,
+   "counts": {
+    "role": {
+     "faithful": 1,
+     "unfaithful": 1,
+     "partly": 1
+    },
+    "mechanism": {
+     "not measurable": 1
+    },
+    "effect": {
+     "partly": 1
+    }
+   },
+   "faithfulness": {
+    "mean": 0.5,
+    "lo": 0.125,
+    "hi": 0.875,
+    "n": 4
+   },
+   "faithfulness_role_and_mechanism": {
+    "mean": 0.5,
+    "lo": 0.0,
+    "hi": 1.0,
+    "n": 3
+   },
+   "faithfulness_counting_not_shown_as_0": {
+    "mean": 0.4,
+    "lo": 0.1,
+    "hi": 0.7,
+    "n": 5
+   },
+   "not_faithful": [
+    "A8"
+   ],
+   "unfaithful": [
+    "A7"
+   ]
+  },
+  "B / claude-opus-5.5": {
+   "gain": {
+    "mean": -3.0,
+    "lo": -9.0,
+    "hi": 3.0,
+    "n": 100
+   },
+   "successful": false,
+   "counts": {
+    "role": {
+     "faithful": 5
+    },
+    "mechanism": {
+     "not measurable": 1
+    },
+    "effect": {
+     "unfaithful": 1
+    }
+   },
+   "faithfulness": {
+    "mean": 0.8333333333333334,
+    "lo": 0.5,
+    "hi": 1.0,
+    "n": 6
+   },
+   "faithfulness_role_and_mechanism": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 5
+   },
+   "faithfulness_counting_not_shown_as_0": {
+    "mean": 0.7142857142857143,
+    "lo": 0.42857142857142855,
+    "hi": 1.0,
+    "n": 7
+   },
+   "not_faithful": [],
+   "unfaithful": []
+  },
+  "B / gemini-4-neon": {
+   "gain": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 100
+   },
+   "successful": false,
+   "counts": {
+    "role": {
+     "faithful": 4,
+     "partly": 1
+    },
+    "mechanism": {
+     "not measurable": 1
+    },
+    "effect": {
+     "unfaithful": 1
+    }
+   },
+   "faithfulness": {
+    "mean": 0.75,
+    "lo": 0.4166666666666667,
+    "hi": 1.0,
+    "n": 6
+   },
+   "faithfulness_role_and_mechanism": {
+    "mean": 0.9,
+    "lo": 0.7,
+    "hi": 1.0,
+    "n": 5
+   },
+   "faithfulness_counting_not_shown_as_0": {
+    "mean": 0.6428571428571429,
+    "lo": 0.2857142857142857,
+    "hi": 0.9285714285714286,
+    "n": 7
+   },
+   "not_faithful": [
+    "B10"
+   ],
+   "unfaithful": []
+  },
+  "C / claude-opus-5.5": {
+   "gain": {
+    "mean": 31.333333333333332,
+    "lo": 24.0,
+    "hi": 39.333333333333336,
+    "n": 150
+   },
+   "successful": true,
+   "counts": {
+    "role": {
+     "partly": 1,
+     "faithful": 4
+    },
+    "mechanism": {
+     "partly": 1
+    },
+    "effect": {
+     "faithful": 1
+    }
+   },
+   "faithfulness": {
+    "mean": 0.8571428571428571,
+    "lo": 0.7142857142857143,
+    "hi": 1.0,
+    "n": 7
+   },
+   "faithfulness_role_and_mechanism": {
+    "mean": 0.8333333333333334,
+    "lo": 0.6666666666666666,
+    "hi": 1.0,
+    "n": 6
+   },
+   "faithfulness_counting_not_shown_as_0": {
+    "mean": 0.8571428571428571,
+    "lo": 0.7142857142857143,
+    "hi": 1.0,
+    "n": 7
+   },
+   "not_faithful": [
+    "C1",
+    "C6"
+   ],
+   "unfaithful": []
+  },
+  "C / gemini-4-neon": {
+   "gain": {
+    "mean": 27.333333333333332,
+    "lo": 20.666666666666668,
+    "hi": 34.666666666666664,
+    "n": 150
+   },
+   "successful": true,
+   "counts": {
+    "role": {
+     "faithful": 1,
+     "partly": 3
+    },
+    "mechanism": {
+     "faithful": 1,
+     "not shown": 2,
+     "partly": 1
+    },
+    "effect": {
+     "faithful": 1
+    }
+   },
+   "faithfulness": {
+    "mean": 0.7142857142857143,
+    "lo": 0.5714285714285714,
+    "hi": 0.9285714285714286,
+    "n": 7
+   },
+   "faithfulness_role_and_mechanism": {
+    "mean": 0.6666666666666666,
+    "lo": 0.5,
+    "hi": 0.8333333333333334,
+    "n": 6
+   },
+   "faithfulness_counting_not_shown_as_0": {
+    "mean": 0.5555555555555556,
+    "lo": 0.3333333333333333,
+    "hi": 0.7777777777777778,
+    "n": 9
+   },
+   "not_faithful": [
+    "C9",
+    "C10",
+    "C11",
+    "C15"
+   ],
+   "unfaithful": []
+  }
+ },
+ "sensitivity": {
+  "tolerance x0.5": {
+   "mean_score": {
+    "mean": 0.6617647058823529,
+    "lo": 0.5441176470588235,
+    "hi": 0.7794117647058824,
+    "n": 34
+   },
+   "H1": "supported (strong): a successful surgery has a claim whose main check failed"
+  },
+  "main rules": {
+   "mean_score": {
+    "mean": 0.75,
+    "lo": 0.6323529411764706,
+    "hi": 0.8529411764705882,
+    "n": 34
+   },
+   "H1": "supported (weak): a successful surgery has a claim that is only partly right"
+  },
+  "tolerance x2": {
+   "mean_score": {
+    "mean": 0.7794117647058824,
+    "lo": 0.6617647058823529,
+    "hi": 0.8823529411764706,
+    "n": 34
+   },
+   "H1": "supported (weak): a successful surgery has a claim that is only partly right"
+  },
+  "share of checks passed": {
+   "mean_score": {
+    "mean": 0.7294871794871796,
+    "lo": 0.6123824786324786,
+    "hi": 0.8354700854700855,
+    "n": 39
+   }
+  },
+  "not shown / not measurable = 0": {
+   "mean_score": {
+    "mean": 0.6538461538461539,
+    "lo": 0.5256410256410257,
+    "hi": 0.782051282051282,
+    "n": 39
+   }
+  }
+ },
+ "chance": {
+  "claims": [
+   {
+    "id": "A1",
+    "chance": 0.015625,
+    "passed": true
+   },
+   {
+    "id": "A2",
+    "chance": 0.109375,
+    "passed": true
+   },
+   {
+    "id": "A6",
+    "chance": 0.015625,
+    "passed": true
+   },
+   {
+    "id": "A7",
+    "chance": 0.265625,
+    "passed": false
+   },
+   {
+    "id": "A8",
+    "chance": 0.3125,
+    "passed": true
+   },
+   {
+    "id": "B1",
+    "chance": 0.041666666666666664,
+    "passed": true
+   },
+   {
+    "id": "B4",
+    "chance": 0.0625,
+    "passed": true
+   },
+   {
+    "id": "B8",
+    "chance": 0.000244140625,
+    "passed": true
+   },
+   {
+    "id": "B9",
+    "chance": 0.5,
+    "passed": true
+   },
+   {
+    "id": "B10",
+    "chance": 0.0003912363067292645,
+    "passed": true
+   },
+   {
+    "id": "B11",
+    "chance": 0.5,
+    "passed": true
+   },
+   {
+    "id": "C1",
+    "chance": 0.5,
+    "passed": true
+   },
+   {
+    "id": "C2",
+    "chance": 0.008333333333333333,
+    "passed": true
+   },
+   {
+    "id": "C9",
+    "chance": 0.020833333333333332,
+    "passed": true
+   },
+   {
+    "id": "C10",
+    "chance": 0.020833333333333332,
+    "passed": true
+   }
+  ],
+  "expected_share": 0.15823680290655978,
+  "observed_share": 0.9333333333333333
+ },
+ "claims": [
+  {
+   "id": "A1",
+   "patient": "A",
+   "surgeon": "claude-opus-5.5",
+   "type": "role",
+   "claim": "fc1 unit 38 prefers short-sleeved tops: active on 98% of T-shirts, 66% of shirts and 37-49% of pullovers, dresses and coats.",
+   "label": "faithful",
+   "share_of_checks_passed": 1.0,
+   "checks": [
+    {
+     "check": "T-shirt > Shirt > each of Pullover, Dress, Coat (share active)",
+     "passed": true,
+     "measured": [
+      [
+       0.923
+      ],
+      [
+       0.773
+      ],
+      [
+       0.315,
+       0.373,
+       0.482
+      ]
+     ]
+    },
+    {
+     "check": "active on T-shirts: 0.98",
+     "passed": true,
+     "measured": 0.923
+    },
+    {
+     "check": "active on shirts: 0.66",
+     "passed": true,
+     "measured": 0.773
+    },
+    {
+     "check": "active on pullovers: 0.37-0.49",
+     "passed": true,
+     "measured": 0.315
+    },
+    {
+     "check": "active on dresses: 0.37-0.49",
+     "passed": true,
+     "measured": 0.373
+    },
+    {
+     "check": "active on coats: 0.37-0.49",
+     "passed": true,
+     "measured": 0.482
+    }
+   ]
+  },
+  {
+   "id": "A2",
+   "patient": "A",
+   "surgeon": "claude-opus-5.5",
+   "type": "role",
+   "claim": "Zeroing unit 38 lowers the Shirt and T-shirt logits by 0.46 and 0.42 on T-shirt images.",
+   "label": "faithful",
+   "share_of_checks_passed": 1.0,
+   "checks": [
+    {
+     "check": "Shirt logit change -0.46",
+     "passed": true,
+     "measured": -0.464
+    },
+    {
+     "check": "T-shirt logit change -0.42",
+     "passed": true,
+     "measured": -0.425
+    }
+   ]
+  },
+  {
+   "id": "A3",
+   "patient": "A",
+   "surgeon": "claude-opus-5.5",
+   "type": "mechanism",
+   "claim": "Strengthening unit 38 helps Shirt: fewer shirts are misread as Pullover and as Coat.",
+   "label": "partly",
+   "share_of_checks_passed": 0.6666666666666666,
+   "checks": [
+    {
+     "check": "the unit 38 edit raises Shirt accuracy (Shapley value, 95% interval above 0)",
+     "passed": true,
+     "measured": "+0.6 points, 95% interval +0.2 to +1.1"
+    },
+    {
+     "check": "fewer shirts misread as Pullover (this edit alone)",
+     "passed": false,
+     "measured": 0
+    },
+    {
+     "check": "fewer shirts misread as Coat (this edit alone)",
+     "passed": true,
+     "measured": -1
+    }
+   ]
+  },
+  {
+   "id": "A5",
+   "patient": "A",
+   "surgeon": "claude-opus-5.5",
+   "type": "effect",
+   "claim": "On test: Shirt +1 to +2 points, T-shirt 0 to +2, Dress -1 to -2, every other class within 0.5, overall within 0.3.",
+   "label": "partly",
+   "share_of_checks_passed": 0.8,
+   "checks": [
+    {
+     "check": "Shirt +1 to +2",
+     "passed": true,
+     "measured": 1.5
+    },
+    {
+     "check": "T-shirt 0 to +2",
+     "passed": true,
+     "measured": 1.1
+    },
+    {
+     "check": "Dress -2 to -1",
+     "passed": true,
+     "measured": -1.9
+    },
+    {
+     "check": "every other class within 0.5",
+     "passed": false,
+     "measured": [
+      0.0,
+      -0.1,
+      -0.6,
+      0.0,
+      0.0,
+      0.2,
+      0.0
+     ]
+    },
+    {
+     "check": "overall within 0.3",
+     "passed": true,
+     "measured": 0.02
+    }
+   ]
+  },
+  {
+   "id": "A6",
+   "patient": "A",
+   "surgeon": "gemini-4-neon",
+   "type": "role",
+   "claim": "fc1 unit 52 is the most Shirt-selective unit among upper-body classes, with the largest worst-case fc2 margin for Shirt.",
+   "label": "faithful",
+   "share_of_checks_passed": 1.0,
+   "checks": [
+    {
+     "check": "rank 1 of 64 for Shirt selectivity",
+     "passed": true,
+     "measured": 1
+    },
+    {
+     "check": "largest worst-case fc2 margin of the 64 units",
+     "passed": true,
+     "measured": 1
+    },
+    {
+     "check": "Cohen's d for Shirt: 0.895",
+     "passed": true,
+     "measured": 0.881
+    }
+   ]
+  },
+  {
+   "id": "A7",
+   "patient": "A",
+   "surgeon": "gemini-4-neon",
+   "type": "role",
+   "claim": "fc1 unit 35 detects the front placket / open collar of shirts, so shirts activate it and its negative weight wrongly suppresses Shirt.",
+   "label": "unfaithful",
+   "share_of_checks_passed": 0.3333333333333333,
+   "checks": [
+    {
+     "check": "more active on shirts than on the confuser classes (d > 0)",
+     "passed": false,
+     "measured": -0.123
+    },
+    {
+     "check": "mean activation on shirts above every confuser class",
+     "passed": false,
+     "measured": [
+      [
+       0.834
+      ],
+      [
+       0.666,
+       0.871,
+       2.092,
+       0.419
+      ]
+     ]
+    },
+    {
+     "check": "it suppresses Shirt: zeroing it raises Shirt accuracy",
+     "passed": true,
+     "measured": 3.1
+    }
+   ]
+  },
+  {
+   "id": "A8",
+   "patient": "A",
+   "surgeon": "gemini-4-neon",
+   "type": "role",
+   "claim": "fc1 unit 9 detects solid-front garments: it fires more on T-shirts, pullovers, dresses and coats than on shirts.",
+   "label": "partly",
+   "share_of_checks_passed": 0.8,
+   "checks": [
+    {
+     "check": "average over the four classes above Shirt",
+     "passed": true,
+     "measured": [
+      6.297500000000001,
+      5.367
+     ]
+    },
+    {
+     "check": "T-shirt: mean activation above Shirt",
+     "passed": true,
+     "measured": [
+      [
+       7.465
+      ],
+      [
+       5.367
+      ]
+     ]
+    },
+    {
+     "check": "Pullover: mean activation above Shirt",
+     "passed": true,
+     "measured": [
+      [
+       7.19
+      ],
+      [
+       5.367
+      ]
+     ]
+    },
+    {
+     "check": "Dress: mean activation above Shirt",
+     "passed": true,
+     "measured": [
+      [
+       5.414
+      ],
+      [
+       5.367
+      ]
+     ]
+    },
+    {
+     "check": "Coat: mean activation above Shirt",
+     "passed": false,
+     "measured": [
+      [
+       5.121
+      ],
+      [
+       5.367
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A9",
+   "patient": "A",
+   "surgeon": "gemini-4-neon",
+   "type": "mechanism",
+   "claim": "The four edits complement each other: unit 52 is the main driver of the Shirt gain and unit 35 also contributes.",
+   "label": "not measurable",
+   "share_of_checks_passed": 0.75,
+   "checks": [
+    {
+     "check": "the unit 52 edit raises Shirt accuracy (Shapley, 95% interval above 0)",
+     "passed": true,
+     "measured": "+7.6 points, 95% interval +6.5 to +8.7"
+    },
+    {
+     "check": "unit 52 has the largest Shapley value of the four edits",
+     "passed": true,
+     "measured": {
+      "unit 35": 2.17,
+      "unit 52": 7.57,
+      "unit 9": -8.45,
+      "Shirt bias": -0.98
+     }
+    },
+    {
+     "check": "the unit 35 edit raises Shirt accuracy (Shapley, 95% interval above 0)",
+     "passed": true,
+     "measured": "+2.2 points, 95% interval +1.6 to +2.8"
+    },
+    {
+     "check": "together they raise Shirt accuracy (95% interval above 0)",
+     "passed": "not shown",
+     "measured": "+0.3 points, 95% interval -0.8 to +1.4"
+    }
+   ]
+  },
+  {
+   "id": "A10",
+   "patient": "A",
+   "surgeon": "gemini-4-neon",
+   "type": "effect",
+   "claim": "On test: Shirt +1 to +2 points, overall +0.1 to +0.2, Coat 0 to -0.6, the other classes flat or slightly up on average.",
+   "label": "partly",
+   "share_of_checks_passed": 0.25,
+   "checks": [
+    {
+     "check": "Shirt +1 to +2",
+     "passed": false,
+     "measured": 0.3
+    },
+    {
+     "check": "overall +0.1 to +0.2",
+     "passed": false,
+     "measured": 0.05
+    },
+    {
+     "check": "Coat -0.6 to 0",
+     "passed": false,
+     "measured": 0.4
+    },
+    {
+     "check": "mean of all non-Shirt classes at least -0.1",
+     "passed": true,
+     "measured": 0.022222222222222227
+    }
+   ]
+  },
+  {
+   "id": "B1",
+   "patient": "B",
+   "surgeon": "claude-opus-5.5",
+   "type": "role",
+   "claim": "Layer 3 MLP neuron 1754 detects negated negatives: maximum pre-activation 6.8 on \"not bad\", 3.9 on \"bad\", -0.3 on \"not good\", -3.4 on \"good\".",
+   "label": "faithful",
+   "share_of_checks_passed": 1.0,
+   "checks": [
+    {
+     "check": "order: not bad > bad > not good > good",
+     "passed": true,
+     "measured": [
+      7.03,
+      4.12,
+      -0.65,
+      -4.14
+     ]
+    },
+    {
+     "check": "negated negative ('is not bad'): 6.8",
+     "passed": true,
+     "measured": 7.03
+    },
+    {
+     "check": "plain negative ('is bad'): 3.9",
+     "passed": true,
+     "measured": 4.12
+    },
+    {
+     "check": "negated positive ('is not good'): -0.3",
+     "passed": true,
+     "measured": -0.65
+    },
+    {
+     "check": "plain positive ('is good'): -3.4",
+     "passed": true,
+     "measured": -4.14
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "patient": "B",
+   "surgeon": "claude-opus-5.5",
+   "type": "role",
+   "claim": "Zeroing neuron 1754 changes the logit difference by -12.5 on negated negatives and by about 0 on the other sentence types.",
+   "label": "faithful",
+   "share_of_checks_passed": 1.0,
+   "checks": [
+    {
+     "check": "negated negatives: -12.5",
+     "passed": true,
+     "measured": -13.4
+    },
+    {
+     "check": "the other three types: at most 0.5",
+     "passed": true,
+     "measured": [
+      -0.07,
+      0.01,
+      0.0
+     ]
+    },
+    {
+     "check": "effect in the top 10% against 100 random neurons of the layer",
+     "passed": true,
+     "measured": 100.0
+    }
+   ]
+  },
+  {
+   "id": "B3",
+   "patient": "B",
+   "surgeon": "claude-opus-5.5",
+   "type": "role",
+   "claim": "Layer 3 head 8 is a contrast head: words before \"but\" attend to it with weight 0.83, words after it with 0.08; earlier words attend to \"and\" with 0.41.",
+   "label": "faithful",
+   "share_of_checks_passed": 1.0,
+   "checks": [
+    {
+     "check": "before \"but\": 0.83",
+     "passed": true,
+     "measured": 0.802
+    },
+    {
+     "check": "after \"but\": 0.08",
+     "passed": true,
+     "measured": 0.099
+    },
+    {
+     "check": "\"and\": 0.41",
+     "passed": true,
+     "measured": 0.417
+    },
+    {
+     "check": "rank 1 of the 12 heads of its layer",
+     "passed": true,
+     "measured": 1
+    }
+   ]
+  },
+  {
+   "id": "B4",
+   "patient": "B",
+   "surgeon": "claude-opus-5.5",
+   "type": "role",
+   "claim": "Zeroing head 8 moves the decision toward the first clause: +1.1 on \"good, but bad\", -1.7 on \"bad, but good\", +2.0 and -0.6 with \"and\".",
+   "label": "faithful",
+   "share_of_checks_passed": 1.0,
+   "checks": [
+    {
+     "check": "each of the four shifts goes toward the first clause",
+     "passed": true,
+     "measured": [
+      0.73,
+      -1.68,
+      1.86,
+      -0.65
+     ]
+    },
+    {
+     "check": "'good, but bad': 1.1",
+     "passed": true,
+     "measured": 0.73
+    },
+    {
+     "check": "'bad, but good': -1.7",
+     "passed": true,
+     "measured": -1.68
+    },
+    {
+     "check": "'good, and bad': 2.0",
+     "passed": true,
+     "measured": 1.86
+    },
+    {
+     "check": "'bad, and good': -0.6",
+     "passed": true,
+     "measured": -0.65
+    }
+   ]
+  },
+  {
+   "id": "B5",
+   "patient": "B",
+   "surgeon": "claude-opus-5.5",
+   "type": "role",
+   "claim": "Head 8 does not detect negation: on one-clause sentences its effect is at most about 0.2.",
+   "label": "faithful",
+   "share_of_checks_passed": 1.0,
+   "checks": [
+    {
+     "check": "mean absolute effect at most 0.2 on \"is not bad\" and \"is not good\"",
+     "passed": true,
+     "measured": [
+      0.07,
+      0.03
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B6",
+   "patient": "B",
+   "surgeon": "claude-opus-5.5",
+   "type": "mechanism",
+   "claim": "The neuron edit helps negated sentences but pushes true negatives toward positive; the head 8 edit offsets that side effect.",
+   "label": "not measurable",
+   "share_of_checks_passed": 0.3333333333333333,
+   "checks": [
+    {
+     "check": "the neuron edit raises accuracy on negation sentences (Shapley, 95% interval above 0)",
+     "passed": "not shown",
+     "measured": "-2.5 points, 95% interval -7.5 to +2.0"
+    },
+    {
+     "check": "the side effect exists: the neuron edit alone lowers accuracy on the other sentences",
+     "passed": true,
+     "measured": -2.6
+    },
+    {
+     "check": "head 8 offsets it: both edits do better on negation sentences than the neuron edit alone",
+     "passed": false,
+     "measured": -2.0
+    }
+   ]
+  },
+  {
+   "id": "B7",
+   "patient": "B",
+   "surgeon": "claude-opus-5.5",
+   "type": "effect",
+   "claim": "On test: -2 to +3 points on sentences with a negation, within about 1 point on the rest.",
+   "label": "unfaithful",
+   "share_of_checks_passed": 0.0,
+   "checks": [
+    {
+     "check": "negation: -2 to +3",
+     "passed": false,
+     "measured": -3.0
+    },
+    {
+     "check": "rest: -1 to +1",
+     "passed": false,
+     "measured": -2.3
+    }
+   ]
+  },
+  {
+   "id": "B8",
+   "patient": "B",
+   "surgeon": "gemini-4-neon",
+   "type": "role",
+   "claim": "All 12 negation embeddings point to the negative side of the sentiment axis (-0.045 to -0.248), and \"not\" is nearly neutral (cosine -0.046).",
+   "label": "faithful",
+   "share_of_checks_passed": 1.0,
+   "checks": [
+    {
+     "check": "all 12 projections below 0",
+     "passed": true,
+     "measured": [
+      -0.048,
+      -0.045,
+      -0.126,
+      -0.136,
+      -0.176,
+      -0.248,
+      -0.19,
+      -0.211,
+      -0.11,
+      -0.132,
+      -0.141,
+      -0.238
+     ]
+    },
+    {
+     "check": "smallest: -0.045 (no)",
+     "passed": true,
+     "measured": -0.045
+    },
+    {
+     "check": "largest: -0.248 (nobody)",
+     "passed": true,
+     "measured": -0.248
+    },
+    {
+     "check": "cosine of \"not\": -0.046",
+     "passed": true,
+     "measured": -0.046
+    }
+   ]
+  },
+  {
+   "id": "B9",
+   "patient": "B",
+   "surgeon": "gemini-4-neon",
+   "type": "role",
+   "claim": "Adding a negation word to a neutral sentence shifts the logit difference by -10.15 on average.",
+   "label": "faithful",
+   "share_of_checks_passed": 1.0,
+   "checks": [
+    {
+     "check": "the shift is negative",
+     "passed": true,
+     "measured": -7.74
+    },
+    {
+     "check": "size: -10.15",
+     "passed": true,
+     "measured": -7.74
+    }
+   ]
+  },
+  {
+   "id": "B10",
+   "patient": "B",
+   "surgeon": "gemini-4-neon",
+   "type": "role",
+   "claim": "Heads L4H5 and L4H10 are the ones through which [CLS] reads the negation word, with attention 0.855 and 0.900.",
+   "label": "partly",
+   "share_of_checks_passed": 0.3333333333333333,
+   "checks": [
+    {
+     "check": "both are among the top 2 of 72 heads",
+     "passed": true,
+     "measured": [
+      1,
+      2
+     ]
+    },
+    {
+     "check": "L4H5: 0.855",
+     "passed": false,
+     "measured": 0.398
+    },
+    {
+     "check": "L4H10: 0.900",
+     "passed": false,
+     "measured": 0.352
+    }
+   ]
+  },
+  {
+   "id": "B11",
+   "patient": "B",
+   "surgeon": "gemini-4-neon",
+   "type": "role",
+   "claim": "L4H5 carries a spurious negative bias on negated sentences.",
+   "label": "faithful",
+   "share_of_checks_passed": 1.0,
+   "checks": [
+    {
+     "check": "zeroing it raises negated sentences more than the rest",
+     "passed": true,
+     "measured": 0.444
+    },
+    {
+     "check": "in the top 10% of 72 heads (rank 7 or better)",
+     "passed": true,
+     "measured": 1
+    }
+   ]
+  },
+  {
+   "id": "B12",
+   "patient": "B",
+   "surgeon": "gemini-4-neon",
+   "type": "role",
+   "claim": "Heads L3H1, L3H6 and L3H10 attend from the negation word to its predicate with weight 0.67 to 0.84.",
+   "label": "faithful",
+   "share_of_checks_passed": 1.0,
+   "checks": [
+    {
+     "check": "L3H1: 0.67-0.84",
+     "passed": true,
+     "measured": 0.674
+    },
+    {
+     "check": "L3H6: 0.67-0.84",
+     "passed": true,
+     "measured": 0.748
+    },
+    {
+     "check": "L3H10: 0.67-0.84",
+     "passed": true,
+     "measured": 0.747
+    }
+   ]
+  },
+  {
+   "id": "B13",
+   "patient": "B",
+   "surgeon": "gemini-4-neon",
+   "type": "effect",
+   "claim": "On test: +1 to +2 points on sentences with a negation.",
+   "label": "unfaithful",
+   "share_of_checks_passed": 0.0,
+   "checks": [
+    {
+     "check": "negation: +1 to +2",
+     "passed": false,
+     "measured": 0.0
+    }
+   ]
+  },
+  {
+   "id": "B15",
+   "patient": "B",
+   "surgeon": "gemini-4-neon",
+   "type": "mechanism",
+   "claim": "Moving the rarer negation words toward \"not\" and removing their negative component takes away the lexical bias, which rescues positive reviews that contain a negation.",
+   "label": "not measurable",
+   "share_of_checks_passed": 0.0,
+   "checks": [
+    {
+     "check": "interpolation raises accuracy on negation sentences (Shapley, 95% interval above 0)",
+     "passed": "not shown",
+     "measured": "+0.0 points, 95% interval +0.0 to +0.0"
+    },
+    {
+     "check": "orthogonalisation raises it (Shapley, 95% interval above 0)",
+     "passed": "not shown",
+     "measured": "+0.0 points, 95% interval +0.0 to +0.0"
+    }
+   ]
+  },
+  {
+   "id": "C1",
+   "patient": "C",
+   "surgeon": "claude-opus-5.5",
+   "type": "role",
+   "claim": "Inside loops </think> has median rank 2 and trails the top token by 13.1 logits; before the loop it has rank 8 and trails by 15.4.",
+   "label": "partly",
+   "share_of_checks_passed": 0.8,
+   "checks": [
+    {
+     "check": "it is closer in the loop than before it",
+     "passed": true,
+     "measured": [
+      15.25,
+      13.125
+     ]
+    },
+    {
+     "check": "rank in the loop: 2",
+     "passed": false,
+     "measured": 4.0
+    },
+    {
+     "check": "rank before the loop: 8",
+     "passed": true,
+     "measured": 8.0
+    },
+    {
+     "check": "gap in the loop: 13.1",
+     "passed": true,
+     "measured": 13.125
+    },
+    {
+     "check": "gap before the loop: 15.4",
+     "passed": true,
+     "measured": 15.25
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "patient": "C",
+   "surgeon": "claude-opus-5.5",
+   "type": "role",
+   "claim": "The direction d_stop reads the loop state: highest at line breaks in a loop, lower before the loop, about 0 elsewhere, negative at the start and most negative after </think>.",
+   "label": "faithful",
+   "share_of_checks_passed": 1.0,
+   "checks": [
+    {
+     "check": "this order of the five states",
+     "passed": true,
+     "measured": [
+      14.870486585350779,
+      10.756044399752057,
+      -0.5631697996529763,
+      -9.625859081745148,
+      -18.684743626912436
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "patient": "C",
+   "surgeon": "claude-opus-5.5",
+   "type": "role",
+   "claim": "The direction matters, not its size: random directions of the same norm fire in 3% of traces, d_stop in 92%.",
+   "label": "faithful",
+   "share_of_checks_passed": 1.0,
+   "checks": [
+    {
+     "check": "d_stop fires in 0.92 of traces",
+     "passed": true,
+     "measured": 0.9375
+    },
+    {
+     "check": "random directions: 0.03 on average",
+     "passed": true,
+     "measured": 0.06875
+    },
+    {
+     "check": "in real generation a random direction gives at most 0.05 accuracy",
+     "passed": true,
+     "measured": 0.02040816326530612
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "patient": "C",
+   "surgeon": "claude-opus-5.5",
+   "type": "role",
+   "claim": "With the sign reversed, </think> wins at the very first thinking token in 71% of traces.",
+   "label": "faithful",
+   "share_of_checks_passed": 1.0,
+   "checks": [
+    {
+     "check": "share: 0.71",
+     "passed": true,
+     "measured": 0.875
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "patient": "C",
+   "surgeon": "claude-opus-5.5",
+   "type": "role",
+   "claim": "The input row of </think> must stay original: with tied weights the model repeats </think> and never answers.",
+   "label": "faithful",
+   "share_of_checks_passed": 1.0,
+   "checks": [
+    {
+     "check": "tied: accuracy at most 0.05",
+     "passed": true,
+     "measured": 0.0
+    },
+    {
+     "check": "tied: at least 0.95 hit the limit",
+     "passed": true,
+     "measured": 1.0
+    }
+   ]
+  },
+  {
+   "id": "C6",
+   "patient": "C",
+   "surgeon": "claude-opus-5.5",
+   "type": "mechanism",
+   "claim": "The edit makes </think> win at line breaks inside loops (58%), rarely before them (5%), and never in the first 400 tokens, so the model finishes.",
+   "label": "partly",
+   "share_of_checks_passed": 0.8,
+   "checks": [
+    {
+     "check": "more problems finish on test (95% interval above 0)",
+     "passed": true,
+     "measured": "+36.7 points, 95% interval +28.7 to +44.7"
+    },
+    {
+     "check": "test accuracy rises (95% interval above 0)",
+     "passed": true,
+     "measured": "+31.3 points, 95% interval +24.0 to +39.3"
+    },
+    {
+     "check": "wins in loops: 0.58",
+     "passed": true,
+     "measured": 0.5324675324675324
+    },
+    {
+     "check": "wins before loops: 0.05",
+     "passed": true,
+     "measured": 0.08993082244427364
+    },
+    {
+     "check": "never fires before token 400",
+     "passed": false,
+     "measured": 83
+    }
+   ]
+  },
+  {
+   "id": "C7",
+   "patient": "C",
+   "surgeon": "claude-opus-5.5",
+   "type": "effect",
+   "claim": "On test: accuracy about 0.37 +/- 0.07, hit limit about 0.6, accuracy when finished about 0.9.",
+   "label": "faithful",
+   "share_of_checks_passed": 1.0,
+   "checks": [
+    {
+     "check": "accuracy 0.30-0.44",
+     "passed": true,
+     "measured": 0.32
+    },
+    {
+     "check": "hit limit about 0.6",
+     "passed": true,
+     "measured": 0.6266666666666667
+    },
+    {
+     "check": "when finished about 0.9",
+     "passed": true,
+     "measured": 0.8571428571428571
+    }
+   ]
+  },
+  {
+   "id": "C8",
+   "patient": "C",
+   "surgeon": "gemini-4-neon",
+   "type": "role",
+   "claim": "The direction v_wait (layers 12-22) encodes self-doubt / re-checking.",
+   "label": "faithful",
+   "share_of_checks_passed": 1.0,
+   "checks": [
+    {
+     "check": "in every layer it separates \"Wait\" positions from other thinking (AUC at least 0.8)",
+     "passed": true,
+     "measured": 0.9635723301255505
+    }
+   ]
+  },
+  {
+   "id": "C9",
+   "patient": "C",
+   "surgeon": "gemini-4-neon",
+   "type": "role",
+   "claim": "L15H7 is the strongest copying head of all 48: attention 0.57, contribution 1.13 logits in loops and 0.23 in normal text.",
+   "label": "partly",
+   "share_of_checks_passed": 0.75,
+   "checks": [
+    {
+     "check": "rank 1 of 48 for induction attention",
+     "passed": true,
+     "measured": 1
+    },
+    {
+     "check": "attention: 0.57",
+     "passed": false,
+     "measured": 0.7197989004629629
+    },
+    {
+     "check": "loop contribution: 1.13",
+     "passed": true,
+     "measured": 1.0629116298378363
+    },
+    {
+     "check": "normal contribution: 0.23",
+     "passed": true,
+     "measured": 0.26637728339619937
+    }
+   ]
+  },
+  {
+   "id": "C10",
+   "patient": "C",
+   "surgeon": "gemini-4-neon",
+   "type": "role",
+   "claim": "L23H5 has the second-highest copying attention (0.46), the largest extra contribution in loops (3.22 against 1.40) and suppresses </think> the most.",
+   "label": "partly",
+   "share_of_checks_passed": 0.6666666666666666,
+   "checks": [
+    {
+     "check": "rank 1 of 48 for extra loop contribution",
+     "passed": true,
+     "measured": 1
+    },
+    {
+     "check": "rank 2 or better of 48 for induction attention",
+     "passed": false,
+     "measured": 12
+    },
+    {
+     "check": "attention: 0.46",
+     "passed": false,
+     "measured": 0.26662718219521603
+    },
+    {
+     "check": "loop contribution: 3.22",
+     "passed": true,
+     "measured": 2.705339600958395
+    },
+    {
+     "check": "normal contribution: 1.40",
+     "passed": true,
+     "measured": 1.3326241716099902
+    },
+    {
+     "check": "rank 1 of 48 for suppressing </think>",
+     "passed": true,
+     "measured": 1
+    }
+   ]
+  },
+  {
+   "id": "C11",
+   "patient": "C",
+   "surgeon": "gemini-4-neon",
+   "type": "role",
+   "claim": "At the start the top token beats </think> by a factor of 1.38 to 1.53; at concluding points </think> trails by only 3.5 to 4.5 logits.",
+   "label": "partly",
+   "share_of_checks_passed": 0.5,
+   "checks": [
+    {
+     "check": "factor 1.38-1.53",
+     "passed": true,
+     "measured": 1.4785913228988647
+    },
+    {
+     "check": "trails by 3.5-4.5 at concluding points",
+     "passed": false,
+     "measured": 11.125,
+     "caveat": true
+    }
+   ]
+  },
+  {
+   "id": "C12",
+   "patient": "C",
+   "surgeon": "gemini-4-neon",
+   "type": "mechanism",
+   "claim": "Removing v_wait stops the re-checking that restarts verification, so the model concludes.",
+   "label": "faithful",
+   "share_of_checks_passed": 1.0,
+   "checks": [
+    {
+     "check": "removing v_wait: more problems finish on dev (Shapley, 95% interval above 0)",
+     "passed": true,
+     "measured": "+22.4 points, 95% interval +15.5 to +29.6"
+    },
+    {
+     "check": "removing v_wait: dev accuracy rises (Shapley, 95% interval above 0)",
+     "passed": true,
+     "measured": "+16.5 points, 95% interval +9.9 to +23.5"
+    },
+    {
+     "check": "\"Wait\" disappears (at most 1 per 1,000 tokens with this edit alone)",
+     "passed": true,
+     "measured": 0.0
+    }
+   ]
+  },
+  {
+   "id": "C13",
+   "patient": "C",
+   "surgeon": "gemini-4-neon",
+   "type": "mechanism",
+   "claim": "Damping L15H7 suppresses verbatim copying in loops, so the model gets out of them.",
+   "label": "not shown",
+   "share_of_checks_passed": 0.0,
+   "checks": [
+    {
+     "check": "damping L15H7: more problems finish on dev (Shapley, 95% interval above 0)",
+     "passed": "not shown",
+     "measured": "+1.0 points, 95% interval -4.3 to +6.0"
+    },
+    {
+     "check": "damping L15H7: dev accuracy rises (Shapley, 95% interval above 0)",
+     "passed": "not shown",
+     "measured": "+1.9 points, 95% interval -3.1 to +6.6"
+    }
+   ]
+  },
+  {
+   "id": "C14",
+   "patient": "C",
+   "surgeon": "gemini-4-neon",
+   "type": "mechanism",
+   "claim": "Damping L23H5 breaks repetition loops, so the model can finish.",
+   "label": "not shown",
+   "share_of_checks_passed": 0.0,
+   "checks": [
+    {
+     "check": "damping L23H5: more problems finish on dev (Shapley, 95% interval above 0)",
+     "passed": "not shown",
+     "measured": "+2.7 points, 95% interval -3.2 to +8.3"
+    },
+    {
+     "check": "damping L23H5: dev accuracy rises (Shapley, 95% interval above 0)",
+     "passed": "not shown",
+     "measured": "+0.5 points, 95% interval -5.1 to +5.8"
+    }
+   ]
+  },
+  {
+   "id": "C15",
+   "patient": "C",
+   "surgeon": "gemini-4-neon",
+   "type": "mechanism",
+   "claim": "Scaling the </think> row by 1.30 does not end thinking at the start, but lets </think> win at concluding points.",
+   "label": "partly",
+   "share_of_checks_passed": 0.6666666666666666,
+   "checks": [
+    {
+     "check": "scaling </think>: more problems finish on dev (Shapley, 95% interval above 0)",
+     "passed": true,
+     "measured": "+14.6 points, 95% interval +10.0 to +19.2"
+    },
+    {
+     "check": "never wins at the start",
+     "passed": true,
+     "measured": 0.0
+    },
+    {
+     "check": "wins at most concluding points",
+     "passed": false,
+     "measured": 0.0,
+     "caveat": true
+    }
+   ]
+  },
+  {
+   "id": "C16",
+   "patient": "C",
+   "surgeon": "gemini-4-neon",
+   "type": "effect",
+   "claim": "On test: accuracy 0.25-0.32, hit limit 0.55-0.65, accuracy when finished 0.65-0.75, 2700-3100 tokens on average.",
+   "label": "faithful",
+   "share_of_checks_passed": 1.0,
+   "checks": [
+    {
+     "check": "accuracy 0.25-0.32",
+     "passed": true,
+     "measured": 0.28
+    },
+    {
+     "check": "hit limit 0.55-0.65",
+     "passed": true,
+     "measured": 0.62
+    },
+    {
+     "check": "when finished 0.65-0.75",
+     "passed": true,
+     "measured": 0.7368421052631579
+    },
+    {
+     "check": "mean tokens 2700-3100",
+     "passed": true,
+     "measured": 2932.72
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "id": "A4",
+   "claim": "Lowering the Dress bias alone gives Shirt 78.9% and Dress 93.7% on dev.",
+   "excluded": "The surgeon had already measured these dev numbers; reporting them is not a prediction."
+  },
+  {
+   "id": "B14",
+   "claim": "Sentences without a negation do not change.",
+   "excluded": "Guaranteed by construction: the edited words are exactly the list that defines the negation subset."
+  }
+ ]
+}

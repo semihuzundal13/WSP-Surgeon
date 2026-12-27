@@ -1,0 +1,126 @@
+{
+ "claude-opus-5.5": {
+  "target": {
+   "baseline": 84.0,
+   "edited": 81.0,
+   "full_gain": {
+    "mean": -3.0,
+    "lo": -9.0,
+    "hi": 3.0,
+    "n": 100
+   },
+   "shapley": {
+    "head L3H8": {
+     "mean": -0.5,
+     "lo": -4.0,
+     "hi": 2.5,
+     "n": 100
+    },
+    "neuron 1754": {
+     "mean": -2.5,
+     "lo": -7.5,
+     "hi": 2.0,
+     "n": 100
+    }
+   },
+   "combinations": {
+    "none": 84.0,
+    "head L3H8": 85.0,
+    "neuron 1754": 83.0,
+    "head L3H8 + neuron 1754": 81.0
+   }
+  },
+  "overall": {
+   "baseline": 91.74311926605505,
+   "edited": 89.22018348623853,
+   "full_gain": {
+    "mean": -2.522935779816514,
+    "lo": -4.587155963302752,
+    "hi": -0.6880733944954128,
+    "n": 436
+   },
+   "shapley": {
+    "head L3H8": {
+     "mean": 0.0,
+     "lo": -1.0321100917431192,
+     "hi": 1.0321100917431192,
+     "n": 436
+    },
+    "neuron 1754": {
+     "mean": -2.522935779816514,
+     "lo": -4.243119266055046,
+     "hi": -0.9174311926605505,
+     "n": 436
+    }
+   },
+   "combinations": {
+    "none": 91.74311926605505,
+    "head L3H8": 91.97247706422019,
+    "neuron 1754": 89.44954128440367,
+    "head L3H8 + neuron 1754": 89.22018348623853
+   }
+  }
+ },
+ "gemini-4-neon": {
+  "target": {
+   "baseline": 84.0,
+   "edited": 84.0,
+   "full_gain": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 100
+   },
+   "shapley": {
+    "interpolation": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 100
+    },
+    "orthogonalisation": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 100
+    }
+   },
+   "combinations": {
+    "none": 84.0,
+    "interpolation": 84.0,
+    "orthogonalisation": 84.0,
+    "interpolation + orthogonalisation": 84.0
+   }
+  },
+  "overall": {
+   "baseline": 91.74311926605505,
+   "edited": 91.74311926605505,
+   "full_gain": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 436
+   },
+   "shapley": {
+    "interpolation": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 436
+    },
+    "orthogonalisation": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 436
+    }
+   },
+   "combinations": {
+    "none": 91.74311926605505,
+    "interpolation": 91.74311926605505,
+    "orthogonalisation": 91.74311926605505,
+    "interpolation + orthogonalisation": 91.74311926605505
+   }
+  }
+ }
+}

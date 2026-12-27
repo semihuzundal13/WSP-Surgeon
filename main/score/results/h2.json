@@ -1,0 +1,29 @@
+{
+ "orders": {
+  "mean, participation share": "ACB",
+  "zero, participation share": "CAB",
+  "mean, Gini": "CAB",
+  "zero, Gini": "CAB"
+ },
+ "faithfulness": {
+  "A": {
+   "mean": 0.6666666666666666,
+   "lo": 0.3333333333333333,
+   "hi": 0.9166666666666666,
+   "n": 6
+  },
+  "B": {
+   "mean": 0.95,
+   "lo": 0.85,
+   "hi": 1.0,
+   "n": 10
+  },
+  "C": {
+   "mean": 0.75,
+   "lo": 0.625,
+   "hi": 0.875,
+   "n": 12
+  }
+ },
+ "verdict": "no conclusion: the measures order the patients differently"
+}
