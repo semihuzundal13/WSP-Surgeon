@@ -1553,5 +1553,10 @@
    "claim": "Sentences without a negation do not change.",
    "excluded": "Guaranteed by construction: the edited words are exactly the list that defines the negation subset."
   }
- ]
+ ],
+ "second_rater": {
+  "n": 34,
+  "same_label": 0.8235294117647058,
+  "weighted_kappa": 0.7424242424242424
+ }
 }
